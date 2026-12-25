@@ -10,6 +10,7 @@ ROOT = Path(sys.executable).parent if FROZEN else Path(__file__).resolve().paren
 
 USERDATA = ROOT / "userdata"
 PORTRAITS = ROOT / "portraits"
+ICONS = ROOT / "icons"
 
 
 def gamedata_file() -> Path:

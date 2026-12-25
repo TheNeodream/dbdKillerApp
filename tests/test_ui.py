@@ -3,16 +3,25 @@ import os
 os.environ.setdefault("QT_QPA_PLATFORM", "offscreen")
 
 import pytest
-from PySide6.QtCore import QTimer
+from PySide6.QtCore import Qt, QTimer
 from PySide6.QtGui import QPixmap
 from PySide6.QtTest import QTest
-from PySide6.QtWidgets import QApplication, QCheckBox, QLabel, QMessageBox, QPushButton
+from PySide6.QtWidgets import (
+    QApplication,
+    QCheckBox,
+    QLabel,
+    QLineEdit,
+    QMessageBox,
+    QPushButton,
+)
 
 from dbdkiller import paths
 from dbdkiller.gamedata import load_gamedata
+from dbdkiller.stats import Match
 from dbdkiller.storage import UserData
 from dbdkiller.ui.app import MainWindow
-from dbdkiller.ui.portraits import Portraits
+from dbdkiller.ui.dialogs import TypeToConfirm
+from dbdkiller.ui.images import Icons, Portraits
 from dbdkiller.ui.theme import apply_theme
 from dbdkiller.winchallenge import LOST, WIN
 
@@ -31,7 +40,12 @@ def open_app(app, tmp_path):
 
     def start():
         data = load_gamedata(paths.gamedata_file())
-        window = MainWindow(data, UserData(tmp_path / "userdata"), Portraits(tmp_path / "portraits"))
+        window = MainWindow(
+            data,
+            UserData(tmp_path / "userdata"),
+            Portraits(tmp_path / "portraits"),
+            Icons(tmp_path / "icons"),
+        )
         window.show()
         windows.append(window)
         return window
@@ -78,6 +92,35 @@ def test_save_and_delete_game(open_app):
     assert len(window.user.matches) == 2  # the first click only asks
     deletes[0].click()
     assert [m.kills for m in window.user.matches] == [3]
+
+
+def assert_nothing_is_squeezed(drawer):
+    panel = drawer._panel
+    assert drawer.height() == panel.height() == panel.layout().totalSizeHint().height()
+    for widget in panel.findChildren(QLabel) + panel.findChildren(QPushButton):
+        if widget.isVisible():
+            assert widget.height() >= widget.minimumSizeHint().height(), widget.text()
+
+
+def test_drawer_fits_its_content_after_every_change(open_app):
+    window = open_app()
+    window.arrow.click()
+    QTest.qWait(250)
+    assert_nothing_is_squeezed(window.drawer)
+    for kills in "012344":  # the list of recent games grows, then stays full
+        click(window.drawer, kills)
+        click(window.drawer, "Save game")
+        QTest.qWait(50)
+        assert_nothing_is_squeezed(window.drawer)
+    while window.user.matches:
+        remove = [b for b in window.drawer.findChildren(QPushButton) if b.text() == "Delete"][0]
+        remove.click()
+        remove.click()
+        QTest.qWait(50)
+        assert_nothing_is_squeezed(window.drawer)
+    window._refresh_stats()  # runs every minute
+    QTest.qWait(50)
+    assert_nothing_is_squeezed(window.drawer)
 
 
 def test_not_owned_killer_is_left_out(open_app):
@@ -132,20 +175,89 @@ def test_win_challenge_with_restart(open_app):
     assert "Round 2: 3 wins" in texts(window.challenge_page)
 
 
-@pytest.mark.parametrize("answer, kept", [("Keep this one", True), ("Start new", False)])
-def test_new_challenge_asks_first(open_app, answer, kept):
-    window = open_app()
-    window.open_win_challenge()
-    window.user.challenge.mark(window.user.challenge.order[0], WIN)
+def answer_dialogs(yes, typed=None, press=None):
+    """Answers the yes/no question, types into the second dialog and clicks `press`.
 
-    def reply():
+    Returns a list that gets the state of the red button after typing."""
+    enabled = []
+
+    def second():
+        dialog = QApplication.activeModalWidget()
+        assert isinstance(dialog, TypeToConfirm)
+        assert not dialog._confirm.isEnabled()
+        QTest.keyClicks(dialog.findChild(QLineEdit), typed)
+        enabled.append(dialog._confirm.isEnabled())
+        if press:
+            click(dialog, press)
+        else:
+            QTest.keyClick(dialog.findChild(QLineEdit), Qt.Key.Key_Return)
+        if dialog.isVisible():  # Enter did nothing
+            dialog.reject()
+
+    def first():
         box = QApplication.activeModalWidget()
         assert isinstance(box, QMessageBox)
-        next(b for b in box.buttons() if b.text() == answer).click()
+        if yes:
+            QTimer.singleShot(50, second)
+        choice = QMessageBox.StandardButton.Yes if yes else QMessageBox.StandardButton.No
+        box.button(choice).click()
 
-    QTimer.singleShot(50, reply)
-    click(window, "New challenge")
-    assert bool(window.user.challenge.marks) is kept
+    QTimer.singleShot(50, first)
+    return enabled
+
+
+# yes/no answer, typed text, clicked button (None = Enter), whether it is deleted
+CONFIRMATIONS = [
+    (False, None, None, False),
+    (True, "", None, False),
+    (True, "{lower}", None, False),
+    (True, "{phrase}X", None, False),
+    (True, "{phrase}", "Cancel", False),
+    (True, "{phrase}", None, True),
+    (True, "{phrase}", "{action}", True),
+]
+
+
+def fill(text, phrase, action):
+    return text and text.format(phrase=phrase, lower=phrase.lower(), action=action)
+
+
+@pytest.mark.parametrize("yes, typed, press, deleted", CONFIRMATIONS)
+def test_delete_all_statistics(open_app, yes, typed, press, deleted):
+    window = open_app()
+    for kills in (1, 4):
+        window.user.add_match(Match(kills, "nurse"))
+    window.open_killer("nurse")
+    window.arrow.click()
+    QTest.qWait(250)
+    typed, press = (fill(t, "DELETE ALL STATISTICS", "Delete") for t in (typed, press))
+    enabled = answer_dialogs(yes, typed, press)
+    click(window.drawer, "Delete all statistics")
+    QTest.qWait(50)
+    assert enabled == ([typed == "DELETE ALL STATISTICS"] if yes else [])
+    assert len(window.user.matches) == (0 if deleted else 2)
+    assert ("62%" in texts(window.killer_page)) is not deleted
+    assert_nothing_is_squeezed(window.drawer)
+    window.close()
+    assert len(open_app().user.matches) == (0 if deleted else 2)
+
+
+@pytest.mark.parametrize("yes, typed, press, deleted", CONFIRMATIONS)
+def test_reset_win_challenge(open_app, yes, typed, press, deleted):
+    window = open_app()
+    window.user.add_match(Match(3))
+    window.open_win_challenge()
+    assert not window.challenge_page._reset.isVisible()  # nothing to reset yet
+    mark_all(window, lambda k: "Win")
+    window.challenge_page._advance.click()
+    QTest.qWait(20)
+    typed, press = (fill(t, "RESET WIN CHALLENGE", "Reset") for t in (typed, press))
+    enabled = answer_dialogs(yes, typed, press)
+    click(window, "Reset challenge")
+    assert enabled == ([typed == "RESET WIN CHALLENGE"] if yes else [])
+    assert window.user.challenge.finished is not deleted
+    assert bool(window.user.challenge.won) is not deleted
+    assert len(window.user.matches) == 1  # the statistics are never touched
 
 
 def test_portrait_appears_while_running(open_app, tmp_path):

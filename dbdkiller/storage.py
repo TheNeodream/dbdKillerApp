@@ -35,6 +35,9 @@ class UserData:
     def delete_match(self, match_id: str) -> None:
         self._save_matches([m for m in self.matches if m.id != match_id])
 
+    def delete_all_matches(self) -> None:
+        self._save_matches([])
+
     def set_owned(self, killer_id: str, owned: bool) -> None:
         not_owned = self.not_owned - {killer_id} if owned else self.not_owned | {killer_id}
         self._save("settings.json", {"not_owned": sorted(not_owned)})

@@ -8,3 +8,5 @@ userdata/*
 !userdata/.gitkeep
 portraits/*
 !portraits/.gitkeep
+icons/*
+!icons/.gitkeep

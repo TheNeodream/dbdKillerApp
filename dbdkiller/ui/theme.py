@@ -14,6 +14,7 @@ GREEN_HOVER = "#27a351"
 RED = "#b3202a"
 RED_HOVER = "#cf2b36"
 
+PERK_COLOR = "#5f3680"
 RARITY_COLORS = {
     "Common": "#8a6a4f",
     "Uncommon": "#4c9a3f",
@@ -65,7 +66,9 @@ QPushButton[kind="green"]:hover {{ background: {GREEN_HOVER}; }}
 QPushButton[kind="red"] {{ background: {RED}; border-color: {RED}; }}
 QPushButton[kind="red"]:hover {{ background: {RED_HOVER}; }}
 QPushButton[kind="green"]:focus, QPushButton[kind="red"]:focus {{ border-color: white; }}
-QPushButton[kind="green"]:disabled {{ color: #6d6b68; background: #202023; border-color: #2c2c30; }}
+QPushButton[kind="green"]:disabled, QPushButton[kind="red"]:disabled {{
+    color: #6d6b68; background: #202023; border-color: #2c2c30;
+}}
 QPushButton[kind="quiet"] {{ background: transparent; border-color: transparent; color: {MUTED}; }}
 QPushButton[kind="quiet"]:hover {{ color: {TEXT}; background: {RAISED}; }}
 QPushButton[kind="quiet"]:focus {{ border-color: {TEXT}; }}
@@ -82,11 +85,11 @@ QPushButton[mark="kills"] {{
 }}
 QPushButton[mark="kills"]:checked {{ background: {TEXT}; color: {BG}; border-color: {TEXT}; }}
 
-QComboBox {{
+QComboBox, QLineEdit {{
     background: {RAISED}; border: 1px solid {LINE}; border-radius: 6px;
     padding: 8px 12px; min-height: 20px;
 }}
-QComboBox:focus {{ border-color: {TEXT}; }}
+QComboBox:focus, QLineEdit:focus {{ border-color: {TEXT}; }}
 QComboBox::drop-down {{ border: none; width: 28px; }}
 QComboBox QAbstractItemView {{
     background: {RAISED}; border: 1px solid {LINE}; selection-background-color: #45454c;

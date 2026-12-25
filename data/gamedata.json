@@ -6,91 +6,121 @@
    "id": "trapper",
    "name": "Trapper",
    "real_name": "Evan MacMillan",
+   "portrait": "K01_TheTrapper_Portrait.png",
    "perks": [
-    "Unnerving Presence",
-    "Brutal Strength",
-    "Agitation"
+    {
+     "name": "Unnerving Presence",
+     "icon": "IconPerks_unnervingPresence.png"
+    },
+    {
+     "name": "Brutal Strength",
+     "icon": "IconPerks_brutalStrength.png"
+    },
+    {
+     "name": "Agitation",
+     "icon": "IconPerks_agitation.png"
+    }
    ],
    "addons": [
     {
      "name": "Bear Oil",
-     "rarity": "Common"
+     "rarity": "Common",
+     "icon": "IconAddon_bearOil.png"
     },
     {
      "name": "Makeshift Wrap",
-     "rarity": "Common"
+     "rarity": "Common",
+     "icon": "IconAddon_makeshiftWrap.png"
     },
     {
      "name": "Padded Jaws",
-     "rarity": "Common"
+     "rarity": "Common",
+     "icon": "IconAddon_paddedJaws.png"
     },
     {
      "name": "Trapper Gloves",
-     "rarity": "Common"
+     "rarity": "Common",
+     "icon": "IconAddon_trapperGloves.png"
     },
     {
      "name": "4-Coil Spring Kit",
-     "rarity": "Uncommon"
+     "rarity": "Uncommon",
+     "icon": "IconAddon_4-coilSpringKit.png"
     },
     {
      "name": "Coffee Grounds",
-     "rarity": "Uncommon"
+     "rarity": "Uncommon",
+     "icon": "IconAddon_coffeeGrounds.png"
     },
     {
      "name": "Lengthened Jaws",
-     "rarity": "Uncommon"
+     "rarity": "Uncommon",
+     "icon": "IconAddon_lengthenedJaws.png"
     },
     {
      "name": "Serrated Jaws",
-     "rarity": "Uncommon"
+     "rarity": "Uncommon",
+     "icon": "IconAddon_serratedJaws.png"
     },
     {
      "name": "Wax Brick",
-     "rarity": "Uncommon"
+     "rarity": "Uncommon",
+     "icon": "IconAddon_waxBrick.png"
     },
     {
      "name": "Fastening Tools",
-     "rarity": "Rare"
+     "rarity": "Rare",
+     "icon": "IconAddon_fasteningTools.png"
     },
     {
      "name": "Rusted Jaws",
-     "rarity": "Rare"
+     "rarity": "Rare",
+     "icon": "IconAddon_rustedJaws.png"
     },
     {
      "name": "Secondary Coil",
-     "rarity": "Rare"
+     "rarity": "Rare",
+     "icon": "IconAddon_secondaryCoil.png"
     },
     {
      "name": "Tar Bottle",
-     "rarity": "Rare"
+     "rarity": "Rare",
+     "icon": "IconAddon_tarBottle.png"
     },
     {
      "name": "Trapper Bag",
-     "rarity": "Rare"
+     "rarity": "Rare",
+     "icon": "IconAddon_trapperBag.png"
     },
     {
      "name": "Honing Stone",
-     "rarity": "Very Rare"
+     "rarity": "Very Rare",
+     "icon": "IconAddon_honingStone.png"
     },
     {
      "name": "Oily Coil",
-     "rarity": "Very Rare"
+     "rarity": "Very Rare",
+     "icon": "IconAddon_oilyCoil.png"
     },
     {
      "name": "Tension Spring",
-     "rarity": "Very Rare"
+     "rarity": "Very Rare",
+     "icon": "IconAddon_tensionSpring.png"
     },
     {
      "name": "Trapper Sack",
-     "rarity": "Very Rare"
+     "rarity": "Very Rare",
+     "icon": "IconAddon_trapperSack.png"
     },
     {
      "name": "Bloody Coil",
-     "rarity": "Visceral"
+     "rarity": "Visceral",
+     "icon": "IconAddon_bloodyCoil.png"
     },
     {
      "name": "Iridescent Stone",
-     "rarity": "Visceral"
+     "rarity": "Visceral",
+     "icon": "IconAddon_iridescentStone.png"
     }
    ]
   },
@@ -98,91 +128,121 @@
    "id": "wraith",
    "name": "Wraith",
    "real_name": "Philip Ojomo",
+   "portrait": "K02_TheWraith_Portrait.png",
    "perks": [
-    "Predator",
-    "Bloodhound",
-    "Shadowborn"
+    {
+     "name": "Predator",
+     "icon": "IconPerks_predator.png"
+    },
+    {
+     "name": "Bloodhound",
+     "icon": "IconPerks_bloodhound.png"
+    },
+    {
+     "name": "Shadowborn",
+     "icon": "IconPerks_shadowborn.png"
+    }
    ],
    "addons": [
     {
      "name": "\"The Beast\" - Soot",
-     "rarity": "Common"
+     "rarity": "Common",
+     "icon": "IconAddon_theBeast-Soot.png"
     },
     {
      "name": "\"The Ghost\" - Soot",
-     "rarity": "Common"
+     "rarity": "Common",
+     "icon": "IconAddon_theGhost-Soot.png"
     },
     {
      "name": "\"The Hound\" - Soot",
-     "rarity": "Common"
+     "rarity": "Common",
+     "icon": "IconAddon_theHound-Soot.png"
     },
     {
      "name": "\"The Serpent\" - Soot",
-     "rarity": "Common"
+     "rarity": "Common",
+     "icon": "IconAddon_theSerpent-Soot.png"
     },
     {
      "name": "\"Blind Warrior\" - Mud",
-     "rarity": "Uncommon"
+     "rarity": "Uncommon",
+     "icon": "IconAddon_blindWarrior-Mud.png"
     },
     {
      "name": "\"Blink\" - Mud",
-     "rarity": "Uncommon"
+     "rarity": "Uncommon",
+     "icon": "IconAddon_blink-Mud.png"
     },
     {
      "name": "\"Swift Hunt\" - Mud",
-     "rarity": "Uncommon"
+     "rarity": "Uncommon",
+     "icon": "IconAddon_swiftHunt-Mud.png"
     },
     {
      "name": "\"Windstorm\" - Mud",
-     "rarity": "Uncommon"
+     "rarity": "Uncommon",
+     "icon": "IconAddon_windstorm-Mud.png"
     },
     {
      "name": "Bone Clapper",
-     "rarity": "Uncommon"
+     "rarity": "Uncommon",
+     "icon": "IconAddon_boneClapper.png"
     },
     {
      "name": "\"Blind Warrior\" - White",
-     "rarity": "Rare"
+     "rarity": "Rare",
+     "icon": "IconAddon_blindWarrior-White.png"
     },
     {
      "name": "\"Blink\" - White",
-     "rarity": "Rare"
+     "rarity": "Rare",
+     "icon": "IconAddon_blink-White.png"
     },
     {
      "name": "\"Shadow Dance\" - White",
-     "rarity": "Rare"
+     "rarity": "Rare",
+     "icon": "IconAddon_shadowDance-White.png"
     },
     {
      "name": "\"Swift Hunt\" - White",
-     "rarity": "Rare"
+     "rarity": "Rare",
+     "icon": "IconAddon_swiftHunt-White.png"
     },
     {
      "name": "\"Windstorm\" - White",
-     "rarity": "Rare"
+     "rarity": "Rare",
+     "icon": "IconAddon_windstorm-White.png"
     },
     {
      "name": "\"All Seeing\" - Blood",
-     "rarity": "Very Rare"
+     "rarity": "Very Rare",
+     "icon": "IconAddon_allSeeing-Blood.png"
     },
     {
      "name": "\"Shadow Dance\" - Blood",
-     "rarity": "Very Rare"
+     "rarity": "Very Rare",
+     "icon": "IconAddon_shadowDance-Blood.png"
     },
     {
      "name": "\"Swift Hunt\" - Blood",
-     "rarity": "Very Rare"
+     "rarity": "Very Rare",
+     "icon": "IconAddon_swiftHunt-Blood.png"
     },
     {
      "name": "\"Windstorm\" - Blood",
-     "rarity": "Very Rare"
+     "rarity": "Very Rare",
+     "icon": "IconAddon_windstorm-Blood.png"
     },
     {
      "name": "\"All Seeing\" - Spirit",
-     "rarity": "Visceral"
+     "rarity": "Visceral",
+     "icon": "IconAddon_allSeeing-Spirit.png"
     },
     {
      "name": "Coxcombed Clapper",
-     "rarity": "Visceral"
+     "rarity": "Visceral",
+     "icon": "IconAddon_coxcombedClapper.png"
     }
    ]
   },
@@ -190,91 +250,121 @@
    "id": "hillbilly",
    "name": "Hillbilly",
    "real_name": "Max Thompson Jr.",
+   "portrait": "K03_TheHillbilly_Portrait.png",
    "perks": [
-    "Enduring",
-    "Lightborn",
-    "Tinkerer"
+    {
+     "name": "Enduring",
+     "icon": "IconPerks_enduring.png"
+    },
+    {
+     "name": "Lightborn",
+     "icon": "IconPerks_lightborn.png"
+    },
+    {
+     "name": "Tinkerer",
+     "icon": "IconPerks_tinkerer.png"
+    }
    ],
    "addons": [
     {
      "name": "Counterweight",
-     "rarity": "Common"
+     "rarity": "Common",
+     "icon": "IconAddon_counterweight.png"
     },
     {
      "name": "Cracked Primer Bulb",
-     "rarity": "Common"
+     "rarity": "Common",
+     "icon": "IconAddon_crackedPrimerBulb.png"
     },
     {
      "name": "Discarded Air Filter",
-     "rarity": "Common"
+     "rarity": "Common",
+     "icon": "IconAddon_discardedAirFilter.png"
     },
     {
      "name": "Steel Toe Boots",
-     "rarity": "Common"
+     "rarity": "Common",
+     "icon": "IconAddon_steelToeBoots.png"
     },
     {
      "name": "Clogged Intake",
-     "rarity": "Uncommon"
+     "rarity": "Uncommon",
+     "icon": "IconAddon_cloggedIntake.png"
     },
     {
      "name": "Greased Throttle",
-     "rarity": "Uncommon"
+     "rarity": "Uncommon",
+     "icon": "IconAddon_greasedThrottle.png"
     },
     {
      "name": "High-Speed Idler Screw",
-     "rarity": "Uncommon"
+     "rarity": "Uncommon",
+     "icon": "IconAddon_highSpeedIdlerScrew.png"
     },
     {
      "name": "Off-Brand Motor Oil",
-     "rarity": "Uncommon"
+     "rarity": "Uncommon",
+     "icon": "IconAddon_off-brandMotorOil.png"
     },
     {
      "name": "Thermal Casing",
-     "rarity": "Uncommon"
+     "rarity": "Uncommon",
+     "icon": "IconAddon_thermalCasing.png"
     },
     {
      "name": "Begrimed Chains",
-     "rarity": "Rare"
+     "rarity": "Rare",
+     "icon": "IconAddon_begrimedChains.png"
     },
     {
      "name": "Dad's Boots",
-     "rarity": "Rare"
+     "rarity": "Rare",
+     "icon": "IconAddon_dadsBoots.png"
     },
     {
      "name": "Low Kickback Chains",
-     "rarity": "Rare"
+     "rarity": "Rare",
+     "icon": "IconAddon_lowKickbackChains.png"
     },
     {
      "name": "Ragged Engine",
-     "rarity": "Rare"
+     "rarity": "Rare",
+     "icon": "IconAddon_raggedEngine.png"
     },
     {
      "name": "The Thompsons' Mix",
-     "rarity": "Rare"
+     "rarity": "Rare",
+     "icon": "IconAddon_theThompsonsMix.png"
     },
     {
      "name": "Apex Muffler",
-     "rarity": "Very Rare"
+     "rarity": "Very Rare",
+     "icon": "IconAddon_apexMuffler.png"
     },
     {
      "name": "Filthy Slippers",
-     "rarity": "Very Rare"
+     "rarity": "Very Rare",
+     "icon": "IconAddon_filthySlippers.png"
     },
     {
      "name": "LoPro Chains",
-     "rarity": "Very Rare"
+     "rarity": "Very Rare",
+     "icon": "IconAddon_loProChains.png"
     },
     {
      "name": "Spiked Boots",
-     "rarity": "Very Rare"
+     "rarity": "Very Rare",
+     "icon": "IconAddon_spikedBoots.png"
     },
     {
      "name": "Iridescent Engravings",
-     "rarity": "Visceral"
+     "rarity": "Visceral",
+     "icon": "IconAddon_iridescentEngravings.png"
     },
     {
      "name": "Tuned Carburettor",
-     "rarity": "Visceral"
+     "rarity": "Visceral",
+     "icon": "IconAddon_tunedCarburettor.png"
     }
    ]
   },
@@ -282,91 +372,121 @@
    "id": "nurse",
    "name": "Nurse",
    "real_name": "Sally Smithson",
+   "portrait": "K04_TheNurse_Portrait.png",
    "perks": [
-    "Stridor",
-    "Thanatophobia",
-    "A Nurse's Calling"
+    {
+     "name": "Stridor",
+     "icon": "IconPerks_stridor.png"
+    },
+    {
+     "name": "Thanatophobia",
+     "icon": "IconPerks_thanatophobia.png"
+    },
+    {
+     "name": "A Nurse's Calling",
+     "icon": "IconPerks_aNursesCalling.png"
+    }
    ],
    "addons": [
     {
      "name": "Metal Spoon",
-     "rarity": "Common"
+     "rarity": "Common",
+     "icon": "IconAddon_metalSpoon.png"
     },
     {
      "name": "Plaid Flannel",
-     "rarity": "Common"
+     "rarity": "Common",
+     "icon": "IconAddon_plaidFlannel.png"
     },
     {
      "name": "White Nit Comb",
-     "rarity": "Common"
+     "rarity": "Common",
+     "icon": "IconAddon_whiteNitComb.png"
     },
     {
      "name": "Wooden Horse",
-     "rarity": "Common"
+     "rarity": "Common",
+     "icon": "IconAddon_woodenHorse.png"
     },
     {
      "name": "Bad Man Keepsake",
-     "rarity": "Uncommon"
+     "rarity": "Uncommon",
+     "icon": "IconAddon_badManKeepsake.png"
     },
     {
      "name": "Catatonic Boy's Treasure",
-     "rarity": "Uncommon"
+     "rarity": "Uncommon",
+     "icon": "IconAddon_catatonicBoysTreasure.png"
     },
     {
      "name": "Dark Cincture",
-     "rarity": "Uncommon"
+     "rarity": "Uncommon",
+     "icon": "IconAddon_darkCincture.png"
     },
     {
      "name": "Dull Bracelet",
-     "rarity": "Uncommon"
+     "rarity": "Uncommon",
+     "icon": "IconAddon_dullBracelet.png"
     },
     {
      "name": "Pocket Watch",
-     "rarity": "Uncommon"
+     "rarity": "Uncommon",
+     "icon": "IconAddon_pocketWatchSpencersLastBreath.png"
     },
     {
      "name": "Anxious Gasp",
-     "rarity": "Rare"
+     "rarity": "Rare",
+     "icon": "IconAddon_anxiousGasp.png"
     },
     {
      "name": "Ataxic Respiration",
-     "rarity": "Rare"
+     "rarity": "Rare",
+     "icon": "IconAddon_ataxicRespiration.png"
     },
     {
      "name": "Fragile Wheeze",
-     "rarity": "Rare"
+     "rarity": "Rare",
+     "icon": "IconAddon_fragileWheeze.png"
     },
     {
      "name": "Heavy Panting",
-     "rarity": "Rare"
+     "rarity": "Rare",
+     "icon": "IconAddon_heavyPanting.png"
     },
     {
      "name": "Spasmodic Breath",
-     "rarity": "Rare"
+     "rarity": "Rare",
+     "icon": "IconAddon_spasmodicBreath.png"
     },
     {
      "name": "\"Bad Man's\" Last Breath",
-     "rarity": "Very Rare"
+     "rarity": "Very Rare",
+     "icon": "IconAddon_badMansLastBreath.png"
     },
     {
      "name": "Campbell's Last Breath",
-     "rarity": "Very Rare"
+     "rarity": "Very Rare",
+     "icon": "IconAddon_campbellsLastBreath.png"
     },
     {
      "name": "Jenner's Last Breath",
-     "rarity": "Very Rare"
+     "rarity": "Very Rare",
+     "icon": "IconAddon_jennersLastBreath.png"
     },
     {
      "name": "Kavanagh's Last Breath",
-     "rarity": "Very Rare"
+     "rarity": "Very Rare",
+     "icon": "IconAddon_kavanaghsLastBreath.png"
     },
     {
      "name": "Matchbox",
-     "rarity": "Visceral"
+     "rarity": "Visceral",
+     "icon": "IconAddon_matchbox.png"
     },
     {
      "name": "Torn Bookmark",
-     "rarity": "Visceral"
+     "rarity": "Visceral",
+     "icon": "IconAddon_tornBookmark.png"
     }
    ]
   },
@@ -374,91 +494,121 @@
    "id": "shape",
    "name": "Shape",
    "real_name": "Michael Myers",
+   "portrait": "K05_TheShape_Portrait.png",
    "perks": [
-    "Save the Best for Last",
-    "Play with Your Food",
-    "Dying Light"
+    {
+     "name": "Save the Best for Last",
+     "icon": "IconPerks_saveTheBestForLast.png"
+    },
+    {
+     "name": "Play with Your Food",
+     "icon": "IconPerks_playWithYourFood.png"
+    },
+    {
+     "name": "Dying Light",
+     "icon": "IconPerks_dyingLight.png"
+    }
    ],
    "addons": [
     {
      "name": "Blond Hair",
-     "rarity": "Common"
+     "rarity": "Common",
+     "icon": "IconAddon_blondHair.png"
     },
     {
      "name": "Boyfriend's Memo",
-     "rarity": "Common"
+     "rarity": "Common",
+     "icon": "IconAddon_boyfriendsMemo.png"
     },
     {
      "name": "Memorial Flower",
-     "rarity": "Common"
+     "rarity": "Common",
+     "icon": "IconAddon_memorialFlower.png"
     },
     {
      "name": "Tacky Earrings",
-     "rarity": "Common"
+     "rarity": "Common",
+     "icon": "IconAddon_tackyEarrings.png"
     },
     {
      "name": "Dead Rabbit",
-     "rarity": "Uncommon"
+     "rarity": "Uncommon",
+     "icon": "IconAddon_deadRabbit.png"
     },
     {
      "name": "Fragrant Tuft of Hair",
-     "rarity": "Uncommon"
+     "rarity": "Uncommon",
+     "icon": "IconAddon_fragrantTuftOfHair.png"
     },
     {
      "name": "Glass Fragment",
-     "rarity": "Uncommon"
+     "rarity": "Uncommon",
+     "icon": "IconAddon_glassFragment.png"
     },
     {
      "name": "Hair Brush",
-     "rarity": "Uncommon"
+     "rarity": "Uncommon",
+     "icon": "IconAddon_hairBrush.png"
     },
     {
      "name": "Jewellery",
-     "rarity": "Uncommon"
+     "rarity": "Uncommon",
+     "icon": "IconAddon_jewellery.png"
     },
     {
      "name": "Hair Bow",
-     "rarity": "Rare"
+     "rarity": "Rare",
+     "icon": "IconAddon_hairBow.png"
     },
     {
      "name": "J. Myers Memorial",
-     "rarity": "Rare"
+     "rarity": "Rare",
+     "icon": "IconAddon_jMyersMemorial.png"
     },
     {
      "name": "Jewellery Box",
-     "rarity": "Rare"
+     "rarity": "Rare",
+     "icon": "IconAddon_jewelleryBox.png"
     },
     {
      "name": "Judith's Journal",
-     "rarity": "Rare"
+     "rarity": "Rare",
+     "icon": "IconAddon_judithsJournal.png"
     },
     {
      "name": "Mirror Shard",
-     "rarity": "Rare"
+     "rarity": "Rare",
+     "icon": "IconAddon_mirrorShard.png"
     },
     {
      "name": "Lock of Hair",
-     "rarity": "Very Rare"
+     "rarity": "Very Rare",
+     "icon": "IconAddon_lockOfHair.png"
     },
     {
      "name": "Reflective Fragment",
-     "rarity": "Very Rare"
+     "rarity": "Very Rare",
+     "icon": "IconAddon_reflectiveFragment.png"
     },
     {
      "name": "Tombstone Piece",
-     "rarity": "Very Rare"
+     "rarity": "Very Rare",
+     "icon": "IconAddon_tombstonePiece.png"
     },
     {
      "name": "Vanity Mirror",
-     "rarity": "Very Rare"
+     "rarity": "Very Rare",
+     "icon": "IconAddon_vanityMirror.png"
     },
     {
      "name": "Judith's Tombstone",
-     "rarity": "Visceral"
+     "rarity": "Visceral",
+     "icon": "IconAddon_judithsTombstone.png"
     },
     {
      "name": "Scratched Mirror",
-     "rarity": "Visceral"
+     "rarity": "Visceral",
+     "icon": "IconAddon_scratchedMirror.png"
     }
    ]
   },
@@ -466,91 +616,121 @@
    "id": "hag",
    "name": "Hag",
    "real_name": "Lisa Sherwood",
+   "portrait": "K06_TheHag_Portrait.png",
    "perks": [
-    "Hex: The Third Seal",
-    "Hex: Ruin",
-    "Hex: Devour Hope"
+    {
+     "name": "Hex: The Third Seal",
+     "icon": "IconPerks_hexTheThirdSeal.png"
+    },
+    {
+     "name": "Hex: Ruin",
+     "icon": "IconPerks_hexRuin.png"
+    },
+    {
+     "name": "Hex: Devour Hope",
+     "icon": "IconPerks_hexDevourHope.png"
+    }
    ],
    "addons": [
     {
      "name": "Bog Water",
-     "rarity": "Common"
+     "rarity": "Common",
+     "icon": "IconAddon_bogWater.png"
     },
     {
      "name": "Dead Fly Mud",
-     "rarity": "Common"
+     "rarity": "Common",
+     "icon": "IconAddon_deadFlyMud.png"
     },
     {
      "name": "Powdered Eggshell",
-     "rarity": "Common"
+     "rarity": "Common",
+     "icon": "IconAddon_powderedEggshell.png"
     },
     {
      "name": "Rope Necklet",
-     "rarity": "Common"
+     "rarity": "Common",
+     "icon": "IconAddon_ropeNecklet.png"
     },
     {
      "name": "Bloodied Water",
-     "rarity": "Uncommon"
+     "rarity": "Uncommon",
+     "icon": "IconAddon_bloodiedWater.png"
     },
     {
      "name": "Cypress Necklet",
-     "rarity": "Uncommon"
+     "rarity": "Uncommon",
+     "icon": "IconAddon_cypressNecklet.png"
     },
     {
      "name": "Dragonfly Wings",
-     "rarity": "Uncommon"
+     "rarity": "Uncommon",
+     "icon": "IconAddon_dragonflyWings.png"
     },
     {
      "name": "Half Eggshell",
-     "rarity": "Uncommon"
+     "rarity": "Uncommon",
+     "icon": "IconAddon_halfEggshell.png"
     },
     {
      "name": "Pussy Willow Catkins",
-     "rarity": "Uncommon"
+     "rarity": "Uncommon",
+     "icon": "IconAddon_pussyWillowCatkins.png"
     },
     {
      "name": "Bloodied Mud",
-     "rarity": "Rare"
+     "rarity": "Rare",
+     "icon": "IconAddon_bloodiedMud.png"
     },
     {
      "name": "Cracked Turtle Egg",
-     "rarity": "Rare"
+     "rarity": "Rare",
+     "icon": "IconAddon_crackedTurtleEgg.png"
     },
     {
      "name": "Dried Cicada",
-     "rarity": "Rare"
+     "rarity": "Rare",
+     "icon": "IconAddon_driedCicada.png"
     },
     {
      "name": "Swamp Orchid Necklet",
-     "rarity": "Rare"
+     "rarity": "Rare",
+     "icon": "IconAddon_swampOrchidNecklet.png"
     },
     {
      "name": "Willow Wreath",
-     "rarity": "Rare"
+     "rarity": "Rare",
+     "icon": "IconAddon_willowWreath.png"
     },
     {
      "name": "Disfigured Ear",
-     "rarity": "Very Rare"
+     "rarity": "Very Rare",
+     "icon": "IconAddon_disfiguredEar.png"
     },
     {
      "name": "Grandma's Heart",
-     "rarity": "Very Rare"
+     "rarity": "Very Rare",
+     "icon": "IconAddon_granmasHeart.png"
     },
     {
      "name": "Rusty Shackles",
-     "rarity": "Very Rare"
+     "rarity": "Very Rare",
+     "icon": "IconAddon_rustyShackles.png"
     },
     {
      "name": "Scarred Hand",
-     "rarity": "Very Rare"
+     "rarity": "Very Rare",
+     "icon": "IconAddon_scarredHand.png"
     },
     {
      "name": "Mint Rag",
-     "rarity": "Visceral"
+     "rarity": "Visceral",
+     "icon": "IconAddon_mintRag.png"
     },
     {
      "name": "Waterlogged Shoe",
-     "rarity": "Visceral"
+     "rarity": "Visceral",
+     "icon": "IconAddon_waterloggedShoe.png"
     }
    ]
   },
@@ -558,91 +738,121 @@
    "id": "doctor",
    "name": "Doctor",
    "real_name": "Herman Carter",
+   "portrait": "K07_TheDoctor_Portrait.png",
    "perks": [
-    "Overwhelming Presence",
-    "Monitor & Abuse",
-    "Overcharge"
+    {
+     "name": "Overwhelming Presence",
+     "icon": "IconPerks_overwhelmingPresence.png"
+    },
+    {
+     "name": "Monitor & Abuse",
+     "icon": "IconPerks_monitorAndAbuse.png"
+    },
+    {
+     "name": "Overcharge",
+     "icon": "IconPerks_overcharge.png"
+    }
    ],
    "addons": [
     {
      "name": "\"Calm\" - Class I",
-     "rarity": "Common"
+     "rarity": "Common",
+     "icon": "IconAddon_calmClassI.png"
     },
     {
      "name": "\"Order\" - Class I",
-     "rarity": "Common"
+     "rarity": "Common",
+     "icon": "IconAddon_orderClassI.png"
     },
     {
      "name": "Maple Knight",
-     "rarity": "Common"
+     "rarity": "Common",
+     "icon": "IconAddon_mapleKnight.png"
     },
     {
      "name": "Mouldy Electrode",
-     "rarity": "Common"
+     "rarity": "Common",
+     "icon": "IconAddon_mouldyElectrode.png"
     },
     {
      "name": "\"Calm\" - Class II",
-     "rarity": "Uncommon"
+     "rarity": "Uncommon",
+     "icon": "IconAddon_calmClassII.png"
     },
     {
      "name": "\"Discipline\" - Class II",
-     "rarity": "Uncommon"
+     "rarity": "Uncommon",
+     "icon": "IconAddon_disciplineClassII.png"
     },
     {
      "name": "\"Order\" - Class II",
-     "rarity": "Uncommon"
+     "rarity": "Uncommon",
+     "icon": "IconAddon_orderClassII.png"
     },
     {
      "name": "\"Restraint\" - Class II",
-     "rarity": "Uncommon"
+     "rarity": "Uncommon",
+     "icon": "IconAddon_restraintClassII.png"
     },
     {
      "name": "Polished Electrode",
-     "rarity": "Uncommon"
+     "rarity": "Uncommon",
+     "icon": "IconAddon_polishedElectrode.png"
     },
     {
      "name": "\"Discipline\" - Class III",
-     "rarity": "Rare"
+     "rarity": "Rare",
+     "icon": "IconAddon_disciplineClassIII.png"
     },
     {
      "name": "\"Restraint\" - Class III",
-     "rarity": "Rare"
+     "rarity": "Rare",
+     "icon": "IconAddon_restraintClassIII.png"
     },
     {
      "name": "High Stimulus Electrode",
-     "rarity": "Rare"
+     "rarity": "Rare",
+     "icon": "IconAddon_highStimulusElectrode.png"
     },
     {
      "name": "Interview Tape",
-     "rarity": "Rare"
+     "rarity": "Rare",
+     "icon": "IconAddon_interviewTape.png"
     },
     {
      "name": "Scrapped Tape",
-     "rarity": "Rare"
+     "rarity": "Rare",
+     "icon": "IconAddon_scrappedTape.png"
     },
     {
      "name": "\"Calm\" - Carter's Notes",
-     "rarity": "Very Rare"
+     "rarity": "Very Rare",
+     "icon": "IconAddon_calmCartersNotes.png"
     },
     {
      "name": "\"Discipline\" - Carter's Notes",
-     "rarity": "Very Rare"
+     "rarity": "Very Rare",
+     "icon": "IconAddon_disciplineCartersNotes.png"
     },
     {
      "name": "\"Order\" - Carter's Notes",
-     "rarity": "Very Rare"
+     "rarity": "Very Rare",
+     "icon": "IconAddon_orderCartersNotes.png"
     },
     {
      "name": "\"Restraint\" - Carter's Notes",
-     "rarity": "Very Rare"
+     "rarity": "Very Rare",
+     "icon": "IconAddon_restraintCartersNotes.png"
     },
     {
      "name": "Iridescent King",
-     "rarity": "Visceral"
+     "rarity": "Visceral",
+     "icon": "IconAddon_iridescentKing.png"
     },
     {
      "name": "Iridescent Queen",
-     "rarity": "Visceral"
+     "rarity": "Visceral",
+     "icon": "IconAddon_iridescentQueen.png"
     }
    ]
   },
@@ -650,91 +860,121 @@
    "id": "huntress",
    "name": "Huntress",
    "real_name": "Anna",
+   "portrait": "K08_TheHuntress_Portrait.png",
    "perks": [
-    "Beast of Prey",
-    "Territorial Imperative",
-    "Hex: Huntress Lullaby"
+    {
+     "name": "Beast of Prey",
+     "icon": "IconPerks_beastOfPrey.png"
+    },
+    {
+     "name": "Territorial Imperative",
+     "icon": "IconPerks_territorialImperative.png"
+    },
+    {
+     "name": "Hex: Huntress Lullaby",
+     "icon": "IconPerks_hexHuntressLullaby.png"
+    }
    ],
    "addons": [
     {
      "name": "Amanita Toxin",
-     "rarity": "Common"
+     "rarity": "Common",
+     "icon": "IconAddon_amanitaToxin.png"
     },
     {
      "name": "Bandaged Haft",
-     "rarity": "Common"
+     "rarity": "Common",
+     "icon": "IconAddon_bandagedHaft.png"
     },
     {
      "name": "Coarse Stone",
-     "rarity": "Common"
+     "rarity": "Common",
+     "icon": "IconAddon_coarseStone.png"
     },
     {
      "name": "Yellowed Cloth",
-     "rarity": "Common"
+     "rarity": "Common",
+     "icon": "IconAddon_yellowedCloth.png"
     },
     {
      "name": "Leather Loop",
-     "rarity": "Uncommon"
+     "rarity": "Uncommon",
+     "icon": "IconAddon_leatherLoop.png"
     },
     {
      "name": "Manna Grass Braid",
-     "rarity": "Uncommon"
+     "rarity": "Uncommon",
+     "icon": "IconAddon_mannaGrassBraid.png"
     },
     {
      "name": "Oak Haft",
-     "rarity": "Uncommon"
+     "rarity": "Uncommon",
+     "icon": "IconAddon_oakHaft.png"
     },
     {
      "name": "Shiny Pin",
-     "rarity": "Uncommon"
+     "rarity": "Uncommon",
+     "icon": "IconAddon_shinyPin.png"
     },
     {
      "name": "Weighted Head",
-     "rarity": "Uncommon"
+     "rarity": "Uncommon",
+     "icon": "IconAddon_weightedHead.png"
     },
     {
      "name": "Deerskin Gloves",
-     "rarity": "Rare"
+     "rarity": "Rare",
+     "icon": "IconAddon_deerskinGloves.png"
     },
     {
      "name": "Flower Babushka",
-     "rarity": "Rare"
+     "rarity": "Rare",
+     "icon": "IconAddon_flowerBabushka.png"
     },
     {
      "name": "Rose Root",
-     "rarity": "Rare"
+     "rarity": "Rare",
+     "icon": "IconAddon_roseRoot.png"
     },
     {
      "name": "Rusty Head",
-     "rarity": "Rare"
+     "rarity": "Rare",
+     "icon": "IconAddon_rustyHead.png"
     },
     {
      "name": "Venomous Concoction",
-     "rarity": "Rare"
+     "rarity": "Rare",
+     "icon": "IconAddon_venomousConcoction.png"
     },
     {
      "name": "Begrimed Head",
-     "rarity": "Very Rare"
+     "rarity": "Very Rare",
+     "icon": "IconAddon_begrimedHead.png"
     },
     {
      "name": "Glowing Concoction",
-     "rarity": "Very Rare"
+     "rarity": "Very Rare",
+     "icon": "IconAddon_glowingConcoction.png"
     },
     {
      "name": "Infantry Belt",
-     "rarity": "Very Rare"
+     "rarity": "Very Rare",
+     "icon": "IconAddon_infantryBelt.png"
     },
     {
      "name": "Wooden Fox",
-     "rarity": "Very Rare"
+     "rarity": "Very Rare",
+     "icon": "IconAddon_woodenFox.png"
     },
     {
      "name": "Iridescent Head",
-     "rarity": "Visceral"
+     "rarity": "Visceral",
+     "icon": "IconAddon_iridescentHead.png"
     },
     {
      "name": "Soldier's Puttee",
-     "rarity": "Visceral"
+     "rarity": "Visceral",
+     "icon": "IconAddon_soldiersPuttee.png"
     }
    ]
   },
@@ -742,91 +982,121 @@
    "id": "cannibal",
    "name": "Cannibal",
    "real_name": "Bubba Sawyer",
+   "portrait": "K09_TheCannibal_Portrait.png",
    "perks": [
-    "Knock Out",
-    "Barbecue & Chilli",
-    "Franklin's Demise"
+    {
+     "name": "Knock Out",
+     "icon": "IconPerks_knockOut.png"
+    },
+    {
+     "name": "Barbecue & Chilli",
+     "icon": "IconPerks_barbecueAndChilli.png"
+    },
+    {
+     "name": "Franklin's Demise",
+     "icon": "IconPerks_franklinsDemise.png"
+    }
    ],
    "addons": [
     {
      "name": "Chainsaw File",
-     "rarity": "Common"
+     "rarity": "Common",
+     "icon": "IconAddon_chainsawFile.png"
     },
     {
      "name": "Spark Plug",
-     "rarity": "Common"
+     "rarity": "Common",
+     "icon": "IconAddon_sparkPlug.png"
     },
     {
      "name": "Speed Limiter",
-     "rarity": "Common"
+     "rarity": "Common",
+     "icon": "IconAddon_speedLimiter.png"
     },
     {
      "name": "Vegetable Oil",
-     "rarity": "Common"
+     "rarity": "Common",
+     "icon": "IconAddon_vegetableOil.png"
     },
     {
      "name": "Chilli",
-     "rarity": "Uncommon"
+     "rarity": "Uncommon",
+     "icon": "IconAddon_chilli.png"
     },
     {
      "name": "Homemade Muffler",
-     "rarity": "Uncommon"
+     "rarity": "Uncommon",
+     "icon": "IconAddon_homemadeMuffler.png"
     },
     {
      "name": "Knife Scratches",
-     "rarity": "Uncommon"
+     "rarity": "Uncommon",
+     "icon": "IconAddon_knifeScratches.png"
     },
     {
      "name": "Long Guide Bar",
-     "rarity": "Uncommon"
+     "rarity": "Uncommon",
+     "icon": "IconAddon_longGuideBar.png"
     },
     {
      "name": "Primer Bulb",
-     "rarity": "Uncommon"
+     "rarity": "Uncommon",
+     "icon": "IconAddon_primerBulb.png"
     },
     {
      "name": "Begrimed Chains",
-     "rarity": "Rare"
+     "rarity": "Rare",
+     "icon": "IconAddon_begrimedChains.png"
     },
     {
      "name": "Grisly Chains",
-     "rarity": "Rare"
+     "rarity": "Rare",
+     "icon": "IconAddon_grislyChains.png"
     },
     {
      "name": "Shop Lubricant",
-     "rarity": "Rare"
+     "rarity": "Rare",
+     "icon": "IconAddon_shopLubricant.png"
     },
     {
      "name": "The Beast's Marks",
-     "rarity": "Rare"
+     "rarity": "Rare",
+     "icon": "IconAddon_theBeastsMarks.png"
     },
     {
      "name": "The Grease",
-     "rarity": "Rare"
+     "rarity": "Rare",
+     "icon": "IconAddon_theGrease.png"
     },
     {
      "name": "Award-winning Chilli",
-     "rarity": "Very Rare"
+     "rarity": "Very Rare",
+     "icon": "IconAddon_award-winningChilli.png"
     },
     {
      "name": "Depth Gauge Rake",
-     "rarity": "Very Rare"
+     "rarity": "Very Rare",
+     "icon": "IconAddon_depthGaugeRake.png"
     },
     {
      "name": "Light Chassis",
-     "rarity": "Very Rare"
+     "rarity": "Very Rare",
+     "icon": "IconAddon_lightChassis.png"
     },
     {
      "name": "Rusted Chains",
-     "rarity": "Very Rare"
+     "rarity": "Very Rare",
+     "icon": "IconAddon_rustedChains.png"
     },
     {
      "name": "Carburettor Tuning Guide",
-     "rarity": "Visceral"
+     "rarity": "Visceral",
+     "icon": "IconAddon_carburettorTuningGuide.png"
     },
     {
      "name": "Iridescent Flesh",
-     "rarity": "Visceral"
+     "rarity": "Visceral",
+     "icon": "IconAddon_iridescentFlesh.png"
     }
    ]
   },
@@ -834,91 +1104,121 @@
    "id": "nightmare",
    "name": "Nightmare",
    "real_name": "Freddy Krueger",
+   "portrait": "K10_TheNightmare_Portrait.png",
    "perks": [
-    "Fire Up",
-    "Remember Me",
-    "Blood Warden"
+    {
+     "name": "Fire Up",
+     "icon": "IconPerks_fireUp.png"
+    },
+    {
+     "name": "Remember Me",
+     "icon": "IconPerks_rememberMe.png"
+    },
+    {
+     "name": "Blood Warden",
+     "icon": "IconPerks_bloodWarden.png"
+    }
    ],
    "addons": [
     {
      "name": "Garden Rake",
-     "rarity": "Common"
+     "rarity": "Common",
+     "icon": "IconAddon_gardenRake.png"
     },
     {
      "name": "Kid's Drawing",
-     "rarity": "Common"
+     "rarity": "Common",
+     "icon": "IconAddon_kidsDrawing.png"
     },
     {
      "name": "Sheep Block",
-     "rarity": "Common"
+     "rarity": "Common",
+     "icon": "IconAddon_sheepBlock.png"
     },
     {
      "name": "Wool Shirt",
-     "rarity": "Common"
+     "rarity": "Common",
+     "icon": "IconAddon_woolShirt.png"
     },
     {
      "name": "Cat Block",
-     "rarity": "Uncommon"
+     "rarity": "Uncommon",
+     "icon": "IconAddon_catBlock.png"
     },
     {
      "name": "Green Dress",
-     "rarity": "Uncommon"
+     "rarity": "Uncommon",
+     "icon": "IconAddon_greenDress.png"
     },
     {
      "name": "Nancy's Sketch",
-     "rarity": "Uncommon"
+     "rarity": "Uncommon",
+     "icon": "IconAddon_nancysSketch.png"
     },
     {
      "name": "Outdoor Rope",
-     "rarity": "Uncommon"
+     "rarity": "Uncommon",
+     "icon": "IconAddon_outdoorRope.png"
     },
     {
      "name": "Prototype Claws",
-     "rarity": "Uncommon"
+     "rarity": "Uncommon",
+     "icon": "IconAddon_prototypeClaws.png"
     },
     {
      "name": "Blue Dress",
-     "rarity": "Rare"
+     "rarity": "Rare",
+     "icon": "IconAddon_blueDress.png"
     },
     {
      "name": "Jump Rope",
-     "rarity": "Rare"
+     "rarity": "Rare",
+     "icon": "IconAddon_jumpRopeDreamDemon.png"
     },
     {
      "name": "Nancy's Masterpiece",
-     "rarity": "Rare"
+     "rarity": "Rare",
+     "icon": "IconAddon_nancysMasterpiece.png"
     },
     {
      "name": "Paint Thinner",
-     "rarity": "Rare"
+     "rarity": "Rare",
+     "icon": "IconAddon_paintThinner.png"
     },
     {
      "name": "Unicorn Block",
-     "rarity": "Rare"
+     "rarity": "Rare",
+     "icon": "IconAddon_unicornBlock.png"
     },
     {
      "name": "\"Z\" Block",
-     "rarity": "Very Rare"
+     "rarity": "Very Rare",
+     "icon": "IconAddon_zBlock.png"
     },
     {
      "name": "Class Photo",
-     "rarity": "Very Rare"
+     "rarity": "Very Rare",
+     "icon": "IconAddon_classPhoto.png"
     },
     {
      "name": "Pill Bottle",
-     "rarity": "Very Rare"
+     "rarity": "Very Rare",
+     "icon": "IconAddon_pillBottle.png"
     },
     {
      "name": "Swing Chains",
-     "rarity": "Very Rare"
+     "rarity": "Very Rare",
+     "icon": "IconAddon_swingChains.png"
     },
     {
      "name": "Black Box",
-     "rarity": "Visceral"
+     "rarity": "Visceral",
+     "icon": "IconAddon_blackBox.png"
     },
     {
      "name": "Red Paint Brush",
-     "rarity": "Visceral"
+     "rarity": "Visceral",
+     "icon": "IconAddon_redPaintBrush.png"
     }
    ]
   },
@@ -926,91 +1226,121 @@
    "id": "pig",
    "name": "Pig",
    "real_name": "Amanda Young",
+   "portrait": "K11_ThePig_Portrait.png",
    "perks": [
-    "Scourge Hook: Hangman's Trick",
-    "Surveillance",
-    "Make Your Choice"
+    {
+     "name": "Scourge Hook: Hangman's Trick",
+     "icon": "IconPerks_scourgeHookHangmansTrick.png"
+    },
+    {
+     "name": "Surveillance",
+     "icon": "IconPerks_surveillance.png"
+    },
+    {
+     "name": "Make Your Choice",
+     "icon": "IconPerks_makeYourChoice.png"
+    }
    ],
    "addons": [
     {
      "name": "Combat Straps",
-     "rarity": "Common"
+     "rarity": "Common",
+     "icon": "IconAddon_combatStraps.png"
     },
     {
      "name": "Interlocking Razor",
-     "rarity": "Common"
+     "rarity": "Common",
+     "icon": "IconAddon_interlockingRazor.png"
     },
     {
      "name": "John's Medical File",
-     "rarity": "Common"
+     "rarity": "Common",
+     "icon": "IconAddon_johnsMedicalFile.png"
     },
     {
      "name": "Shattered Syringe",
-     "rarity": "Common"
+     "rarity": "Common",
+     "icon": "IconAddon_shatteredSyringe.png"
     },
     {
      "name": "Face Mask",
-     "rarity": "Uncommon"
+     "rarity": "Uncommon",
+     "icon": "IconAddon_faceMask.png"
     },
     {
      "name": "Last Will",
-     "rarity": "Uncommon"
+     "rarity": "Uncommon",
+     "icon": "IconAddon_lastWill.png"
     },
     {
      "name": "Razor Wires",
-     "rarity": "Uncommon"
+     "rarity": "Uncommon",
+     "icon": "IconAddon_razorWires.png"
     },
     {
      "name": "Utility Blades",
-     "rarity": "Uncommon"
+     "rarity": "Uncommon",
+     "icon": "IconAddon_utilityBlades.png"
     },
     {
      "name": "Workshop Grease",
-     "rarity": "Uncommon"
+     "rarity": "Uncommon",
+     "icon": "IconAddon_workshopGrease.png"
     },
     {
      "name": "Bag of Gears",
-     "rarity": "Rare"
+     "rarity": "Rare",
+     "icon": "IconAddon_bagOfGears.png"
     },
     {
      "name": "Jigsaw's Annotated Plan",
-     "rarity": "Rare"
+     "rarity": "Rare",
+     "icon": "IconAddon_jigsawsAnnotatedPlan.png"
     },
     {
      "name": "Rules Set No.2",
-     "rarity": "Rare"
+     "rarity": "Rare",
+     "icon": "IconAddon_rulesSetNo.2.png"
     },
     {
      "name": "Rusty Attachments",
-     "rarity": "Rare"
+     "rarity": "Rare",
+     "icon": "IconAddon_rustyAttachments.png"
     },
     {
      "name": "Slow-Release Toxin",
-     "rarity": "Rare"
+     "rarity": "Rare",
+     "icon": "IconAddon_slow-ReleaseToxin.png"
     },
     {
      "name": "Amanda's Secret",
-     "rarity": "Very Rare"
+     "rarity": "Very Rare",
+     "icon": "IconAddon_amandasSecret.png"
     },
     {
      "name": "Crate of Gears",
-     "rarity": "Very Rare"
+     "rarity": "Very Rare",
+     "icon": "IconAddon_crateOfGears.png"
     },
     {
      "name": "Jigsaw's Sketch",
-     "rarity": "Very Rare"
+     "rarity": "Very Rare",
+     "icon": "IconAddon_jigsawsSketch.png"
     },
     {
      "name": "Tampered Timer",
-     "rarity": "Very Rare"
+     "rarity": "Very Rare",
+     "icon": "IconAddon_tamperedTimer.png"
     },
     {
      "name": "Amanda's Letter",
-     "rarity": "Visceral"
+     "rarity": "Visceral",
+     "icon": "IconAddon_amandasLetter.png"
     },
     {
      "name": "Video Tape",
-     "rarity": "Visceral"
+     "rarity": "Visceral",
+     "icon": "IconAddon_videoTape.png"
     }
    ]
   },
@@ -1018,91 +1348,121 @@
    "id": "clown",
    "name": "Clown",
    "real_name": "Kenneth Chase",
+   "portrait": "K12_TheClown_Portrait.png",
    "perks": [
-    "Bamboozle",
-    "Coulrophobia",
-    "Pop Goes the Weasel"
+    {
+     "name": "Bamboozle",
+     "icon": "IconPerks_bamboozle.png"
+    },
+    {
+     "name": "Coulrophobia",
+     "icon": "IconPerks_coulrophobia.png"
+    },
+    {
+     "name": "Pop Goes the Weasel",
+     "icon": "IconPerks_popGoesTheWeasel.png"
+    }
    ],
    "addons": [
     {
      "name": "Fingerless Parade Gloves",
-     "rarity": "Common"
+     "rarity": "Common",
+     "icon": "IconAddon_fingerlessParadeGloves.png"
     },
     {
      "name": "Party Bottle",
-     "rarity": "Common"
+     "rarity": "Common",
+     "icon": "IconAddon_partyBottle.png"
     },
     {
      "name": "Robin Feather",
-     "rarity": "Common"
+     "rarity": "Common",
+     "icon": "IconAddon_robinFeather.png"
     },
     {
      "name": "VHS Porn",
-     "rarity": "Common"
+     "rarity": "Common",
+     "icon": "IconAddon_vhsPorn.png"
     },
     {
      "name": "Kerosene Can",
-     "rarity": "Uncommon"
+     "rarity": "Uncommon",
+     "icon": "IconAddon_keroseneCan.png"
     },
     {
      "name": "Solvent Jug",
-     "rarity": "Uncommon"
+     "rarity": "Uncommon",
+     "icon": "IconAddon_solventJug.png"
     },
     {
      "name": "Starling Feather",
-     "rarity": "Uncommon"
+     "rarity": "Uncommon",
+     "icon": "IconAddon_starlingFeather.png"
     },
     {
      "name": "Sticky Soda Bottle",
-     "rarity": "Uncommon"
+     "rarity": "Uncommon",
+     "icon": "IconAddon_stickySodaBottle.png"
     },
     {
      "name": "Thick Cork Stopper",
-     "rarity": "Uncommon"
+     "rarity": "Uncommon",
+     "icon": "IconAddon_thickCorkStopper.png"
     },
     {
      "name": "Bottle of Chloroform",
-     "rarity": "Rare"
+     "rarity": "Rare",
+     "icon": "IconAddon_bottleOfChloroform.png"
     },
     {
      "name": "Flask of Bleach",
-     "rarity": "Rare"
+     "rarity": "Rare",
+     "icon": "IconAddon_flaskOfBleach.png"
     },
     {
      "name": "Smelly Inner Soles",
-     "rarity": "Rare"
+     "rarity": "Rare",
+     "icon": "IconAddon_smellyInnerSoles.png"
     },
     {
      "name": "Spirit of Hartshorn",
-     "rarity": "Rare"
+     "rarity": "Rare",
+     "icon": "IconAddon_spiritOfHartshorn.png"
     },
     {
      "name": "Sulphuric Acid Vial",
-     "rarity": "Rare"
+     "rarity": "Rare",
+     "icon": "IconAddon_sulphuricAcidVial.png"
     },
     {
      "name": "Cheap Gin Bottle",
-     "rarity": "Very Rare"
+     "rarity": "Very Rare",
+     "icon": "IconAddon_cheapGinBottle.png"
     },
     {
      "name": "Cigar Box",
-     "rarity": "Very Rare"
+     "rarity": "Very Rare",
+     "icon": "IconAddon_cigarBox.png"
     },
     {
      "name": "Ether 15 Vol%",
-     "rarity": "Very Rare"
+     "rarity": "Very Rare",
+     "icon": "IconAddon_ether15Vol.png"
     },
     {
      "name": "Garish Make-Up Kit",
-     "rarity": "Very Rare"
+     "rarity": "Very Rare",
+     "icon": "IconAddon_garishMake-UpKit.png"
     },
     {
      "name": "Redhead's Pinkie Finger",
-     "rarity": "Visceral"
+     "rarity": "Visceral",
+     "icon": "IconAddon_redheadsPinkieFinger.png"
     },
     {
      "name": "Tattoo's Middle Finger",
-     "rarity": "Visceral"
+     "rarity": "Visceral",
+     "icon": "IconAddon_tattoosMiddleFinger.png"
     }
    ]
   },
@@ -1110,91 +1470,121 @@
    "id": "spirit",
    "name": "Spirit",
    "real_name": "Rin Yamaoka",
+   "portrait": "K13_TheSpirit_Portrait.png",
    "perks": [
-    "Spirit Fury",
-    "Hex: Haunted Ground",
-    "Rancor"
+    {
+     "name": "Spirit Fury",
+     "icon": "IconPerks_spiritFury.png"
+    },
+    {
+     "name": "Hex: Haunted Ground",
+     "icon": "IconPerks_hexHauntedGround.png"
+    },
+    {
+     "name": "Rancor",
+     "icon": "IconPerks_rancor.png"
+    }
    ],
    "addons": [
     {
      "name": "Gifted Bamboo Comb",
-     "rarity": "Common"
+     "rarity": "Common",
+     "icon": "IconAddon_giftedBambooComb.png"
     },
     {
      "name": "Origami Crane",
-     "rarity": "Common"
+     "rarity": "Common",
+     "icon": "IconAddon_origamiCrane.png"
     },
     {
      "name": "Shiawase Amulet",
-     "rarity": "Common"
+     "rarity": "Common",
+     "icon": "IconAddon_shiawaseAmulet.png"
     },
     {
      "name": "Zōri",
-     "rarity": "Common"
+     "rarity": "Common",
+     "icon": "IconAddon_zori.png"
     },
     {
      "name": "Juniper Bonsai",
-     "rarity": "Uncommon"
+     "rarity": "Uncommon",
+     "icon": "IconAddon_juniperBonsai.png"
     },
     {
      "name": "Kaiun Talisman",
-     "rarity": "Uncommon"
+     "rarity": "Uncommon",
+     "icon": "IconAddon_kaiunTalisman.png"
     },
     {
      "name": "Muddy Sports Day Cap",
-     "rarity": "Uncommon"
+     "rarity": "Uncommon",
+     "icon": "IconAddon_muddySportsDayCap.png"
     },
     {
      "name": "Rin's Broken Watch",
-     "rarity": "Uncommon"
+     "rarity": "Uncommon",
+     "icon": "IconAddon_rinsBrokenWatch.png"
     },
     {
      "name": "White Hair Ribbon",
-     "rarity": "Uncommon"
+     "rarity": "Uncommon",
+     "icon": "IconAddon_whiteHairRibbon.png"
     },
     {
      "name": "Katana Tsuba",
-     "rarity": "Rare"
+     "rarity": "Rare",
+     "icon": "IconAddon_katanaTsuba.png"
     },
     {
      "name": "Mother's Glasses",
-     "rarity": "Rare"
+     "rarity": "Rare",
+     "icon": "IconAddon_mothersGlasses.png"
     },
     {
      "name": "Rusty Flute",
-     "rarity": "Rare"
+     "rarity": "Rare",
+     "icon": "IconAddon_rustyFlute.png"
     },
     {
      "name": "Senko Hanabi",
-     "rarity": "Rare"
+     "rarity": "Rare",
+     "icon": "IconAddon_senkoHanabi.png"
     },
     {
      "name": "Uchiwa",
-     "rarity": "Rare"
+     "rarity": "Rare",
+     "icon": "IconAddon_uchiwa.png"
     },
     {
      "name": "Dried Cherry Blossom",
-     "rarity": "Very Rare"
+     "rarity": "Very Rare",
+     "icon": "IconAddon_driedCherryBlossom.png"
     },
     {
      "name": "Furin",
-     "rarity": "Very Rare"
+     "rarity": "Very Rare",
+     "icon": "IconAddon_furin.png"
     },
     {
      "name": "Wakizashi Saya",
-     "rarity": "Very Rare"
+     "rarity": "Very Rare",
+     "icon": "IconAddon_wakizashiSaya.png"
     },
     {
      "name": "Yakuyoke Amulet",
-     "rarity": "Very Rare"
+     "rarity": "Very Rare",
+     "icon": "IconAddon_yakuyokeAmulet.png"
     },
     {
      "name": "Kintsugi Teacup",
-     "rarity": "Visceral"
+     "rarity": "Visceral",
+     "icon": "IconAddon_kintsugiTeacup.png"
     },
     {
      "name": "Mother-Daughter Ring",
-     "rarity": "Visceral"
+     "rarity": "Visceral",
+     "icon": "IconAddon_mother-DaughterRing.png"
     }
    ]
   },
@@ -1202,91 +1592,121 @@
    "id": "legion",
    "name": "Legion",
    "real_name": "Frank, Julie, Susie, Joey",
+   "portrait": "K14_TheLegion_Portrait.png",
    "perks": [
-    "Discordance",
-    "Mad Grit",
-    "Iron Maiden"
+    {
+     "name": "Discordance",
+     "icon": "IconPerks_discordance.png"
+    },
+    {
+     "name": "Mad Grit",
+     "icon": "IconPerks_madGrit.png"
+    },
+    {
+     "name": "Iron Maiden",
+     "icon": "IconPerks_ironMaiden.png"
+    }
    ],
    "addons": [
     {
      "name": "Friendship Bracelet",
-     "rarity": "Common"
+     "rarity": "Common",
+     "icon": "IconAddon_friendshipBracelet.png"
     },
     {
      "name": "Mischief List",
-     "rarity": "Common"
+     "rarity": "Common",
+     "icon": "IconAddon_mischiefList.png"
     },
     {
      "name": "Scratched Ruler",
-     "rarity": "Common"
+     "rarity": "Common",
+     "icon": "IconAddon_scratchedRuler.png"
     },
     {
      "name": "Smiley Face Pin",
-     "rarity": "Common"
+     "rarity": "Common",
+     "icon": "IconAddon_smileyFacePin.png"
     },
     {
      "name": "Defaced Smiley Pin",
-     "rarity": "Uncommon"
+     "rarity": "Uncommon",
+     "icon": "IconAddon_defacedSmileyPin.png"
     },
     {
      "name": "Etched Ruler",
-     "rarity": "Uncommon"
+     "rarity": "Uncommon",
+     "icon": "IconAddon_etchedRuler.png"
     },
     {
      "name": "Julie's Mix Tape",
-     "rarity": "Uncommon"
+     "rarity": "Uncommon",
+     "icon": "IconAddon_juliesMixTape.png"
     },
     {
      "name": "Mural Sketch",
-     "rarity": "Uncommon"
+     "rarity": "Uncommon",
+     "icon": "IconAddon_muralSketch.png"
     },
     {
      "name": "Never-Sleep Pills",
-     "rarity": "Uncommon"
+     "rarity": "Uncommon",
+     "icon": "IconAddon_never-SleepPills.png"
     },
     {
      "name": "Joey's Mix Tape",
-     "rarity": "Rare"
+     "rarity": "Rare",
+     "icon": "IconAddon_joeysMixTape.png"
     },
     {
      "name": "Stolen Sketch Book",
-     "rarity": "Rare"
+     "rarity": "Rare",
+     "icon": "IconAddon_stolenSketchBook.png"
     },
     {
      "name": "Stylish Sunglasses",
-     "rarity": "Rare"
+     "rarity": "Rare",
+     "icon": "IconAddon_stylishSunglasses.png"
     },
     {
      "name": "Susie's Mix Tape",
-     "rarity": "Rare"
+     "rarity": "Rare",
+     "icon": "IconAddon_susiesMixTape.png"
     },
     {
      "name": "The Legion Pin",
-     "rarity": "Rare"
+     "rarity": "Rare",
+     "icon": "IconAddon_theLegionPin.png"
     },
     {
      "name": "BFFs",
-     "rarity": "Very Rare"
+     "rarity": "Very Rare",
+     "icon": "IconAddon_bffs.png"
     },
     {
      "name": "Filthy Blade",
-     "rarity": "Very Rare"
+     "rarity": "Very Rare",
+     "icon": "IconAddon_filthyBlade.png"
     },
     {
      "name": "Frank's Mix Tape",
-     "rarity": "Very Rare"
+     "rarity": "Very Rare",
+     "icon": "IconAddon_franksMixTape.png"
     },
     {
      "name": "Stab Wounds Study",
-     "rarity": "Very Rare"
+     "rarity": "Very Rare",
+     "icon": "IconAddon_stabWoundsStudy.png"
     },
     {
      "name": "Fuming Mix Tape",
-     "rarity": "Visceral"
+     "rarity": "Visceral",
+     "icon": "IconAddon_fumingMixTape.png"
     },
     {
      "name": "Iridescent Button",
-     "rarity": "Visceral"
+     "rarity": "Visceral",
+     "icon": "IconAddon_iridescentButton.png"
     }
    ]
   },
@@ -1294,91 +1714,121 @@
    "id": "plague",
    "name": "Plague",
    "real_name": "Adiris",
+   "portrait": "K15_ThePlague_Portrait.png",
    "perks": [
-    "Corrupt Intervention",
-    "Infectious Fright",
-    "Dark Devotion"
+    {
+     "name": "Corrupt Intervention",
+     "icon": "IconPerks_corruptIntervention.png"
+    },
+    {
+     "name": "Infectious Fright",
+     "icon": "IconPerks_infectiousFright.png"
+    },
+    {
+     "name": "Dark Devotion",
+     "icon": "IconPerks_darkDevotion.png"
+    }
    ],
    "addons": [
     {
      "name": "Healing Salve",
-     "rarity": "Common"
+     "rarity": "Common",
+     "icon": "IconAddon_healingSalve.png"
     },
     {
      "name": "Limestone Seal",
-     "rarity": "Common"
+     "rarity": "Common",
+     "icon": "IconAddon_limestoneSeal.png"
     },
     {
      "name": "Olibanum Incense",
-     "rarity": "Common"
+     "rarity": "Common",
+     "icon": "IconAddon_olibanumIncense.png"
     },
     {
      "name": "Prayer Tablet Fragment",
-     "rarity": "Common"
+     "rarity": "Common",
+     "icon": "IconAddon_prayerTabletFragment.png"
     },
     {
      "name": "Blessed Apple",
-     "rarity": "Uncommon"
+     "rarity": "Uncommon",
+     "icon": "IconAddon_blessedApple.png"
     },
     {
      "name": "Emetic Potion",
-     "rarity": "Uncommon"
+     "rarity": "Uncommon",
+     "icon": "IconAddon_emeticPotion.png"
     },
     {
      "name": "Haematite Seal",
-     "rarity": "Uncommon"
+     "rarity": "Uncommon",
+     "icon": "IconAddon_haematiteSeal.png"
     },
     {
      "name": "Potent Tincture",
-     "rarity": "Uncommon"
+     "rarity": "Uncommon",
+     "icon": "IconAddon_potentTincture.png"
     },
     {
      "name": "Prophylactic Amulet",
-     "rarity": "Uncommon"
+     "rarity": "Uncommon",
+     "icon": "IconAddon_prophylacticAmulet.png"
     },
     {
      "name": "Ashen Apple",
-     "rarity": "Rare"
+     "rarity": "Rare",
+     "icon": "IconAddon_ashenApple.png"
     },
     {
      "name": "Exorcism Amulet",
-     "rarity": "Rare"
+     "rarity": "Rare",
+     "icon": "IconAddon_exorcismAmulet.png"
     },
     {
      "name": "Incensed Ointment",
-     "rarity": "Rare"
+     "rarity": "Rare",
+     "icon": "IconAddon_incensedOintment.png"
     },
     {
      "name": "Infected Emetic",
-     "rarity": "Rare"
+     "rarity": "Rare",
+     "icon": "IconAddon_infectedEmetic.png"
     },
     {
      "name": "Rubbing Oil",
-     "rarity": "Rare"
+     "rarity": "Rare",
+     "icon": "IconAddon_rubbingOil.png"
     },
     {
      "name": "Devotee's Amulet",
-     "rarity": "Very Rare"
+     "rarity": "Very Rare",
+     "icon": "IconAddon_devoteesAmulet.png"
     },
     {
      "name": "Severed Toe",
-     "rarity": "Very Rare"
+     "rarity": "Very Rare",
+     "icon": "IconAddon_severedToe.png"
     },
     {
      "name": "Vile Emetic",
-     "rarity": "Very Rare"
+     "rarity": "Very Rare",
+     "icon": "IconAddon_vileEmetic.png"
     },
     {
      "name": "Worship Tablet",
-     "rarity": "Very Rare"
+     "rarity": "Very Rare",
+     "icon": "IconAddon_worshipTablet.png"
     },
     {
      "name": "Black Incense",
-     "rarity": "Visceral"
+     "rarity": "Visceral",
+     "icon": "IconAddon_blackIncense.png"
     },
     {
      "name": "Iridescent Seal",
-     "rarity": "Visceral"
+     "rarity": "Visceral",
+     "icon": "IconAddon_iridescentSeal.png"
     }
    ]
   },
@@ -1386,91 +1836,121 @@
    "id": "ghost_face",
    "name": "Ghost Face",
    "real_name": "Danny Johnson",
+   "portrait": "K16_TheGhostFace_Portrait.png",
    "perks": [
-    "I'm All Ears",
-    "Thrilling Tremors",
-    "Furtive Chase"
+    {
+     "name": "I'm All Ears",
+     "icon": "IconPerks_imAllEars.png"
+    },
+    {
+     "name": "Thrilling Tremors",
+     "icon": "IconPerks_thrillingTremors.png"
+    },
+    {
+     "name": "Furtive Chase",
+     "icon": "IconPerks_furtiveChase.png"
+    }
    ],
    "addons": [
     {
      "name": "\"Philly\"",
-     "rarity": "Common"
+     "rarity": "Common",
+     "icon": "IconAddon_philly.png"
     },
     {
      "name": "Cheap Cologne",
-     "rarity": "Common"
+     "rarity": "Common",
+     "icon": "IconAddon_cheapCologne.png"
     },
     {
      "name": "Headline Cut-Outs",
-     "rarity": "Common"
+     "rarity": "Common",
+     "icon": "IconAddon_headlineCut-Outs.png"
     },
     {
      "name": "Walleye's Matchbook",
-     "rarity": "Common"
+     "rarity": "Common",
+     "icon": "IconAddon_walleyesMatchbook.png"
     },
     {
      "name": "Cinch Straps",
-     "rarity": "Uncommon"
+     "rarity": "Uncommon",
+     "icon": "IconAddon_cinchStraps.png"
     },
     {
      "name": "Marked Map",
-     "rarity": "Uncommon"
+     "rarity": "Uncommon",
+     "icon": "IconAddon_markedMap.png"
     },
     {
      "name": "Olsen's Address Book",
-     "rarity": "Uncommon"
+     "rarity": "Uncommon",
+     "icon": "IconAddon_olsensAddressBook.png"
     },
     {
      "name": "Olsen's Journal",
-     "rarity": "Uncommon"
+     "rarity": "Uncommon",
+     "icon": "IconAddon_olsensJournal.png"
     },
     {
      "name": "Telephoto Lens",
-     "rarity": "Uncommon"
+     "rarity": "Uncommon",
+     "icon": "IconAddon_telephotoLens.png"
     },
     {
      "name": "Chewed Pen",
-     "rarity": "Rare"
+     "rarity": "Rare",
+     "icon": "IconAddon_chewedPen.png"
     },
     {
      "name": "Knife Belt Clip",
-     "rarity": "Rare"
+     "rarity": "Rare",
+     "icon": "IconAddon_knifeBeltClip.png"
     },
     {
      "name": "Lasting Perfume",
-     "rarity": "Rare"
+     "rarity": "Rare",
+     "icon": "IconAddon_lastingPerfume.png"
     },
     {
      "name": "Leather Knife Sheath",
-     "rarity": "Rare"
+     "rarity": "Rare",
+     "icon": "IconAddon_leatherKnifeSheath.png"
     },
     {
      "name": "Olsen's Wallet",
-     "rarity": "Rare"
+     "rarity": "Rare",
+     "icon": "IconAddon_olsensWallet.png"
     },
     {
      "name": "Driver's License",
-     "rarity": "Very Rare"
+     "rarity": "Very Rare",
+     "icon": "IconAddon_driversLicense.png"
     },
     {
      "name": "Drop-Leg Knife Sheath",
-     "rarity": "Very Rare"
+     "rarity": "Very Rare",
+     "icon": "IconAddon_drop-LegKnifeSheath.png"
     },
     {
      "name": "Night Vision Monocular",
-     "rarity": "Very Rare"
+     "rarity": "Very Rare",
+     "icon": "IconAddon_nightVisionMonocular.png"
     },
     {
      "name": "Victim's Detailed Routine",
-     "rarity": "Very Rare"
+     "rarity": "Very Rare",
+     "icon": "IconAddon_victimsDetailedRoutine.png"
     },
     {
      "name": "\"Ghost Face Caught on Tape\"",
-     "rarity": "Visceral"
+     "rarity": "Visceral",
+     "icon": "IconAddon_caughtOnTape.png"
     },
     {
      "name": "Outdoor Security Camera",
-     "rarity": "Visceral"
+     "rarity": "Visceral",
+     "icon": "IconAddon_outdoorSecurityCamera.png"
     }
    ]
   },
@@ -1478,91 +1958,121 @@
    "id": "demogorgon",
    "name": "Demogorgon",
    "real_name": "",
+   "portrait": "K17_TheDemogorgon_Portrait.png",
    "perks": [
-    "Surge",
-    "Mindbreaker",
-    "Cruel Limits"
+    {
+     "name": "Surge",
+     "icon": "IconPerks_surge.png"
+    },
+    {
+     "name": "Mindbreaker",
+     "icon": "IconPerks_mindbreaker.png"
+    },
+    {
+     "name": "Cruel Limits",
+     "icon": "IconPerks_cruelLimits.png"
+    }
    ],
    "addons": [
     {
      "name": "Black Heart",
-     "rarity": "Common"
+     "rarity": "Common",
+     "icon": "IconAddon_blackHeart.png"
     },
     {
      "name": "Rat Liver",
-     "rarity": "Common"
+     "rarity": "Common",
+     "icon": "IconAddon_ratLiver.png"
     },
     {
      "name": "Rat Tail",
-     "rarity": "Common"
+     "rarity": "Common",
+     "icon": "IconAddon_ratTail.png"
     },
     {
      "name": "Rotten Pumpkin",
-     "rarity": "Common"
+     "rarity": "Common",
+     "icon": "IconAddon_rottenPumpkin.png"
     },
     {
      "name": "Barb's Glasses",
-     "rarity": "Uncommon"
+     "rarity": "Uncommon",
+     "icon": "IconAddon_barbsGlasses.png"
     },
     {
      "name": "Mews' Guts",
-     "rarity": "Uncommon"
+     "rarity": "Uncommon",
+     "icon": "IconAddon_mewsGuts.png"
     },
     {
      "name": "Rotten Green Tripe",
-     "rarity": "Uncommon"
+     "rarity": "Uncommon",
+     "icon": "IconAddon_rottenGreenTripe.png"
     },
     {
      "name": "Sticky Lining",
-     "rarity": "Uncommon"
+     "rarity": "Uncommon",
+     "icon": "IconAddon_stickyLining.png"
     },
     {
      "name": "Viscous Webbing",
-     "rarity": "Uncommon"
+     "rarity": "Uncommon",
+     "icon": "IconAddon_viscousWebbing.png"
     },
     {
      "name": "Brass Case Lighter",
-     "rarity": "Rare"
+     "rarity": "Rare",
+     "icon": "IconAddon_brassCaseLighter.png"
     },
     {
      "name": "Deer Lung",
-     "rarity": "Rare"
+     "rarity": "Rare",
+     "icon": "IconAddon_deerLung.png"
     },
     {
      "name": "Eleven's Soda",
-     "rarity": "Rare"
+     "rarity": "Rare",
+     "icon": "IconAddon_elevensSoda.png"
     },
     {
      "name": "Thorny Vines",
-     "rarity": "Rare"
+     "rarity": "Rare",
+     "icon": "IconAddon_thornyVines.png"
     },
     {
      "name": "Violet Waxcap",
-     "rarity": "Rare"
+     "rarity": "Rare",
+     "icon": "IconAddon_violetWaxcap.png"
     },
     {
      "name": "Lifeguard Whistle",
-     "rarity": "Very Rare"
+     "rarity": "Very Rare",
+     "icon": "IconAddon_lifeguardWhistle.png"
     },
     {
      "name": "Unknown Egg",
-     "rarity": "Very Rare"
+     "rarity": "Very Rare",
+     "icon": "IconAddon_unknownEgg.png"
     },
     {
      "name": "Upside Down Resin",
-     "rarity": "Very Rare"
+     "rarity": "Very Rare",
+     "icon": "IconAddon_upsideDownResin.png"
     },
     {
      "name": "Vermilion Webcap",
-     "rarity": "Very Rare"
+     "rarity": "Very Rare",
+     "icon": "IconAddon_vermilionWebcap.png"
     },
     {
      "name": "Leprose Lichen",
-     "rarity": "Visceral"
+     "rarity": "Visceral",
+     "icon": "IconAddon_leproseLichen.png"
     },
     {
      "name": "Red Moss",
-     "rarity": "Visceral"
+     "rarity": "Visceral",
+     "icon": "IconAddon_redMoss.png"
     }
    ]
   },
@@ -1570,91 +2080,121 @@
    "id": "oni",
    "name": "Oni",
    "real_name": "Kazan Yamaoka",
+   "portrait": "K18_TheOni_Portrait.png",
    "perks": [
-    "Zanshin Tactics",
-    "Blood Echo",
-    "Nemesis"
+    {
+     "name": "Zanshin Tactics",
+     "icon": "IconPerks_zanshinTactics.png"
+    },
+    {
+     "name": "Blood Echo",
+     "icon": "IconPerks_bloodEcho.png"
+    },
+    {
+     "name": "Nemesis",
+     "icon": "IconPerks_nemesis.png"
+    }
    ],
    "addons": [
     {
      "name": "Blackened Toenail",
-     "rarity": "Common"
+     "rarity": "Common",
+     "icon": "IconAddon_blackenedToenail.png"
     },
     {
      "name": "Cracked Sakazuki",
-     "rarity": "Common"
+     "rarity": "Common",
+     "icon": "IconAddon_crackedSakazuki.png"
     },
     {
      "name": "Paper Lantern",
-     "rarity": "Common"
+     "rarity": "Common",
+     "icon": "IconAddon_paperLantern.png"
     },
     {
      "name": "Rotting Rope",
-     "rarity": "Common"
+     "rarity": "Common",
+     "icon": "IconAddon_rottingRope.png"
     },
     {
      "name": "Bloody Sash",
-     "rarity": "Uncommon"
+     "rarity": "Uncommon",
+     "icon": "IconAddon_bloodySash.png"
     },
     {
      "name": "Child's Wooden Sword",
-     "rarity": "Uncommon"
+     "rarity": "Uncommon",
+     "icon": "IconAddon_childsWoodenSword.png"
     },
     {
      "name": "Chipped Saihai",
-     "rarity": "Uncommon"
+     "rarity": "Uncommon",
+     "icon": "IconAddon_chippedSaihai.png"
     },
     {
      "name": "Ink Lion",
-     "rarity": "Uncommon"
+     "rarity": "Uncommon",
+     "icon": "IconAddon_inkLion.png"
     },
     {
      "name": "Polished Maedate",
-     "rarity": "Uncommon"
+     "rarity": "Uncommon",
+     "icon": "IconAddon_polishedMaedate.png"
     },
     {
      "name": "Kanai-Anzen Talisman",
-     "rarity": "Rare"
+     "rarity": "Rare",
+     "icon": "IconAddon_kanai-AnzenTalisman.png"
     },
     {
      "name": "Scalped Topknot",
-     "rarity": "Rare"
+     "rarity": "Rare",
+     "icon": "IconAddon_scalpedTopknot.png"
     },
     {
      "name": "Shattered Wakizashi",
-     "rarity": "Rare"
+     "rarity": "Rare",
+     "icon": "IconAddon_shatteredWakizashi.png"
     },
     {
      "name": "Wooden Oni Mask",
-     "rarity": "Rare"
+     "rarity": "Rare",
+     "icon": "IconAddon_woodenOniMask.png"
     },
     {
      "name": "Yamaoka Sashimono",
-     "rarity": "Rare"
+     "rarity": "Rare",
+     "icon": "IconAddon_yamaokaSashimono.png"
     },
     {
      "name": "Akito's Crutch",
-     "rarity": "Very Rare"
+     "rarity": "Very Rare",
+     "icon": "IconAddon_akitosCrutch.png"
     },
     {
      "name": "Lion Fang",
-     "rarity": "Very Rare"
+     "rarity": "Very Rare",
+     "icon": "IconAddon_lionFang.png"
     },
     {
      "name": "Splintered Hull",
-     "rarity": "Very Rare"
+     "rarity": "Very Rare",
+     "icon": "IconAddon_splinteredHull.png"
     },
     {
      "name": "Tear-Soaked Tenugui",
-     "rarity": "Very Rare"
+     "rarity": "Very Rare",
+     "icon": "IconAddon_tearSoakedTenugui.png"
     },
     {
      "name": "Iridescent Family Crest",
-     "rarity": "Visceral"
+     "rarity": "Visceral",
+     "icon": "IconAddon_iridescentFamilyCrest.png"
     },
     {
      "name": "Renjiro's Bloody Glove",
-     "rarity": "Visceral"
+     "rarity": "Visceral",
+     "icon": "IconAddon_renjirosBloodyGlove.png"
     }
    ]
   },
@@ -1662,91 +2202,121 @@
    "id": "deathslinger",
    "name": "Deathslinger",
    "real_name": "Caleb Quinn",
+   "portrait": "K19_TheDeathslinger_Portrait.png",
    "perks": [
-    "Gearhead",
-    "Dead Man's Switch",
-    "Hex: Retribution"
+    {
+     "name": "Gearhead",
+     "icon": "IconPerks_gearhead.png"
+    },
+    {
+     "name": "Dead Man's Switch",
+     "icon": "IconPerks_deadMansSwitch.png"
+    },
+    {
+     "name": "Hex: Retribution",
+     "icon": "IconPerks_hexRetribution.png"
+    }
    ],
    "addons": [
     {
      "name": "Modified Ammo Belt",
-     "rarity": "Common"
+     "rarity": "Common",
+     "icon": "IconAddon_modifiedAmmoBelt.png"
     },
     {
      "name": "Rickety Chain",
-     "rarity": "Common"
+     "rarity": "Common",
+     "icon": "IconAddon_ricketyChain.png"
     },
     {
      "name": "Snake Oil",
-     "rarity": "Common"
+     "rarity": "Common",
+     "icon": "IconAddon_snakeOil.png"
     },
     {
      "name": "Spit Polish Rag",
-     "rarity": "Common"
+     "rarity": "Common",
+     "icon": "IconAddon_spitPolishRag.png"
     },
     {
      "name": "Chewing Tobacco",
-     "rarity": "Uncommon"
+     "rarity": "Uncommon",
+     "icon": "IconAddon_chewingTobacco.png"
     },
     {
      "name": "Jaw Smasher",
-     "rarity": "Uncommon"
+     "rarity": "Uncommon",
+     "icon": "IconAddon_jawSmasher.png"
     },
     {
      "name": "Marshal's Badge",
-     "rarity": "Uncommon"
+     "rarity": "Uncommon",
+     "icon": "IconAddon_marshalsBadge.png"
     },
     {
      "name": "Poison Oak Leaves",
-     "rarity": "Uncommon"
+     "rarity": "Uncommon",
+     "icon": "IconAddon_poisonOakLeaves.png"
     },
     {
      "name": "Rusted Spike",
-     "rarity": "Uncommon"
+     "rarity": "Uncommon",
+     "icon": "IconAddon_rustedSpike.png"
     },
     {
      "name": "Bayshore's Gold Tooth",
-     "rarity": "Rare"
+     "rarity": "Rare",
+     "icon": "IconAddon_bayshoresGoldTooth.png"
     },
     {
      "name": "Honey Locust Thorn",
-     "rarity": "Rare"
+     "rarity": "Rare",
+     "icon": "IconAddon_honeyLocustThorn.png"
     },
     {
      "name": "Tin Oil Can",
-     "rarity": "Rare"
+     "rarity": "Rare",
+     "icon": "IconAddon_tinOilCan.png"
     },
     {
      "name": "Wanted Poster",
-     "rarity": "Rare"
+     "rarity": "Rare",
+     "icon": "IconAddon_wantedPoster.png"
     },
     {
      "name": "Warden's Keys",
-     "rarity": "Rare"
+     "rarity": "Rare",
+     "icon": "IconAddon_wardensKeys.png"
     },
     {
      "name": "Barbed Wire",
-     "rarity": "Very Rare"
+     "rarity": "Very Rare",
+     "icon": "IconAddon_barbedWire.png"
     },
     {
      "name": "Bayshore's Cigar",
-     "rarity": "Very Rare"
+     "rarity": "Very Rare",
+     "icon": "IconAddon_bayshoresCigar.png"
     },
     {
      "name": "Gold Creek Whiskey",
-     "rarity": "Very Rare"
+     "rarity": "Very Rare",
+     "icon": "IconAddon_goldCreekWhiskey.png"
     },
     {
      "name": "Prison Chain",
-     "rarity": "Very Rare"
+     "rarity": "Very Rare",
+     "icon": "IconAddon_prisonChain.png"
     },
     {
      "name": "Hellshire Iron",
-     "rarity": "Visceral"
+     "rarity": "Visceral",
+     "icon": "IconAddon_hellshireIron.png"
     },
     {
      "name": "Iridescent Coin",
-     "rarity": "Visceral"
+     "rarity": "Visceral",
+     "icon": "IconAddon_iridescentCoin.png"
     }
    ]
   },
@@ -1754,91 +2324,121 @@
    "id": "executioner",
    "name": "Executioner",
    "real_name": "Pyramid Head",
+   "portrait": "K20_TheExecutioner_Portrait.png",
    "perks": [
-    "Forced Penance",
-    "Trail of Torment",
-    "Deathbound"
+    {
+     "name": "Forced Penance",
+     "icon": "IconPerks_forcedPenance.png"
+    },
+    {
+     "name": "Trail of Torment",
+     "icon": "IconPerks_trailOfTorment.png"
+    },
+    {
+     "name": "Deathbound",
+     "icon": "IconPerks_deathbound.png"
+    }
    ],
    "addons": [
     {
      "name": "Black Strap",
-     "rarity": "Common"
+     "rarity": "Common",
+     "icon": "IconAddon_blackStrap.png"
     },
     {
      "name": "Copper Ring",
-     "rarity": "Common"
+     "rarity": "Common",
+     "icon": "IconAddon_copperRing.png"
     },
     {
      "name": "Dead Butterfly",
-     "rarity": "Common"
+     "rarity": "Common",
+     "icon": "IconAddon_deadButterfly.png"
     },
     {
      "name": "Lead Ring",
-     "rarity": "Common"
+     "rarity": "Common",
+     "icon": "IconAddon_leadRing.png"
     },
     {
      "name": "Cinderella Music Box",
-     "rarity": "Uncommon"
+     "rarity": "Uncommon",
+     "icon": "IconAddon_cinderellaMusicBox.png"
     },
     {
      "name": "Forgotten Videotape",
-     "rarity": "Uncommon"
+     "rarity": "Uncommon",
+     "icon": "IconAddon_forgottenVideotape.png"
     },
     {
      "name": "Leopard-Print Fabric",
-     "rarity": "Uncommon"
+     "rarity": "Uncommon",
+     "icon": "IconAddon_leopardprintFabric.png"
     },
     {
      "name": "Spearhead",
-     "rarity": "Uncommon"
+     "rarity": "Uncommon",
+     "icon": "IconAddon_spearhead.png"
     },
     {
      "name": "Wax Doll",
-     "rarity": "Uncommon"
+     "rarity": "Uncommon",
+     "icon": "IconAddon_waxDoll.png"
     },
     {
      "name": "Burning Man Painting",
-     "rarity": "Rare"
+     "rarity": "Rare",
+     "icon": "IconAddon_burningManPainting.png"
     },
     {
      "name": "Mannequin Foot",
-     "rarity": "Rare"
+     "rarity": "Rare",
+     "icon": "IconAddon_mannequinFoot.png"
     },
     {
      "name": "Misty Day, Remains of Judgement",
-     "rarity": "Rare"
+     "rarity": "Rare",
+     "icon": "IconAddon_mistyDay.png"
     },
     {
      "name": "Tablet of the Oppressor",
-     "rarity": "Rare"
+     "rarity": "Rare",
+     "icon": "IconAddon_tabletOfTheOppressor.png"
     },
     {
      "name": "Valtiel Sect Photograph",
-     "rarity": "Rare"
+     "rarity": "Rare",
+     "icon": "IconAddon_valtielSectPhotograph.png"
     },
     {
      "name": "Crimson Ceremony Book",
-     "rarity": "Very Rare"
+     "rarity": "Very Rare",
+     "icon": "IconAddon_crimsonCeremonyBook.png"
     },
     {
      "name": "Lost Memories Book",
-     "rarity": "Very Rare"
+     "rarity": "Very Rare",
+     "icon": "IconAddon_lostMemoriesBook.png"
     },
     {
      "name": "Rust-Coloured Egg",
-     "rarity": "Very Rare"
+     "rarity": "Very Rare",
+     "icon": "IconAddon_rustColoredEgg.png"
     },
     {
      "name": "Scarlet Egg",
-     "rarity": "Very Rare"
+     "rarity": "Very Rare",
+     "icon": "IconAddon_scarletEgg.png"
     },
     {
      "name": "Iridescent Seal of Metatron",
-     "rarity": "Visceral"
+     "rarity": "Visceral",
+     "icon": "IconAddon_iridescentSealOfMetatron.png"
     },
     {
      "name": "Obsidian Goblet",
-     "rarity": "Visceral"
+     "rarity": "Visceral",
+     "icon": "IconAddon_obsidianGoblet.png"
     }
    ]
   },
@@ -1846,91 +2446,121 @@
    "id": "blight",
    "name": "Blight",
    "real_name": "Talbot Grimes",
+   "portrait": "K21_TheBlight_Portrait.png",
    "perks": [
-    "Dragon's Grip",
-    "Hex: Blood Favour",
-    "Hex: Undying"
+    {
+     "name": "Dragon's Grip",
+     "icon": "IconPerks_dragonsGrip.png"
+    },
+    {
+     "name": "Hex: Blood Favour",
+     "icon": "IconPerks_hexBloodFavour.png"
+    },
+    {
+     "name": "Hex: Undying",
+     "icon": "IconPerks_hexUndying.png"
+    }
    ],
    "addons": [
     {
      "name": "Chipped Monocle",
-     "rarity": "Common"
+     "rarity": "Common",
+     "icon": "IconAddon_chippedMonocle.png"
     },
     {
      "name": "Compound Seven",
-     "rarity": "Common"
+     "rarity": "Common",
+     "icon": "IconAddon_compoundSeven.png"
     },
     {
      "name": "Foxglove",
-     "rarity": "Common"
+     "rarity": "Common",
+     "icon": "IconAddon_foxglove.png"
     },
     {
      "name": "Placebo Tablet",
-     "rarity": "Common"
+     "rarity": "Common",
+     "icon": "IconAddon_placeboTablet.png"
     },
     {
      "name": "Blighted Rat",
-     "rarity": "Uncommon"
+     "rarity": "Uncommon",
+     "icon": "IconAddon_blightedRat.png"
     },
     {
      "name": "Canker Thorn",
-     "rarity": "Uncommon"
+     "rarity": "Uncommon",
+     "icon": "IconAddon_cankerThorn.png"
     },
     {
      "name": "Plague Bile",
-     "rarity": "Uncommon"
+     "rarity": "Uncommon",
+     "icon": "IconAddon_plagueBile.png"
     },
     {
      "name": "Pustula Dust",
-     "rarity": "Uncommon"
+     "rarity": "Uncommon",
+     "icon": "IconAddon_pustulaDust.png"
     },
     {
      "name": "Shredded Notes",
-     "rarity": "Uncommon"
+     "rarity": "Uncommon",
+     "icon": "IconAddon_shreddedNotes.png"
     },
     {
      "name": "Adrenaline Vial",
-     "rarity": "Rare"
+     "rarity": "Rare",
+     "icon": "IconAddon_adrenalineVial.png"
     },
     {
      "name": "Blighted Crow",
-     "rarity": "Rare"
+     "rarity": "Rare",
+     "icon": "IconAddon_blightedCrow.png"
     },
     {
      "name": "Compound Twenty-One",
-     "rarity": "Rare"
+     "rarity": "Rare",
+     "icon": "IconAddon_compoundTwentyOne.png"
     },
     {
      "name": "Rose Tonic",
-     "rarity": "Rare"
+     "rarity": "Rare",
+     "icon": "IconAddon_roseTonic.png"
     },
     {
      "name": "Umbra Salts",
-     "rarity": "Rare"
+     "rarity": "Rare",
+     "icon": "IconAddon_umbraSalts.png"
     },
     {
      "name": "Alchemist's Ring",
-     "rarity": "Very Rare"
+     "rarity": "Very Rare",
+     "icon": "IconAddon_alchemistsRing.png"
     },
     {
      "name": "Soul Chemical",
-     "rarity": "Very Rare"
+     "rarity": "Very Rare",
+     "icon": "IconAddon_soulChemical.png"
     },
     {
      "name": "Summoning Stone",
-     "rarity": "Very Rare"
+     "rarity": "Very Rare",
+     "icon": "IconAddon_summoningStone.png"
     },
     {
      "name": "Vigo's Journal",
-     "rarity": "Very Rare"
+     "rarity": "Very Rare",
+     "icon": "IconAddon_vigosJournal.png"
     },
     {
      "name": "Compound Thirty-Three",
-     "rarity": "Visceral"
+     "rarity": "Visceral",
+     "icon": "IconAddon_compoundThirtyThree.png"
     },
     {
      "name": "Iridescent Blight Tag",
-     "rarity": "Visceral"
+     "rarity": "Visceral",
+     "icon": "IconAddon_iridescentBlightTag.png"
     }
    ]
   },
@@ -1938,91 +2568,121 @@
    "id": "twins",
    "name": "Twins",
    "real_name": "Charlotte & Victor Deshayes",
+   "portrait": "K22_TheTwins_Portrait.png",
    "perks": [
-    "Hoarder",
-    "Oppression",
-    "Coup de Grâce"
+    {
+     "name": "Hoarder",
+     "icon": "IconPerks_hoarder.png"
+    },
+    {
+     "name": "Oppression",
+     "icon": "IconPerks_oppression.png"
+    },
+    {
+     "name": "Coup de Grâce",
+     "icon": "IconPerks_coupDeGrâce.png"
+    }
    ],
    "addons": [
     {
      "name": "Cat Figurine",
-     "rarity": "Common"
+     "rarity": "Common",
+     "icon": "IconAddon_catFigurine.png"
     },
     {
      "name": "Soured Milk",
-     "rarity": "Common"
+     "rarity": "Common",
+     "icon": "IconAddon_souredMilk.png"
     },
     {
      "name": "Tiny Fingernail",
-     "rarity": "Common"
+     "rarity": "Common",
+     "icon": "IconAddon_tinyFingernail.png"
     },
     {
      "name": "Toy Sword",
-     "rarity": "Common"
+     "rarity": "Common",
+     "icon": "IconAddon_toySword.png"
     },
     {
      "name": "Baby Teeth",
-     "rarity": "Uncommon"
+     "rarity": "Uncommon",
+     "icon": "IconAddon_babyTeeth.png"
     },
     {
      "name": "Bloody Black Hood",
-     "rarity": "Uncommon"
+     "rarity": "Uncommon",
+     "icon": "IconAddon_bloodyBlackHood.png"
     },
     {
      "name": "Cat's Eye",
-     "rarity": "Uncommon"
+     "rarity": "Uncommon",
+     "icon": "IconAddon_catsEye.png"
     },
     {
      "name": "Ceremonial Candelabrum",
-     "rarity": "Uncommon"
+     "rarity": "Uncommon",
+     "icon": "IconAddon_ceremonialCandelabrum.png"
     },
     {
      "name": "Madeleine's Glove",
-     "rarity": "Uncommon"
+     "rarity": "Uncommon",
+     "icon": "IconAddon_madeleinesGlove.png"
     },
     {
      "name": "Madeleine's Scarf",
-     "rarity": "Rare"
+     "rarity": "Rare",
+     "icon": "IconAddon_madeleinesScarf.png"
     },
     {
      "name": "Rusted Needle",
-     "rarity": "Rare"
+     "rarity": "Rare",
+     "icon": "IconAddon_rustedNeedle.png"
     },
     {
      "name": "Sewer Sludge",
-     "rarity": "Rare"
+     "rarity": "Rare",
+     "icon": "IconAddon_sewerSludge.png"
     },
     {
      "name": "Stale Biscuit",
-     "rarity": "Rare"
+     "rarity": "Rare",
+     "icon": "IconAddon_staleBiscuit.png"
     },
     {
      "name": "Weighty Rattle",
-     "rarity": "Rare"
+     "rarity": "Rare",
+     "icon": "IconAddon_weightyRattle.png"
     },
     {
      "name": "Drop of Perfume",
-     "rarity": "Very Rare"
+     "rarity": "Very Rare",
+     "icon": "IconAddon_dropOfPerfume.png"
     },
     {
      "name": "Forest Stew",
-     "rarity": "Very Rare"
+     "rarity": "Very Rare",
+     "icon": "IconAddon_forestStew.png"
     },
     {
      "name": "Spinning Top",
-     "rarity": "Very Rare"
+     "rarity": "Very Rare",
+     "icon": "IconAddon_spinningTop.png"
     },
     {
      "name": "Victor's Soldier",
-     "rarity": "Very Rare"
+     "rarity": "Very Rare",
+     "icon": "IconAddon_victorsSoldier.png"
     },
     {
      "name": "Iridescent Pendant",
-     "rarity": "Visceral"
+     "rarity": "Visceral",
+     "icon": "IconAddon_iridescentPendant.png"
     },
     {
      "name": "Silencing Cloth",
-     "rarity": "Visceral"
+     "rarity": "Visceral",
+     "icon": "IconAddon_silencingCloth.png"
     }
    ]
   },
@@ -2030,91 +2690,121 @@
    "id": "trickster",
    "name": "Trickster",
    "real_name": "Hak Ji-woon",
+   "portrait": "K23_TheTrickster_Portrait.png",
    "perks": [
-    "Starstruck",
-    "Hex: Crowd Control",
-    "No Way Out"
+    {
+     "name": "Starstruck",
+     "icon": "IconPerks_starstruck.png"
+    },
+    {
+     "name": "Hex: Crowd Control",
+     "icon": "IconPerks_hexCrowdControl.png"
+    },
+    {
+     "name": "No Way Out",
+     "icon": "IconPerks_noWayOut.png"
+    }
    ],
    "addons": [
     {
      "name": "Inferno Wires",
-     "rarity": "Common"
+     "rarity": "Common",
+     "icon": "IconAddon_infernoWires.png"
     },
     {
      "name": "Killing Part Chords",
-     "rarity": "Common"
+     "rarity": "Common",
+     "icon": "IconAddon_killingPartChords.png"
     },
     {
      "name": "Memento Blades",
-     "rarity": "Common"
+     "rarity": "Common",
+     "icon": "IconAddon_mementoBlades.png"
     },
     {
      "name": "Trick Pouch",
-     "rarity": "Common"
+     "rarity": "Common",
+     "icon": "IconAddon_trickPouch.png"
     },
     {
      "name": "Bloody Boa",
-     "rarity": "Uncommon"
+     "rarity": "Uncommon",
+     "icon": "IconAddon_bloodyBoa.png"
     },
     {
      "name": "Caged Heart Shoes",
-     "rarity": "Uncommon"
+     "rarity": "Uncommon",
+     "icon": "IconAddon_cagedHeartShoes.png"
     },
     {
      "name": "Ji-Woon's Autograph",
-     "rarity": "Uncommon"
+     "rarity": "Uncommon",
+     "icon": "IconAddon_ji-WoonsAutograph.png"
     },
     {
      "name": "Lucky Blade",
-     "rarity": "Uncommon"
+     "rarity": "Uncommon",
+     "icon": "IconAddon_luckyBlade.png"
     },
     {
      "name": "Tequila Moonrock",
-     "rarity": "Uncommon"
+     "rarity": "Uncommon",
+     "icon": "IconAddon_tequilaMoonrock.png"
     },
     {
      "name": "Fizz-Spin Soda",
-     "rarity": "Rare"
+     "rarity": "Rare",
+     "icon": "IconAddon_fizz-SpinSoda.png"
     },
     {
      "name": "Melodious Murder",
-     "rarity": "Rare"
+     "rarity": "Rare",
+     "icon": "IconAddon_melodiousMurder.png"
     },
     {
      "name": "On Target Single",
-     "rarity": "Rare"
+     "rarity": "Rare",
+     "icon": "IconAddon_onTargetSingle.png"
     },
     {
      "name": "Ripper Brace",
-     "rarity": "Rare"
+     "rarity": "Rare",
+     "icon": "IconAddon_ripperBrace.png"
     },
     {
      "name": "Waiting For You Watch",
-     "rarity": "Rare"
+     "rarity": "Rare",
+     "icon": "IconAddon_waitingForYouWatch.png"
     },
     {
      "name": "Cut Thru U Single",
-     "rarity": "Very Rare"
+     "rarity": "Very Rare",
+     "icon": "IconAddon_cutThruUSingle.png"
     },
     {
      "name": "Diamond Cufflinks",
-     "rarity": "Very Rare"
+     "rarity": "Very Rare",
+     "icon": "IconAddon_diamondCufflinks.png"
     },
     {
      "name": "Edge of Revival Album",
-     "rarity": "Very Rare"
+     "rarity": "Very Rare",
+     "icon": "IconAddon_edgeOfRevivalAlbum.png"
     },
     {
      "name": "Trick Blades",
-     "rarity": "Very Rare"
+     "rarity": "Very Rare",
+     "icon": "IconAddon_trickBlades.png"
     },
     {
      "name": "Death Throes Compilation",
-     "rarity": "Visceral"
+     "rarity": "Visceral",
+     "icon": "IconAddon_deathThroesCompilation.png"
     },
     {
      "name": "Iridescent Photocard",
-     "rarity": "Visceral"
+     "rarity": "Visceral",
+     "icon": "IconAddon_iridescentPhotocard.png"
     }
    ]
   },
@@ -2122,91 +2812,121 @@
    "id": "nemesis",
    "name": "Nemesis",
    "real_name": "Nemesis T-Type",
+   "portrait": "K24_TheNemesis_Portrait.png",
    "perks": [
-    "Lethal Pursuer",
-    "Hysteria",
-    "Eruption"
+    {
+     "name": "Lethal Pursuer",
+     "icon": "IconPerks_lethalPursuer.png"
+    },
+    {
+     "name": "Hysteria",
+     "icon": "IconPerks_hysteria.png"
+    },
+    {
+     "name": "Eruption",
+     "icon": "IconPerks_eruption.png"
+    }
    ],
    "addons": [
     {
      "name": "Brian's Intestine",
-     "rarity": "Common"
+     "rarity": "Common",
+     "icon": "IconAddon_briansIntestine.png"
     },
     {
      "name": "Damaged Syringe",
-     "rarity": "Common"
+     "rarity": "Common",
+     "icon": "IconAddon_damagedSyringe.png"
     },
     {
      "name": "S.T.A.R.S. Field Combat Manual",
-     "rarity": "Common"
+     "rarity": "Common",
+     "icon": "IconAddon_starsFieldCombatManual.png"
     },
     {
      "name": "Visitor Wristband",
-     "rarity": "Common"
+     "rarity": "Common",
+     "icon": "IconAddon_visitorWristband.png"
     },
     {
      "name": "Admin Wristband",
-     "rarity": "Uncommon"
+     "rarity": "Uncommon",
+     "icon": "IconAddon_adminWristband.png"
     },
     {
      "name": "Adrenaline Injector",
-     "rarity": "Uncommon"
+     "rarity": "Uncommon",
+     "icon": "IconAddon_adrenalineInjector.png"
     },
     {
      "name": "Marvin's Blood",
-     "rarity": "Uncommon"
+     "rarity": "Uncommon",
+     "icon": "IconAddon_marvinsBlood.png"
     },
     {
      "name": "Mikhail's Eye",
-     "rarity": "Uncommon"
+     "rarity": "Uncommon",
+     "icon": "IconAddon_mikhailsEye.png"
     },
     {
      "name": "Zombie Heart",
-     "rarity": "Uncommon"
+     "rarity": "Uncommon",
+     "icon": "IconAddon_zombieHeart.png"
     },
     {
      "name": "Licker Tongue",
-     "rarity": "Rare"
+     "rarity": "Rare",
+     "icon": "IconAddon_lickerTongue.png"
     },
     {
      "name": "Plant 43 Vines",
-     "rarity": "Rare"
+     "rarity": "Rare",
+     "icon": "IconAddon_plant43Vines.png"
     },
     {
      "name": "Serotonin Injector",
-     "rarity": "Rare"
+     "rarity": "Rare",
+     "icon": "IconAddon_serotoninInjector.png"
     },
     {
      "name": "T-Virus Sample",
-     "rarity": "Rare"
+     "rarity": "Rare",
+     "icon": "IconAddon_t-VirusSample.png"
     },
     {
      "name": "Tyrant Gore",
-     "rarity": "Rare"
+     "rarity": "Rare",
+     "icon": "IconAddon_tyrantGore.png"
     },
     {
      "name": "Broken Recovery Coin",
-     "rarity": "Very Rare"
+     "rarity": "Very Rare",
+     "icon": "IconAddon_brokenRecoveryCoin.png"
     },
     {
      "name": "Depleted Ink Ribbon",
-     "rarity": "Very Rare"
+     "rarity": "Very Rare",
+     "icon": "IconAddon_depletedInkRibbon.png"
     },
     {
      "name": "Jill's Sandwich",
-     "rarity": "Very Rare"
+     "rarity": "Very Rare",
+     "icon": "IconAddon_jillsSandwich.png"
     },
     {
      "name": "NE-a Parasite",
-     "rarity": "Very Rare"
+     "rarity": "Very Rare",
+     "icon": "IconAddon_ne-AParasite.png"
     },
     {
      "name": "Iridescent Umbrella Badge",
-     "rarity": "Visceral"
+     "rarity": "Visceral",
+     "icon": "IconAddon_iridescentUmbrellaBadge.png"
     },
     {
      "name": "Shattered S.T.A.R.S. Badge",
-     "rarity": "Visceral"
+     "rarity": "Visceral",
+     "icon": "IconAddon_shatteredSTARSBadge.png"
     }
    ]
   },
@@ -2214,91 +2934,121 @@
    "id": "cenobite",
    "name": "Cenobite",
    "real_name": "Elliot Spencer",
+   "portrait": "K25_TheCenobite_Portrait.png",
    "perks": [
-    "Deadlock",
-    "Hex: Plaything",
-    "Scourge Hook: Gift of Pain"
+    {
+     "name": "Deadlock",
+     "icon": "IconPerks_deadlock.png"
+    },
+    {
+     "name": "Hex: Plaything",
+     "icon": "IconPerks_hexPlaything.png"
+    },
+    {
+     "name": "Scourge Hook: Gift of Pain",
+     "icon": "IconPerks_scourgeHookGiftOfPain.png"
+    }
    ],
    "addons": [
     {
      "name": "Bent Nail",
-     "rarity": "Common"
+     "rarity": "Common",
+     "icon": "IconAddon_bentNail.png"
     },
     {
      "name": "Burning Candle",
-     "rarity": "Common"
+     "rarity": "Common",
+     "icon": "IconAddon_burningCandle.png"
     },
     {
      "name": "Leather Strip",
-     "rarity": "Common"
+     "rarity": "Common",
+     "icon": "IconAddon_leatherStrip.png"
     },
     {
      "name": "Lively Crickets",
-     "rarity": "Common"
+     "rarity": "Common",
+     "icon": "IconAddon_livelyCrickets.png"
     },
     {
      "name": "Flickering Television",
-     "rarity": "Uncommon"
+     "rarity": "Uncommon",
+     "icon": "IconAddon_flickeringTelevision.png"
     },
     {
      "name": "Liquified Gore",
-     "rarity": "Uncommon"
+     "rarity": "Uncommon",
+     "icon": "IconAddon_liquifiedGore.png"
     },
     {
      "name": "Skewered Rat",
-     "rarity": "Uncommon"
+     "rarity": "Uncommon",
+     "icon": "IconAddon_skeweredRat.png"
     },
     {
      "name": "Spoiled Meal",
-     "rarity": "Uncommon"
+     "rarity": "Uncommon",
+     "icon": "IconAddon_spoiledMeal.png"
     },
     {
      "name": "Wriggling Maggots",
-     "rarity": "Uncommon"
+     "rarity": "Uncommon",
+     "icon": "IconAddon_wrigglingMaggots.png"
     },
     {
      "name": "Frank's Heart",
-     "rarity": "Rare"
+     "rarity": "Rare",
+     "icon": "IconAddon_franksHeart.png"
     },
     {
      "name": "Larry's Blood",
-     "rarity": "Rare"
+     "rarity": "Rare",
+     "icon": "IconAddon_larrysBlood.png"
     },
     {
      "name": "Larry's Remains",
-     "rarity": "Rare"
+     "rarity": "Rare",
+     "icon": "IconAddon_larrysRemains.png"
     },
     {
      "name": "Slice of Frank",
-     "rarity": "Rare"
+     "rarity": "Rare",
+     "icon": "IconAddon_sliceOfFrank.png"
     },
     {
      "name": "Torture Pillar",
-     "rarity": "Rare"
+     "rarity": "Rare",
+     "icon": "IconAddon_torturePillar.png"
     },
     {
      "name": "Chatterer's Tooth",
-     "rarity": "Very Rare"
+     "rarity": "Very Rare",
+     "icon": "IconAddon_chatterersTooth.png"
     },
     {
      "name": "Greasy Black Lens",
-     "rarity": "Very Rare"
+     "rarity": "Very Rare",
+     "icon": "IconAddon_greasyBlackLens.png"
     },
     {
      "name": "Impaling Wire",
-     "rarity": "Very Rare"
+     "rarity": "Very Rare",
+     "icon": "IconAddon_impalingWire.png"
     },
     {
      "name": "Original Pain",
-     "rarity": "Very Rare"
+     "rarity": "Very Rare",
+     "icon": "IconAddon_originalPain.png"
     },
     {
      "name": "Engineer's Fang",
-     "rarity": "Visceral"
+     "rarity": "Visceral",
+     "icon": "IconAddon_engineersFang.png"
     },
     {
      "name": "Iridescent Lament Configuration",
-     "rarity": "Visceral"
+     "rarity": "Visceral",
+     "icon": "IconAddon_iridescentLamentConfiguration.png"
     }
    ]
   },
@@ -2306,91 +3056,121 @@
    "id": "artist",
    "name": "Artist",
    "real_name": "Carmina Mora",
+   "portrait": "K26_TheArtist_Portrait.png",
    "perks": [
-    "Grim Embrace",
-    "Scourge Hook: Pain Resonance",
-    "Hex: Pentimento"
+    {
+     "name": "Grim Embrace",
+     "icon": "IconPerks_grimEmbrace.png"
+    },
+    {
+     "name": "Scourge Hook: Pain Resonance",
+     "icon": "IconPerks_scourgeHookPainResonance.png"
+    },
+    {
+     "name": "Hex: Pentimento",
+     "icon": "IconPerks_hexPentimento.png"
+    }
    ],
    "addons": [
     {
      "name": "Choclo Corn",
-     "rarity": "Common"
+     "rarity": "Common",
+     "icon": "IconAddon_chocloCorn.png"
     },
     {
      "name": "Oil Paints",
-     "rarity": "Common"
+     "rarity": "Common",
+     "icon": "IconAddon_oilPaints.png"
     },
     {
      "name": "Thick Tar",
-     "rarity": "Common"
+     "rarity": "Common",
+     "icon": "IconAddon_thickTar.png"
     },
     {
      "name": "Vibrant Obituary",
-     "rarity": "Common"
+     "rarity": "Common",
+     "icon": "IconAddon_vibrantObituary.png"
     },
     {
      "name": "Automatic Drawing",
-     "rarity": "Uncommon"
+     "rarity": "Uncommon",
+     "icon": "IconAddon_automaticDrawing.png"
     },
     {
      "name": "Festering Carrion",
-     "rarity": "Uncommon"
+     "rarity": "Uncommon",
+     "icon": "IconAddon_festeringCarrion.png"
     },
     {
      "name": "Still Life Crow",
-     "rarity": "Uncommon"
+     "rarity": "Uncommon",
+     "icon": "IconAddon_stillLifeCrow.png"
     },
     {
      "name": "Untitled Agony",
-     "rarity": "Uncommon"
+     "rarity": "Uncommon",
+     "icon": "IconAddon_untitledAgony.png"
     },
     {
      "name": "Velvet Fabric",
-     "rarity": "Uncommon"
+     "rarity": "Uncommon",
+     "icon": "IconAddon_velvetFabric.png"
     },
     {
      "name": "Charcoal Stick",
-     "rarity": "Rare"
+     "rarity": "Rare",
+     "icon": "IconAddon_charcoalStick.png"
     },
     {
      "name": "Darkest Ink",
-     "rarity": "Rare"
+     "rarity": "Rare",
+     "icon": "IconAddon_darkestInk.png"
     },
     {
      "name": "O Grief, O Lover",
-     "rarity": "Rare"
+     "rarity": "Rare",
+     "icon": "IconAddon_oGriefOLover.png"
     },
     {
      "name": "Silver Bell",
-     "rarity": "Rare"
+     "rarity": "Rare",
+     "icon": "IconAddon_silverBell.png"
     },
     {
      "name": "Thorny Nest",
-     "rarity": "Rare"
+     "rarity": "Rare",
+     "icon": "IconAddon_thornyNest.png"
     },
     {
      "name": "Ink Egg",
-     "rarity": "Very Rare"
+     "rarity": "Very Rare",
+     "icon": "IconAddon_inkEgg.png"
     },
     {
      "name": "Matias' Baby Shoes",
-     "rarity": "Very Rare"
+     "rarity": "Very Rare",
+     "icon": "IconAddon_matiasBabyShoes.png"
     },
     {
      "name": "Severed Hands",
-     "rarity": "Very Rare"
+     "rarity": "Very Rare",
+     "icon": "IconAddon_severedHands.png"
     },
     {
      "name": "Severed Tongue",
-     "rarity": "Very Rare"
+     "rarity": "Very Rare",
+     "icon": "IconAddon_severedTongue.png"
     },
     {
      "name": "Garden of Rot",
-     "rarity": "Visceral"
+     "rarity": "Visceral",
+     "icon": "IconAddon_gardenOfRot.png"
     },
     {
      "name": "Iridescent Feather",
-     "rarity": "Visceral"
+     "rarity": "Visceral",
+     "icon": "IconAddon_iridescentFeather.png"
     }
    ]
   },
@@ -2398,91 +3178,121 @@
    "id": "onryo",
    "name": "Onryō",
    "real_name": "Sadako Yamamura",
+   "portrait": "K27_TheOnryo_Portrait.png",
    "perks": [
-    "Scourge Hook: Floods of Rage",
-    "Call of Brine",
-    "Merciless Storm"
+    {
+     "name": "Scourge Hook: Floods of Rage",
+     "icon": "IconPerks_scourgeHookFloodsOfRage.png"
+    },
+    {
+     "name": "Call of Brine",
+     "icon": "IconPerks_callOfBrine.png"
+    },
+    {
+     "name": "Merciless Storm",
+     "icon": "IconPerks_mercilessStorm.png"
+    }
    ],
    "addons": [
     {
      "name": "Cabin Sign",
-     "rarity": "Common"
+     "rarity": "Common",
+     "icon": "IconAddon_cabinSign.png"
     },
     {
      "name": "Mother's Mirror",
-     "rarity": "Common"
+     "rarity": "Common",
+     "icon": "IconAddon_mothersMirror.png"
     },
     {
      "name": "Old Newspaper",
-     "rarity": "Common"
+     "rarity": "Common",
+     "icon": "IconAddon_oldNewspaper.png"
     },
     {
      "name": "Videotape Copy",
-     "rarity": "Common"
+     "rarity": "Common",
+     "icon": "IconAddon_videotapeCopy.png"
     },
     {
      "name": "Clump of Hair",
-     "rarity": "Uncommon"
+     "rarity": "Uncommon",
+     "icon": "IconAddon_clumpOfHair.png"
     },
     {
      "name": "Reiko's Watch",
-     "rarity": "Uncommon"
+     "rarity": "Uncommon",
+     "icon": "IconAddon_reikosWatch.png"
     },
     {
      "name": "Sea-Soaked Cloth",
-     "rarity": "Uncommon"
+     "rarity": "Uncommon",
+     "icon": "IconAddon_seaSoakedCloth.png"
     },
     {
      "name": "Well Stone",
-     "rarity": "Uncommon"
+     "rarity": "Uncommon",
+     "icon": "IconAddon_wellStone.png"
     },
     {
      "name": "Yoichi's Fishing Net",
-     "rarity": "Uncommon"
+     "rarity": "Uncommon",
+     "icon": "IconAddon_yoichisFishingNet.png"
     },
     {
      "name": "Bloody Fingernails",
-     "rarity": "Rare"
+     "rarity": "Rare",
+     "icon": "IconAddon_bloodyFingernails.png"
     },
     {
      "name": "Mother's Comb",
-     "rarity": "Rare"
+     "rarity": "Rare",
+     "icon": "IconAddon_mothersComb.png"
     },
     {
      "name": "Rickety Pinwheel",
-     "rarity": "Rare"
+     "rarity": "Rare",
+     "icon": "IconAddon_ricketyPinwheel.png"
     },
     {
      "name": "Ring Drawing",
-     "rarity": "Rare"
+     "rarity": "Rare",
+     "icon": "IconAddon_ringDrawing.png"
     },
     {
      "name": "Well Water",
-     "rarity": "Rare"
+     "rarity": "Rare",
+     "icon": "IconAddon_wellWater.png"
     },
     {
      "name": "Distorted Photo",
-     "rarity": "Very Rare"
+     "rarity": "Very Rare",
+     "icon": "IconAddon_distortedPhoto.png"
     },
     {
      "name": "Tape Editing Deck",
-     "rarity": "Very Rare"
+     "rarity": "Very Rare",
+     "icon": "IconAddon_tapeEditingDeck.png"
     },
     {
      "name": "Telephone",
-     "rarity": "Very Rare"
+     "rarity": "Very Rare",
+     "icon": "IconAddon_telephone.png"
     },
     {
      "name": "VCR",
-     "rarity": "Very Rare"
+     "rarity": "Very Rare",
+     "icon": "IconAddon_vcr.png"
     },
     {
      "name": "Iridescent Videotape",
-     "rarity": "Visceral"
+     "rarity": "Visceral",
+     "icon": "IconAddon_iridescentVideotape.png"
     },
     {
      "name": "Remote Control",
-     "rarity": "Visceral"
+     "rarity": "Visceral",
+     "icon": "IconAddon_remoteControl.png"
     }
    ]
   },
@@ -2490,91 +3300,121 @@
    "id": "dredge",
    "name": "Dredge",
    "real_name": "",
+   "portrait": "K28_TheDredge_Portrait.png",
    "perks": [
-    "Dissolution",
-    "Darkness Revealed",
-    "Septic Touch"
+    {
+     "name": "Dissolution",
+     "icon": "IconPerks_dissolution.png"
+    },
+    {
+     "name": "Darkness Revealed",
+     "icon": "IconPerks_darknessRevealed.png"
+    },
+    {
+     "name": "Septic Touch",
+     "icon": "IconPerks_septicTouch.png"
+    }
    ],
    "addons": [
     {
      "name": "Caffeine Tablets",
-     "rarity": "Common"
+     "rarity": "Common",
+     "icon": "IconAddon_caffeineTablets.png"
     },
     {
      "name": "Follower's Cowl",
-     "rarity": "Common"
+     "rarity": "Common",
+     "icon": "IconAddon_followersCowl.png"
     },
     {
      "name": "Mortar and Pestle",
-     "rarity": "Common"
+     "rarity": "Common",
+     "icon": "IconAddon_mortarAndPestle.png"
     },
     {
      "name": "Wooden Plank",
-     "rarity": "Common"
+     "rarity": "Common",
+     "icon": "IconAddon_woodenPlank.png"
     },
     {
      "name": "Air Freshener",
-     "rarity": "Uncommon"
+     "rarity": "Uncommon",
+     "icon": "IconAddon_airFreshener.png"
     },
     {
      "name": "Burnt Letters",
-     "rarity": "Uncommon"
+     "rarity": "Uncommon",
+     "icon": "IconAddon_burntLetters.png"
     },
     {
      "name": "Fallen Shingle",
-     "rarity": "Uncommon"
+     "rarity": "Uncommon",
+     "icon": "IconAddon_fallenShingle.png"
     },
     {
      "name": "Haddie's Calendar",
-     "rarity": "Uncommon"
+     "rarity": "Uncommon",
+     "icon": "IconAddon_haddiesCalendar.png"
     },
     {
      "name": "Malthinker's Skull",
-     "rarity": "Uncommon"
+     "rarity": "Uncommon",
+     "icon": "IconAddon_malthinkersSkull.png"
     },
     {
      "name": "Broken Doll",
-     "rarity": "Rare"
+     "rarity": "Rare",
+     "icon": "IconAddon_brokenDoll.png"
     },
     {
      "name": "Destroyed Pillow",
-     "rarity": "Rare"
+     "rarity": "Rare",
+     "icon": "IconAddon_destroyedPillow.png"
     },
     {
      "name": "Ottomarian Writing",
-     "rarity": "Rare"
+     "rarity": "Rare",
+     "icon": "IconAddon_ottomarianWriting.png"
     },
     {
      "name": "War Helmet",
-     "rarity": "Rare"
+     "rarity": "Rare",
+     "icon": "IconAddon_warHelmet.png"
     },
     {
      "name": "Worry Stone",
-     "rarity": "Rare"
+     "rarity": "Rare",
+     "icon": "IconAddon_worryStone.png"
     },
     {
      "name": "Boat Key",
-     "rarity": "Very Rare"
+     "rarity": "Very Rare",
+     "icon": "IconAddon_boatKey.png"
     },
     {
      "name": "Field Recorder",
-     "rarity": "Very Rare"
+     "rarity": "Very Rare",
+     "icon": "IconAddon_fieldRecorder.png"
     },
     {
      "name": "Lavalier Microphone",
-     "rarity": "Very Rare"
+     "rarity": "Very Rare",
+     "icon": "IconAddon_lavalierMicrophone.png"
     },
     {
      "name": "Tilling Blade",
-     "rarity": "Very Rare"
+     "rarity": "Very Rare",
+     "icon": "IconAddon_tillingBlade.png"
     },
     {
      "name": "Iridescent Wooden Plank",
-     "rarity": "Visceral"
+     "rarity": "Visceral",
+     "icon": "IconAddon_iridescentWoodenPlank.png"
     },
     {
      "name": "Sacrificial Knife",
-     "rarity": "Visceral"
+     "rarity": "Visceral",
+     "icon": "IconAddon_sacrificialKnife.png"
     }
    ]
   },
@@ -2582,91 +3422,121 @@
    "id": "mastermind",
    "name": "Mastermind",
    "real_name": "Albert Wesker",
+   "portrait": "K29_TheMastermind_Portrait.png",
    "perks": [
-    "Superior Anatomy",
-    "Awakened Awareness",
-    "Terminus"
+    {
+     "name": "Superior Anatomy",
+     "icon": "IconPerks_superiorAnatomy.png"
+    },
+    {
+     "name": "Awakened Awareness",
+     "icon": "IconPerks_awakenedAwareness.png"
+    },
+    {
+     "name": "Terminus",
+     "icon": "IconPerks_terminus.png"
+    }
    ],
    "addons": [
     {
      "name": "Jewel Beetle",
-     "rarity": "Common"
+     "rarity": "Common",
+     "icon": "IconAddon_jewelBeetle.png"
     },
     {
      "name": "R.P.D. Shoulder Walkie",
-     "rarity": "Common"
+     "rarity": "Common",
+     "icon": "IconAddon_RPDShoulderWalkie.png"
     },
     {
      "name": "Unicorn Medallion",
-     "rarity": "Common"
+     "rarity": "Common",
+     "icon": "IconAddon_unicornMedallion.png"
     },
     {
      "name": "Uroboros Tendril",
-     "rarity": "Common"
+     "rarity": "Common",
+     "icon": "IconAddon_uroborosTendril.png"
     },
     {
      "name": "Bullhorn",
-     "rarity": "Uncommon"
+     "rarity": "Uncommon",
+     "icon": "IconAddon_bullhorn.png"
     },
     {
      "name": "Chalice (Gold)",
-     "rarity": "Uncommon"
+     "rarity": "Uncommon",
+     "icon": "IconAddon_chaliceGold.png"
     },
     {
      "name": "Leather Gloves",
-     "rarity": "Uncommon"
+     "rarity": "Uncommon",
+     "icon": "IconAddon_leatherGloves.png"
     },
     {
      "name": "Lion Medallion",
-     "rarity": "Uncommon"
+     "rarity": "Uncommon",
+     "icon": "IconAddon_lionMedallion.png"
     },
     {
      "name": "Loose Crank",
-     "rarity": "Uncommon"
+     "rarity": "Uncommon",
+     "icon": "IconAddon_looseCrank.png"
     },
     {
      "name": "Egg (Gold)",
-     "rarity": "Rare"
+     "rarity": "Rare",
+     "icon": "IconAddon_eggGold.png"
     },
     {
      "name": "Maiden Medallion",
-     "rarity": "Rare"
+     "rarity": "Rare",
+     "icon": "IconAddon_maidenMedallion.png"
     },
     {
      "name": "Portable Safe",
-     "rarity": "Rare"
+     "rarity": "Rare",
+     "icon": "IconAddon_portableSafe.png"
     },
     {
      "name": "Red Herb",
-     "rarity": "Rare"
+     "rarity": "Rare",
+     "icon": "IconAddon_redHerb.png"
     },
     {
      "name": "Video Conference Device",
-     "rarity": "Rare"
+     "rarity": "Rare",
+     "icon": "IconAddon_videoConferenceDevice.png"
     },
     {
      "name": "Dark Sunglasses",
-     "rarity": "Very Rare"
+     "rarity": "Very Rare",
+     "icon": "IconAddon_darkSunglasses.png"
     },
     {
      "name": "Green Herb",
-     "rarity": "Very Rare"
+     "rarity": "Very Rare",
+     "icon": "IconAddon_greenHerb.png"
     },
     {
      "name": "Helicopter Stick",
-     "rarity": "Very Rare"
+     "rarity": "Very Rare",
+     "icon": "IconAddon_helicopterStick.png"
     },
     {
      "name": "Uroboros Virus",
-     "rarity": "Very Rare"
+     "rarity": "Very Rare",
+     "icon": "IconAddon_uroborosVirus.png"
     },
     {
      "name": "Iridescent Uroboros Vial",
-     "rarity": "Visceral"
+     "rarity": "Visceral",
+     "icon": "IconAddon_iridescentUroborosVial.png"
     },
     {
      "name": "Lab Photo",
-     "rarity": "Visceral"
+     "rarity": "Visceral",
+     "icon": "IconAddon_labPhoto.png"
     }
    ]
   },
@@ -2674,91 +3544,121 @@
    "id": "knight",
    "name": "Knight",
    "real_name": "Tarhos Kovács",
+   "portrait": "K30_TheKnight_Portrait.png",
    "perks": [
-    "Nowhere to Hide",
-    "Hex: Face the Darkness",
-    "Hubris"
+    {
+     "name": "Nowhere to Hide",
+     "icon": "IconPerks_nowhereToHide.png"
+    },
+    {
+     "name": "Hex: Face the Darkness",
+     "icon": "IconPerks_hexFaceTheDarkness.png"
+    },
+    {
+     "name": "Hubris",
+     "icon": "IconPerks_hubris.png"
+    }
    ],
    "addons": [
     {
      "name": "Gritty Lump",
-     "rarity": "Common"
+     "rarity": "Common",
+     "icon": "IconAddon_grittyLump.png"
     },
     {
      "name": "Map of the Realm",
-     "rarity": "Common"
+     "rarity": "Common",
+     "icon": "IconAddon_mapOfTheRealm.png"
     },
     {
      "name": "Pillaged Mead",
-     "rarity": "Common"
+     "rarity": "Common",
+     "icon": "IconAddon_pillagedMead.png"
     },
     {
      "name": "Tattered Tabard",
-     "rarity": "Common"
+     "rarity": "Common",
+     "icon": "IconAddon_tatteredTabard.png"
     },
     {
      "name": "Battle Axe Head",
-     "rarity": "Uncommon"
+     "rarity": "Uncommon",
+     "icon": "IconAddon_battleAxeHead.png"
     },
     {
      "name": "Call to Arms",
-     "rarity": "Uncommon"
+     "rarity": "Uncommon",
+     "icon": "IconAddon_callToArms.png"
     },
     {
      "name": "Cold Steel Manacles",
-     "rarity": "Uncommon"
+     "rarity": "Uncommon",
+     "icon": "IconAddon_coldSteelManacles.png"
     },
     {
      "name": "Dried Horsemeat",
-     "rarity": "Uncommon"
+     "rarity": "Uncommon",
+     "icon": "IconAddon_driedHorsemeat.png"
     },
     {
      "name": "Treated Blade",
-     "rarity": "Uncommon"
+     "rarity": "Uncommon",
+     "icon": "IconAddon_treatedBlade.png"
     },
     {
      "name": "Broken Hilt",
-     "rarity": "Rare"
+     "rarity": "Rare",
+     "icon": "IconAddon_brokenHilt.png"
     },
     {
      "name": "Grim Iron Mask",
-     "rarity": "Rare"
+     "rarity": "Rare",
+     "icon": "IconAddon_grimIronMask.png"
     },
     {
      "name": "Ironworker's Tongs",
-     "rarity": "Rare"
+     "rarity": "Rare",
+     "icon": "IconAddon_ironworkersTongs.png"
     },
     {
      "name": "Sharpened Mount",
-     "rarity": "Rare"
+     "rarity": "Rare",
+     "icon": "IconAddon_sharpenedMount.png"
     },
     {
      "name": "Town Watch's Torch",
-     "rarity": "Rare"
+     "rarity": "Rare",
+     "icon": "IconAddon_townWatchsTorch.png"
     },
     {
      "name": "Blacksmith's Hammer",
-     "rarity": "Very Rare"
+     "rarity": "Very Rare",
+     "icon": "IconAddon_blacksmithsHammer.png"
     },
     {
      "name": "Flint and Steel",
-     "rarity": "Very Rare"
+     "rarity": "Very Rare",
+     "icon": "IconAddon_flintAndSteel.png"
     },
     {
      "name": "Healing Poultice",
-     "rarity": "Very Rare"
+     "rarity": "Very Rare",
+     "icon": "IconAddon_healingPoultice.png"
     },
     {
      "name": "Jailer's Chimes",
-     "rarity": "Very Rare"
+     "rarity": "Very Rare",
+     "icon": "IconAddon_jailersChimes.png"
     },
     {
      "name": "Iridescent Company Banner",
-     "rarity": "Visceral"
+     "rarity": "Visceral",
+     "icon": "IconAddon_iridescentCompanyBanner.png"
     },
     {
      "name": "Knight's Contract",
-     "rarity": "Visceral"
+     "rarity": "Visceral",
+     "icon": "IconAddon_knightsContract.png"
     }
    ]
   },
@@ -2766,91 +3666,121 @@
    "id": "skull_merchant",
    "name": "Skull Merchant",
    "real_name": "Adriana Imai",
+   "portrait": "K31_TheSkullMerchant_Portrait.png",
    "perks": [
-    "THWACK!",
-    "Leverage",
-    "Game Afoot"
+    {
+     "name": "THWACK!",
+     "icon": "IconPerks_thwack.png"
+    },
+    {
+     "name": "Leverage",
+     "icon": "IconPerks_leverage.png"
+    },
+    {
+     "name": "Game Afoot",
+     "icon": "IconPerks_gameAfoot.png"
+    }
    ],
    "addons": [
     {
      "name": "Adi Valente Issue 1",
-     "rarity": "Common"
+     "rarity": "Common",
+     "icon": "IconAddon_adiValenteIssue1.png"
     },
     {
      "name": "High-Current Upgrade",
-     "rarity": "Common"
+     "rarity": "Common",
+     "icon": "IconAddon_high-CurrentUpgrade.png"
     },
     {
      "name": "High-Power Floodlight",
-     "rarity": "Common"
+     "rarity": "Common",
+     "icon": "IconAddon_high-PowerFloodlight.png"
     },
     {
      "name": "Ultrasonic Speaker",
-     "rarity": "Common"
+     "rarity": "Common",
+     "icon": "IconAddon_ultrasonicSpeaker.png"
     },
     {
      "name": "Adaptive Lighting",
-     "rarity": "Uncommon"
+     "rarity": "Uncommon",
+     "icon": "IconAddon_adaptiveLighting.png"
     },
     {
      "name": "Low-Power Mode",
-     "rarity": "Uncommon"
+     "rarity": "Uncommon",
+     "icon": "IconAddon_low-PowerMode.png"
     },
     {
      "name": "Shotgun Speakers",
-     "rarity": "Uncommon"
+     "rarity": "Uncommon",
+     "icon": "IconAddon_shotgunSpeakers.png"
     },
     {
      "name": "Stereo Remote Mic",
-     "rarity": "Uncommon"
+     "rarity": "Uncommon",
+     "icon": "IconAddon_stereoRemoteMic.png"
     },
     {
      "name": "Supercharge",
-     "rarity": "Uncommon"
+     "rarity": "Uncommon",
+     "icon": "IconAddon_supercharge.png"
     },
     {
      "name": "Brown Noise Generator",
-     "rarity": "Rare"
+     "rarity": "Rare",
+     "icon": "IconAddon_brownNoiseGenerator.png"
     },
     {
      "name": "Infrared Upgrade",
-     "rarity": "Rare"
+     "rarity": "Rare",
+     "icon": "IconAddon_infraredUpgrade.png"
     },
     {
      "name": "Loose Screw",
-     "rarity": "Rare"
+     "rarity": "Rare",
+     "icon": "IconAddon_looseScrew.png"
     },
     {
      "name": "Powdered Glass",
-     "rarity": "Rare"
+     "rarity": "Rare",
+     "icon": "IconAddon_powderedGlass.png"
     },
     {
      "name": "Vital Targeting Processor",
-     "rarity": "Rare"
+     "rarity": "Rare",
+     "icon": "IconAddon_vitalTargetingProcessor.png"
     },
     {
      "name": "Advanced Movement Prediction",
-     "rarity": "Very Rare"
+     "rarity": "Very Rare",
+     "icon": "IconAddon_advancedMovementPrediction.png"
     },
     {
      "name": "Geographical Readout",
-     "rarity": "Very Rare"
+     "rarity": "Very Rare",
+     "icon": "IconAddon_geographicalReadout.png"
     },
     {
      "name": "Prototype Rotor",
-     "rarity": "Very Rare"
+     "rarity": "Very Rare",
+     "icon": "IconAddon_prototypeRotor.png"
     },
     {
      "name": "Randomised Strobes",
-     "rarity": "Very Rare"
+     "rarity": "Very Rare",
+     "icon": "IconAddon_randomisedStrobes.png"
     },
     {
      "name": "Expired Batteries",
-     "rarity": "Visceral"
+     "rarity": "Visceral",
+     "icon": "IconAddon_expiredBatteries.png"
     },
     {
      "name": "Iridescent Unpublished Manuscript",
-     "rarity": "Visceral"
+     "rarity": "Visceral",
+     "icon": "IconAddon_iridescentUnpublishedManuscript.png"
     }
    ]
   },
@@ -2858,91 +3788,121 @@
    "id": "singularity",
    "name": "Singularity",
    "real_name": "HUX-A7-13",
+   "portrait": "K32_TheSingularity_Portrait.png",
    "perks": [
-    "Genetic Limits",
-    "Forced Hesitation",
-    "Machine Learning"
+    {
+     "name": "Genetic Limits",
+     "icon": "IconPerks_geneticLimits.png"
+    },
+    {
+     "name": "Forced Hesitation",
+     "icon": "IconPerks_forcedHesitation.png"
+    },
+    {
+     "name": "Machine Learning",
+     "icon": "IconPerks_machineLearning.png"
+    }
    ],
    "addons": [
     {
      "name": "Broken Security Key",
-     "rarity": "Common"
+     "rarity": "Common",
+     "icon": "IconAddon_brokenSecurityKey.png"
     },
     {
      "name": "Diagnostic Tool (Repair)",
-     "rarity": "Common"
+     "rarity": "Common",
+     "icon": "IconAddon_diagnosticToolRepair.png"
     },
     {
      "name": "Heavy Water",
-     "rarity": "Common"
+     "rarity": "Common",
+     "icon": "IconAddon_heavyWater.png"
     },
     {
      "name": "Nutritional Slurry",
-     "rarity": "Common"
+     "rarity": "Common",
+     "icon": "IconAddon_nutritionalSlurry.png"
     },
     {
      "name": "Android Arm",
-     "rarity": "Uncommon"
+     "rarity": "Uncommon",
+     "icon": "IconAddon_androidArm.png"
     },
     {
      "name": "Cremated Remains",
-     "rarity": "Uncommon"
+     "rarity": "Uncommon",
+     "icon": "IconAddon_crematedRemains.png"
     },
     {
      "name": "Cryo Gel",
-     "rarity": "Uncommon"
+     "rarity": "Uncommon",
+     "icon": "IconAddon_cryoGel.png"
     },
     {
      "name": "Kid's Ball Glove",
-     "rarity": "Uncommon"
+     "rarity": "Uncommon",
+     "icon": "IconAddon_kidsBallGlove.png"
     },
     {
      "name": "Ultrasonic Sensor",
-     "rarity": "Uncommon"
+     "rarity": "Uncommon",
+     "icon": "IconAddon_ultrasonicSensor.png"
     },
     {
      "name": "Hologram Generator",
-     "rarity": "Rare"
+     "rarity": "Rare",
+     "icon": "IconAddon_hologramGenerator.png"
     },
     {
      "name": "Hyperawareness Spray",
-     "rarity": "Rare"
+     "rarity": "Rare",
+     "icon": "IconAddon_hyperawarenessSpray.png"
     },
     {
      "name": "Live Wires",
-     "rarity": "Rare"
+     "rarity": "Rare",
+     "icon": "IconAddon_liveWires.png"
     },
     {
      "name": "Nanomachine Gel",
-     "rarity": "Rare"
+     "rarity": "Rare",
+     "icon": "IconAddon_nanomachineGel.png"
     },
     {
      "name": "Spent Oxygen Tank",
-     "rarity": "Rare"
+     "rarity": "Rare",
+     "icon": "IconAddon_spentOxygenTank.png"
     },
     {
      "name": "Crew Manifest",
-     "rarity": "Very Rare"
+     "rarity": "Very Rare",
+     "icon": "IconAddon_crewManifest.png"
     },
     {
      "name": "Diagnostic Tool (Construction)",
-     "rarity": "Very Rare"
+     "rarity": "Very Rare",
+     "icon": "IconAddon_diagnosticToolConstruction.png"
     },
     {
      "name": "Foreign Plant Fibres",
-     "rarity": "Very Rare"
+     "rarity": "Very Rare",
+     "icon": "IconAddon_foreignPlantFibres.png"
     },
     {
      "name": "Soma Family Photo",
-     "rarity": "Very Rare"
+     "rarity": "Very Rare",
+     "icon": "IconAddon_somaFamilyPhoto.png"
     },
     {
      "name": "Denied Requisition Form",
-     "rarity": "Visceral"
+     "rarity": "Visceral",
+     "icon": "IconAddon_deniedRequisitionForm.png"
     },
     {
      "name": "Iridescent Crystal Shard",
-     "rarity": "Visceral"
+     "rarity": "Visceral",
+     "icon": "IconAddon_iridescentCrystalShard.png"
     }
    ]
   },
@@ -2950,91 +3910,121 @@
    "id": "xenomorph",
    "name": "Xenomorph",
    "real_name": "",
+   "portrait": "K33_TheXenomorph_Portrait.png",
    "perks": [
-    "Rapid Brutality",
-    "Alien Instinct",
-    "Ultimate Weapon"
+    {
+     "name": "Rapid Brutality",
+     "icon": "IconPerks_rapidBrutality.png"
+    },
+    {
+     "name": "Alien Instinct",
+     "icon": "IconPerks_alienInstinct.png"
+    },
+    {
+     "name": "Ultimate Weapon",
+     "icon": "IconPerks_ultimateWeapon.png"
+    }
    ],
    "addons": [
     {
      "name": "Cereal Rations",
-     "rarity": "Common"
+     "rarity": "Common",
+     "icon": "IconAddon_cerealRations.png"
     },
     {
      "name": "Drinking Bird",
-     "rarity": "Common"
+     "rarity": "Common",
+     "icon": "IconAddon_drinkingBird.png"
     },
     {
      "name": "Ovomorph",
-     "rarity": "Common"
+     "rarity": "Common",
+     "icon": "IconAddon_ovomorph.png"
     },
     {
      "name": "Ripley's Watch",
-     "rarity": "Common"
+     "rarity": "Common",
+     "icon": "IconAddon_ripleysWatch.png"
     },
     {
      "name": "Ash's Innards",
-     "rarity": "Uncommon"
+     "rarity": "Uncommon",
+     "icon": "IconAddon_ashsInnards.png"
     },
     {
      "name": "Brett's Cap",
-     "rarity": "Uncommon"
+     "rarity": "Uncommon",
+     "icon": "IconAddon_brettsCap.png"
     },
     {
      "name": "Crew Headset",
-     "rarity": "Uncommon"
+     "rarity": "Uncommon",
+     "icon": "IconAddon_crewHeadset.png"
     },
     {
      "name": "Lambert's Star Map",
-     "rarity": "Uncommon"
+     "rarity": "Uncommon",
+     "icon": "IconAddon_lambertsStarMap.png"
     },
     {
      "name": "Light Wand",
-     "rarity": "Uncommon"
+     "rarity": "Uncommon",
+     "icon": "IconAddon_lightWand.png"
     },
     {
      "name": "Emergency Helmet",
-     "rarity": "Rare"
+     "rarity": "Rare",
+     "icon": "IconAddon_emergencyHelmet.png"
     },
     {
      "name": "Kane's Helmet",
-     "rarity": "Rare"
+     "rarity": "Rare",
+     "icon": "IconAddon_kanesHelmet.png"
     },
     {
      "name": "Moulted Skin",
-     "rarity": "Rare"
+     "rarity": "Rare",
+     "icon": "IconAddon_moultedSkin.png"
     },
     {
      "name": "Multipurpose Hatchet",
-     "rarity": "Rare"
+     "rarity": "Rare",
+     "icon": "IconAddon_multipurposeHatchet.png"
     },
     {
      "name": "Parker's Headband",
-     "rarity": "Rare"
+     "rarity": "Rare",
+     "icon": "IconAddon_parkersHeadband.png"
     },
     {
      "name": "Cat Carrier",
-     "rarity": "Very Rare"
+     "rarity": "Very Rare",
+     "icon": "IconAddon_catCarrier.png"
     },
     {
      "name": "Harpoon Gun",
-     "rarity": "Very Rare"
+     "rarity": "Very Rare",
+     "icon": "IconAddon_harpoonGun.png"
     },
     {
      "name": "Self-Destruct Bolt",
-     "rarity": "Very Rare"
+     "rarity": "Very Rare",
+     "icon": "IconAddon_selfDestructBolt.png"
     },
     {
      "name": "Semiotic Keyboard",
-     "rarity": "Very Rare"
+     "rarity": "Very Rare",
+     "icon": "IconAddon_semioticKeyboard.png"
     },
     {
      "name": "Acidic Blood",
-     "rarity": "Visceral"
+     "rarity": "Visceral",
+     "icon": "IconAddon_acidicBlood.png"
     },
     {
      "name": "Improvised Cattle Prod",
-     "rarity": "Visceral"
+     "rarity": "Visceral",
+     "icon": "IconAddon_improvisedCattleProd.png"
     }
    ]
   },
@@ -3042,91 +4032,121 @@
    "id": "good_guy",
    "name": "Good Guy",
    "real_name": "Charles Lee Ray",
+   "portrait": "K34_TheGoodGuy_Portrait.png",
    "perks": [
-    "Hex: Two Can Play",
-    "Friends 'til the End",
-    "Batteries Included"
+    {
+     "name": "Hex: Two Can Play",
+     "icon": "IconPerks_hexTwoCanPlay.png"
+    },
+    {
+     "name": "Friends 'til the End",
+     "icon": "IconPerks_friendsTilTheEnd.png"
+    },
+    {
+     "name": "Batteries Included",
+     "icon": "IconPerks_batteriesIncluded.png"
+    }
    ],
    "addons": [
     {
      "name": "Doll Eyes",
-     "rarity": "Common"
+     "rarity": "Common",
+     "icon": "IconAddon_dollEyes.png"
     },
     {
      "name": "Good Guy Box",
-     "rarity": "Common"
+     "rarity": "Common",
+     "icon": "IconAddon_goodGuyBox.png"
     },
     {
      "name": "Strobing Light",
-     "rarity": "Common"
+     "rarity": "Common",
+     "icon": "IconAddon_strobingLight.png"
     },
     {
      "name": "Tiny Scalpel",
-     "rarity": "Common"
+     "rarity": "Common",
+     "icon": "IconAddon_tinyScalpel.png"
     },
     {
      "name": "Automatic Screwdriver",
-     "rarity": "Uncommon"
+     "rarity": "Uncommon",
+     "icon": "IconAddon_automaticScrewdriver.png"
     },
     {
      "name": "Electric Carving Knife",
-     "rarity": "Uncommon"
+     "rarity": "Uncommon",
+     "icon": "IconAddon_electricCarvingKnife.png"
     },
     {
      "name": "Hair Spray & Candle",
-     "rarity": "Uncommon"
+     "rarity": "Uncommon",
+     "icon": "IconAddon_hairSprayCandle.png"
     },
     {
      "name": "Jump Rope",
-     "rarity": "Uncommon"
+     "rarity": "Uncommon",
+     "icon": "IconAddon_jumpRopePlaytimesOver.png"
     },
     {
      "name": "Power Drill",
-     "rarity": "Uncommon"
+     "rarity": "Uncommon",
+     "icon": "IconAddon_powerDrill.png"
     },
     {
      "name": "Portable TV",
-     "rarity": "Rare"
+     "rarity": "Rare",
+     "icon": "IconAddon_portableTv.png"
     },
     {
      "name": "Rat Poison",
-     "rarity": "Rare"
+     "rarity": "Rare",
+     "icon": "IconAddon_ratPoison.png"
     },
     {
      "name": "Running Shoes",
-     "rarity": "Rare"
+     "rarity": "Rare",
+     "icon": "IconAddon_runningShoes.png"
     },
     {
      "name": "Silk Pillow",
-     "rarity": "Rare"
+     "rarity": "Rare",
+     "icon": "IconAddon_silkPillow.png"
     },
     {
      "name": "Yardstick",
-     "rarity": "Rare"
+     "rarity": "Rare",
+     "icon": "IconAddon_yardstick.png"
     },
     {
      "name": "Mirror Shards",
-     "rarity": "Very Rare"
+     "rarity": "Very Rare",
+     "icon": "IconAddon_mirrorShards.png"
     },
     {
      "name": "Pile of Nails",
-     "rarity": "Very Rare"
+     "rarity": "Very Rare",
+     "icon": "IconAddon_pileOfNails.png"
     },
     {
      "name": "Plastic Bag",
-     "rarity": "Very Rare"
+     "rarity": "Very Rare",
+     "icon": "IconAddon_plasticBag.png"
     },
     {
      "name": "Straight Razor",
-     "rarity": "Very Rare"
+     "rarity": "Very Rare",
+     "icon": "IconAddon_straightRazor.png"
     },
     {
      "name": "Hard Hat",
-     "rarity": "Visceral"
+     "rarity": "Visceral",
+     "icon": "IconAddon_hardHat.png"
     },
     {
      "name": "Iridescent Amulet",
-     "rarity": "Visceral"
+     "rarity": "Visceral",
+     "icon": "IconAddon_iridescentAmulet.png"
     }
    ]
   },
@@ -3134,91 +4154,121 @@
    "id": "unknown",
    "name": "Unknown",
    "real_name": "",
+   "portrait": "K35_TheUnknown_Portrait.png",
    "perks": [
-    "Unbound",
-    "Unforeseen",
-    "Undone"
+    {
+     "name": "Unbound",
+     "icon": "IconPerks_unbound.png"
+    },
+    {
+     "name": "Unforeseen",
+     "icon": "IconPerks_unforeseen.png"
+    },
+    {
+     "name": "Undone",
+     "icon": "IconPerks_undone.png"
+    }
    ],
    "addons": [
     {
      "name": "Blurry Photo",
-     "rarity": "Common"
+     "rarity": "Common",
+     "icon": "IconAddon_blurryPhoto.png"
     },
     {
      "name": "Punctured Eyeball",
-     "rarity": "Common"
+     "rarity": "Common",
+     "icon": "IconAddon_puncturedEyeball.png"
     },
     {
      "name": "Rabbit's Foot",
-     "rarity": "Common"
+     "rarity": "Common",
+     "icon": "IconAddon_rabbitsFoot.png"
     },
     {
      "name": "Sketch Attempt",
-     "rarity": "Common"
+     "rarity": "Common",
+     "icon": "IconAddon_sketchAttempt.png"
     },
     {
      "name": "Device of Undisclosed Origin",
-     "rarity": "Uncommon"
+     "rarity": "Uncommon",
+     "icon": "IconAddon_deviceOfUndisclosedOrigin.png"
     },
     {
      "name": "Last Known Recording",
-     "rarity": "Uncommon"
+     "rarity": "Uncommon",
+     "icon": "IconAddon_lastKnownRecording.png"
     },
     {
      "name": "Notebook of Theories",
-     "rarity": "Uncommon"
+     "rarity": "Uncommon",
+     "icon": "IconAddon_notebookOfTheories.png"
     },
     {
      "name": "Slashed Backpack",
-     "rarity": "Uncommon"
+     "rarity": "Uncommon",
+     "icon": "IconAddon_slashedBackpack.png"
     },
     {
      "name": "Victim's Map",
-     "rarity": "Uncommon"
+     "rarity": "Uncommon",
+     "icon": "IconAddon_victimsMap.png"
     },
     {
      "name": "B-Movie Poster",
-     "rarity": "Rare"
+     "rarity": "Rare",
+     "icon": "IconAddon_b-moviePoster.png"
     },
     {
      "name": "Footprint Cast",
-     "rarity": "Rare"
+     "rarity": "Rare",
+     "icon": "IconAddon_footprintCast.png"
     },
     {
      "name": "Front-Page Article",
-     "rarity": "Rare"
+     "rarity": "Rare",
+     "icon": "IconAddon_frontPageArticle.png"
     },
     {
      "name": "Hypnotist's Watch",
-     "rarity": "Rare"
+     "rarity": "Rare",
+     "icon": "IconAddon_hypnotistsWatch.png"
     },
     {
      "name": "Vanishing Box",
-     "rarity": "Rare"
+     "rarity": "Rare",
+     "icon": "IconAddon_vanishingBox.png"
     },
     {
      "name": "Discarded Milk Carton",
-     "rarity": "Very Rare"
+     "rarity": "Very Rare",
+     "icon": "IconAddon_discardedMilkCarton.png"
     },
     {
      "name": "Homemade Mask",
-     "rarity": "Very Rare"
+     "rarity": "Very Rare",
+     "icon": "IconAddon_homemadeMask.png"
     },
     {
      "name": "Obscure Game Cartridge",
-     "rarity": "Very Rare"
+     "rarity": "Very Rare",
+     "icon": "IconAddon_obscureGameCartridge.png"
     },
     {
      "name": "Serum Vial",
-     "rarity": "Very Rare"
+     "rarity": "Very Rare",
+     "icon": "IconAddon_serumVial.png"
     },
     {
      "name": "Captured by the Dark",
-     "rarity": "Visceral"
+     "rarity": "Visceral",
+     "icon": "IconAddon_capturedByTheDark.png"
     },
     {
      "name": "Iridescent OSS Report",
-     "rarity": "Visceral"
+     "rarity": "Visceral",
+     "icon": "IconAddon_iridescentOSSReport.png"
     }
    ]
   },
@@ -3226,91 +4276,121 @@
    "id": "lich",
    "name": "Lich",
    "real_name": "Vecna",
+   "portrait": "K36_TheLich_Portrait.png",
    "perks": [
-    "Weave Attunement",
-    "Languid Touch",
-    "Dark Arrogance"
+    {
+     "name": "Weave Attunement",
+     "icon": "IconPerks_weaveAttunement.png"
+    },
+    {
+     "name": "Languid Touch",
+     "icon": "IconPerks_languidTouch.png"
+    },
+    {
+     "name": "Dark Arrogance",
+     "icon": "IconPerks_darkArrogance.png"
+    }
    ],
    "addons": [
     {
      "name": "Crystal Ball",
-     "rarity": "Common"
+     "rarity": "Common",
+     "icon": "IconAddon_CrystalBall.png"
     },
     {
      "name": "Raven's Feather",
-     "rarity": "Common"
+     "rarity": "Common",
+     "icon": "IconAddon_RavensFeather.png"
     },
     {
      "name": "Tattered Headband",
-     "rarity": "Common"
+     "rarity": "Common",
+     "icon": "IconAddon_TatteredHeadband.png"
     },
     {
      "name": "Trickster's Glove",
-     "rarity": "Common"
+     "rarity": "Common",
+     "icon": "IconAddon_TrickstersGlove.png"
     },
     {
      "name": "Glass Eye",
-     "rarity": "Uncommon"
+     "rarity": "Uncommon",
+     "icon": "IconAddon_GlassEye.png"
     },
     {
      "name": "Lantern of Revealing",
-     "rarity": "Uncommon"
+     "rarity": "Uncommon",
+     "icon": "IconAddon_LanternOfRevealing.png"
     },
     {
      "name": "Potion of Speed",
-     "rarity": "Uncommon"
+     "rarity": "Uncommon",
+     "icon": "IconAddon_PotionOfSpeed.png"
     },
     {
      "name": "Ring of Spell Storing",
-     "rarity": "Uncommon"
+     "rarity": "Uncommon",
+     "icon": "IconAddon_RingOfSpellStoring.png"
     },
     {
      "name": "Ring of Telekinesis",
-     "rarity": "Uncommon"
+     "rarity": "Uncommon",
+     "icon": "IconAddon_RingOfTelekinesis.png"
     },
     {
      "name": "Boots of Speed",
-     "rarity": "Rare"
+     "rarity": "Rare",
+     "icon": "IconAddon_BootsOfSpeed.png"
     },
     {
      "name": "Cloak of Elvenkind",
-     "rarity": "Rare"
+     "rarity": "Rare",
+     "icon": "IconAddon_CloakOfElvenkind.png"
     },
     {
      "name": "Ornate Horn",
-     "rarity": "Rare"
+     "rarity": "Rare",
+     "icon": "IconAddon_OrnateHorn.png"
     },
     {
      "name": "Pearl of Power",
-     "rarity": "Rare"
+     "rarity": "Rare",
+     "icon": "IconAddon_PearlOfPower.png"
     },
     {
      "name": "Staff of Withering",
-     "rarity": "Rare"
+     "rarity": "Rare",
+     "icon": "IconAddon_StaffOfWithering.png"
     },
     {
      "name": "Bag of Holding",
-     "rarity": "Very Rare"
+     "rarity": "Very Rare",
+     "icon": "IconAddon_BagOfHolding.png"
     },
     {
      "name": "Cloak of Invisibility",
-     "rarity": "Very Rare"
+     "rarity": "Very Rare",
+     "icon": "IconAddon_CloakOfInvisibility.png"
     },
     {
      "name": "Dragontooth Dagger",
-     "rarity": "Very Rare"
+     "rarity": "Very Rare",
+     "icon": "IconAddon_DragontoothDagger.png"
     },
     {
      "name": "Robe of Eyes",
-     "rarity": "Very Rare"
+     "rarity": "Very Rare",
+     "icon": "IconAddon_RobeOfEyes.png"
     },
     {
      "name": "Iridescent Book of Vile Darkness",
-     "rarity": "Visceral"
+     "rarity": "Visceral",
+     "icon": "IconAddon_IridescentBookOfVileDarkness.png"
     },
     {
      "name": "Vorpal Sword",
-     "rarity": "Visceral"
+     "rarity": "Visceral",
+     "icon": "IconAddon_SwordOfKass.png"
     }
    ]
   },
@@ -3318,91 +4398,121 @@
    "id": "dark_lord",
    "name": "Dark Lord",
    "real_name": "Dracula",
+   "portrait": "K37_TheDarkLord_Portrait.png",
    "perks": [
-    "Hex: Wretched Fate",
-    "Human Greed",
-    "Dominance"
+    {
+     "name": "Hex: Wretched Fate",
+     "icon": "IconPerks_HexWretchedFate.png"
+    },
+    {
+     "name": "Human Greed",
+     "icon": "IconPerks_HumanGreed.png"
+    },
+    {
+     "name": "Dominance",
+     "icon": "IconPerks_Dominance.png"
+    }
    ],
    "addons": [
     {
      "name": "Cerberus Talon",
-     "rarity": "Common"
+     "rarity": "Common",
+     "icon": "IconAddon_CerberusTalon.png"
     },
     {
      "name": "Clock Tower Gear",
-     "rarity": "Common"
+     "rarity": "Common",
+     "icon": "IconAddon_ClockTowerGear.png"
     },
     {
      "name": "Ruby Circlet",
-     "rarity": "Common"
+     "rarity": "Common",
+     "icon": "IconAddon_RubyCirclet.png"
     },
     {
      "name": "Traveller's Hat",
-     "rarity": "Common"
+     "rarity": "Common",
+     "icon": "IconAddon_TravelersHat.png"
     },
     {
      "name": "Blood-Filled Goblet",
-     "rarity": "Uncommon"
+     "rarity": "Uncommon",
+     "icon": "IconAddon_BloodFilledGoblet.png"
     },
     {
      "name": "Magical Ticket",
-     "rarity": "Uncommon"
+     "rarity": "Uncommon",
+     "icon": "IconAddon_MagicalTicket.png"
     },
     {
      "name": "Moonstone Necklace",
-     "rarity": "Uncommon"
+     "rarity": "Uncommon",
+     "icon": "IconAddon_MoonstoneNecklace.png"
     },
     {
      "name": "White Wolf Medallion",
-     "rarity": "Uncommon"
+     "rarity": "Uncommon",
+     "icon": "IconAddon_WhiteWolfMedallion.png"
     },
     {
      "name": "Winged Boots",
-     "rarity": "Uncommon"
+     "rarity": "Uncommon",
+     "icon": "IconAddon_WingedBoots.png"
     },
     {
      "name": "Force of Echo",
-     "rarity": "Rare"
+     "rarity": "Rare",
+     "icon": "IconAddon_ForceOfEcho.png"
     },
     {
      "name": "Killer Doll",
-     "rarity": "Rare"
+     "rarity": "Rare",
+     "icon": "IconAddon_KillerDoll.png"
     },
     {
      "name": "Pocket Watch",
-     "rarity": "Rare"
+     "rarity": "Rare",
+     "icon": "IconAddon_PocketWatchVampiricShift.png"
     },
     {
      "name": "Sunglasses",
-     "rarity": "Rare"
+     "rarity": "Rare",
+     "icon": "IconAddon_Sunglasses.png"
     },
     {
      "name": "Sylph Feather",
-     "rarity": "Rare"
+     "rarity": "Rare",
+     "icon": "IconAddon_SylphFeather.png"
     },
     {
      "name": "Cube of Zoe",
-     "rarity": "Very Rare"
+     "rarity": "Very Rare",
+     "icon": "IconAddon_CubeOfZoe.png"
     },
     {
      "name": "Lapis Lazuli",
-     "rarity": "Very Rare"
+     "rarity": "Very Rare",
+     "icon": "IconAddon_LapisLazuli.png"
     },
     {
      "name": "Medusa's Hair",
-     "rarity": "Very Rare"
+     "rarity": "Very Rare",
+     "icon": "IconAddon_MedusasHair.png"
     },
     {
      "name": "Warg's Fang",
-     "rarity": "Very Rare"
+     "rarity": "Very Rare",
+     "icon": "IconAddon_WargsFang.png"
     },
     {
      "name": "Alucard's Shield",
-     "rarity": "Visceral"
+     "rarity": "Visceral",
+     "icon": "IconAddon_AlucardsShield.png"
     },
     {
      "name": "Iridescent Ring of Vlad",
-     "rarity": "Visceral"
+     "rarity": "Visceral",
+     "icon": "IconAddon_IridescentRingOfVlad.png"
     }
    ]
   },
@@ -3410,91 +4520,121 @@
    "id": "houndmaster",
    "name": "Houndmaster",
    "real_name": "Portia Maye",
+   "portrait": "K38_TheHoundmaster_Portrait.png",
    "perks": [
-    "All-Shaking Thunder",
-    "Scourge Hook: Jagged Compass",
-    "No Quarter"
+    {
+     "name": "All-Shaking Thunder",
+     "icon": "IconPerks_allShakingThunder.png"
+    },
+    {
+     "name": "Scourge Hook: Jagged Compass",
+     "icon": "IconPerks_scourgeHookJaggedCompass.png"
+    },
+    {
+     "name": "No Quarter",
+     "icon": "IconPerks_noQuarter.png"
+    }
    ],
    "addons": [
     {
      "name": "Creature's Bone",
-     "rarity": "Common"
+     "rarity": "Common",
+     "icon": "IconAddon_creaturesBone.png"
     },
     {
      "name": "Sticky Pitch",
-     "rarity": "Common"
+     "rarity": "Common",
+     "icon": "IconAddon_stickyPitch.png"
     },
     {
      "name": "Trainer's Book",
-     "rarity": "Common"
+     "rarity": "Common",
+     "icon": "IconAddon_trainersBook.png"
     },
     {
      "name": "Young Coconut",
-     "rarity": "Common"
+     "rarity": "Common",
+     "icon": "IconAddon_youngCoconut.png"
     },
     {
      "name": "Barley Meal",
-     "rarity": "Uncommon"
+     "rarity": "Uncommon",
+     "icon": "IconAddon_barleyMeal.png"
     },
     {
      "name": "Belaying Pins",
-     "rarity": "Uncommon"
+     "rarity": "Uncommon",
+     "icon": "IconAddon_belayingPins.png"
     },
     {
      "name": "Knotted Rope",
-     "rarity": "Uncommon"
+     "rarity": "Uncommon",
+     "icon": "IconAddon_knottedRope.png"
     },
     {
      "name": "Smoked Snapper",
-     "rarity": "Uncommon"
+     "rarity": "Uncommon",
+     "icon": "IconAddon_smokedSnapper.png"
     },
     {
      "name": "Spyglass",
-     "rarity": "Uncommon"
+     "rarity": "Uncommon",
+     "icon": "IconAddon_spyglass.png"
     },
     {
      "name": "Fatty Meat",
-     "rarity": "Rare"
+     "rarity": "Rare",
+     "icon": "IconAddon_fattyMeat.png"
     },
     {
      "name": "Spiked Collar",
-     "rarity": "Rare"
+     "rarity": "Rare",
+     "icon": "IconAddon_spikedCollar.png"
     },
     {
      "name": "Training Bell",
-     "rarity": "Rare"
+     "rarity": "Rare",
+     "icon": "IconAddon_trainingBell.png"
     },
     {
      "name": "Unfinished Map",
-     "rarity": "Rare"
+     "rarity": "Rare",
+     "icon": "IconAddon_unfinishedMap.png"
     },
     {
      "name": "Waterskin",
-     "rarity": "Rare"
+     "rarity": "Rare",
+     "icon": "IconAddon_waterskin.png"
     },
     {
      "name": "Gunpowder Tin",
-     "rarity": "Very Rare"
+     "rarity": "Very Rare",
+     "icon": "IconAddon_gunpowderTin.png"
     },
     {
      "name": "Leather Harness",
-     "rarity": "Very Rare"
+     "rarity": "Very Rare",
+     "icon": "IconAddon_leatherHarness.png"
     },
     {
      "name": "Marlinspike",
-     "rarity": "Very Rare"
+     "rarity": "Very Rare",
+     "icon": "IconAddon_marlinspike.png"
     },
     {
      "name": "Ship Figurehead",
-     "rarity": "Very Rare"
+     "rarity": "Very Rare",
+     "icon": "IconAddon_shipFigurehead.png"
     },
     {
      "name": "Iridescent Wheel Handle",
-     "rarity": "Visceral"
+     "rarity": "Visceral",
+     "icon": "IconAddon_iridescentWheelHandle.png"
     },
     {
      "name": "Torn Novel",
-     "rarity": "Visceral"
+     "rarity": "Visceral",
+     "icon": "IconAddon_tornNovel.png"
     }
    ]
   },
@@ -3502,91 +4642,121 @@
    "id": "ghoul",
    "name": "Ghoul",
    "real_name": "Ken Kaneki",
+   "portrait": "K39_TheGhoul_Portrait.png",
    "perks": [
-    "Hex: Nothing but Misery",
-    "Forever Entwined",
-    "None Are Free"
+    {
+     "name": "Hex: Nothing but Misery",
+     "icon": "T_UI_iconPerks_NothingButMisery.png"
+    },
+    {
+     "name": "Forever Entwined",
+     "icon": "T_UI_iconPerks_ForeverEntwined.png"
+    },
+    {
+     "name": "None Are Free",
+     "icon": "T_UI_iconPerks_NoneAreFree.png"
+    }
    ],
    "addons": [
     {
      "name": "Anteiku Apron",
-     "rarity": "Common"
+     "rarity": "Common",
+     "icon": "T_UI_iconAddon_AnteikuApron.png"
     },
     {
      "name": "Kaneki's Wallet",
-     "rarity": "Common"
+     "rarity": "Common",
+     "icon": "T_UI_iconAddon_KanekisWallet.png"
     },
     {
      "name": "Taiyaki",
-     "rarity": "Common"
+     "rarity": "Common",
+     "icon": "T_UI_iconAddon_taiyaki.png"
     },
     {
      "name": "The Black Goat's Egg",
-     "rarity": "Common"
+     "rarity": "Common",
+     "icon": "T_UI_iconAddon_TheBlackGoatsEgg.png"
     },
     {
      "name": "Blood-Stained Handkerchief",
-     "rarity": "Uncommon"
+     "rarity": "Uncommon",
+     "icon": "T_UI_iconAddon_bloodStainedHandkerchief.png"
     },
     {
      "name": "Broken Chain",
-     "rarity": "Uncommon"
+     "rarity": "Uncommon",
+     "icon": "T_UI_iconAddon_brokenChain.png"
     },
     {
      "name": "Hide's Headphones",
-     "rarity": "Uncommon"
+     "rarity": "Uncommon",
+     "icon": "T_UI_iconAddon_HidesHeadphones.png"
     },
     {
      "name": "Hinami's Umbrella",
-     "rarity": "Uncommon"
+     "rarity": "Uncommon",
+     "icon": "T_UI_iconAddon_HinamisUmbrella.png"
     },
     {
      "name": "Kaneki's Satchel",
-     "rarity": "Uncommon"
+     "rarity": "Uncommon",
+     "icon": "T_UI_iconAddon_satchel.png"
     },
     {
      "name": "Amon's Necktie",
-     "rarity": "Rare"
+     "rarity": "Rare",
+     "icon": "T_UI_iconAddon_AmonsNecktie.png"
     },
     {
      "name": "Aogiri Tree Robe",
-     "rarity": "Rare"
+     "rarity": "Rare",
+     "icon": "T_UI_iconAddon_AogiriTreeRobe.png"
     },
     {
      "name": "Mado's Glove",
-     "rarity": "Rare"
+     "rarity": "Rare",
+     "icon": "T_UI_iconAddon_MadosGlove.png"
     },
     {
      "name": "Red Spider Lily",
-     "rarity": "Rare"
+     "rarity": "Rare",
+     "icon": "T_UI_iconAddon_redSpiderLily.png"
     },
     {
      "name": "Rize's Glasses",
-     "rarity": "Rare"
+     "rarity": "Rare",
+     "icon": "T_UI_iconAddon_RizesGlasses.png"
     },
     {
      "name": "CCG ID Card",
-     "rarity": "Very Rare"
+     "rarity": "Very Rare",
+     "icon": "T_UI_iconAddon_CCGIDCard.png"
     },
     {
      "name": "Fresh Coffee",
-     "rarity": "Very Rare"
+     "rarity": "Very Rare",
+     "icon": "T_UI_iconAddon_freshCoffee.png"
     },
     {
      "name": "Red-Headed Centipede",
-     "rarity": "Very Rare"
+     "rarity": "Very Rare",
+     "icon": "T_UI_iconAddon_redHeadedCentipede.png"
     },
     {
      "name": "Torture Apparatus",
-     "rarity": "Very Rare"
+     "rarity": "Very Rare",
+     "icon": "T_UI_iconAddon_medicalApparatus.png"
     },
     {
      "name": "Iridescent Eye Patch",
-     "rarity": "Visceral"
+     "rarity": "Visceral",
+     "icon": "T_UI_iconAddon_iridescentEyePatch.png"
     },
     {
      "name": "Yamori's Mask",
-     "rarity": "Visceral"
+     "rarity": "Visceral",
+     "icon": "T_UI_iconAddon_YamorisMask.png"
     }
    ]
   },
@@ -3594,91 +4764,121 @@
    "id": "animatronic",
    "name": "Animatronic",
    "real_name": "William Afton",
+   "portrait": "K40_TheAnimatronic_Portrait.png",
    "perks": [
-    "Help Wanted",
-    "Phantom Fear",
-    "Haywire"
+    {
+     "name": "Help Wanted",
+     "icon": "IconPerks_HelpWanted.png"
+    },
+    {
+     "name": "Phantom Fear",
+     "icon": "IconPerks_PhantomFear.png"
+    },
+    {
+     "name": "Haywire",
+     "icon": "IconPerks_Haywire.png"
+    }
    ],
    "addons": [
     {
      "name": "Greasy Paper Plate",
-     "rarity": "Common"
+     "rarity": "Common",
+     "icon": "IconAddon_GreasyPaperPlate.png"
     },
     {
      "name": "Help Wanted Ad",
-     "rarity": "Common"
+     "rarity": "Common",
+     "icon": "IconAddon_HelpWantedAd.png"
     },
     {
      "name": "Restaurant Menu",
-     "rarity": "Common"
+     "rarity": "Common",
+     "icon": "IconAddon_RestaurantMenu.png"
     },
     {
      "name": "Rotten Pizza",
-     "rarity": "Common"
+     "rarity": "Common",
+     "icon": "IconAddon_RottenPizza.png"
     },
     {
      "name": "Office Phone",
-     "rarity": "Uncommon"
+     "rarity": "Uncommon",
+     "icon": "IconAddon_OfficePhone.png"
     },
     {
      "name": "Party Hat",
-     "rarity": "Uncommon"
+     "rarity": "Uncommon",
+     "icon": "IconAddon_PartyHat.png"
     },
     {
      "name": "Ripped Curtain",
-     "rarity": "Uncommon"
+     "rarity": "Uncommon",
+     "icon": "IconAddon_RippedCurtain.png"
     },
     {
      "name": "Security Guard's Badge",
-     "rarity": "Uncommon"
+     "rarity": "Uncommon",
+     "icon": "IconAddon_SecurityGuardsBadge.png"
     },
     {
      "name": "Streamers",
-     "rarity": "Uncommon"
+     "rarity": "Uncommon",
+     "icon": "IconAddon_Streamers.png"
     },
     {
      "name": "Bonnie's Guitar Strings",
-     "rarity": "Rare"
+     "rarity": "Rare",
+     "icon": "IconAddon_BonniesGuitarStrings.png"
     },
     {
      "name": "Chica's Bib",
-     "rarity": "Rare"
+     "rarity": "Rare",
+     "icon": "IconAddon_ChicasBib.png"
     },
     {
      "name": "Foxy's Hook",
-     "rarity": "Rare"
+     "rarity": "Rare",
+     "icon": "IconAddon_FoxyHook.png"
     },
     {
      "name": "Freddy's Hat",
-     "rarity": "Rare"
+     "rarity": "Rare",
+     "icon": "IconAddon_FreddysHat.png"
     },
     {
      "name": "Purple Guy Drawing",
-     "rarity": "Rare"
+     "rarity": "Rare",
+     "icon": "IconAddon_PurpleGuyDrawing.png"
     },
     {
      "name": "Access Panel",
-     "rarity": "Very Rare"
+     "rarity": "Very Rare",
+     "icon": "IconAddon_AccessPanel.png"
     },
     {
      "name": "Celebrate! Poster",
-     "rarity": "Very Rare"
+     "rarity": "Very Rare",
+     "icon": "IconAddon_CelebratePoster.png"
     },
     {
      "name": "Endo CPU",
-     "rarity": "Very Rare"
+     "rarity": "Very Rare",
+     "icon": "IconAddon_EndoCPU.png"
     },
     {
      "name": "Loot Bag",
-     "rarity": "Very Rare"
+     "rarity": "Very Rare",
+     "icon": "IconAddon_LootBag.png"
     },
     {
      "name": "Faz-Coin",
-     "rarity": "Visceral"
+     "rarity": "Visceral",
+     "icon": "IconAddon_FazCoin.png"
     },
     {
      "name": "Iridescent Remnant",
-     "rarity": "Visceral"
+     "rarity": "Visceral",
+     "icon": "IconAddon_IridescentRemnant.png"
     }
    ]
   },
@@ -3686,91 +4886,121 @@
    "id": "krasue",
    "name": "Krasue",
    "real_name": "Burong Sukapat",
+   "portrait": "K41_TheKrasue_Portrait.png",
    "perks": [
-    "Ravenous",
-    "Wandering Eye",
-    "Hex: Overture of Doom"
+    {
+     "name": "Ravenous",
+     "icon": "IconPerks_Ravenous.png"
+    },
+    {
+     "name": "Wandering Eye",
+     "icon": "IconPerks_WanderingEye.png"
+    },
+    {
+     "name": "Hex: Overture of Doom",
+     "icon": "IconPerks_HexOvertureOfDoom.png"
+    }
    ],
    "addons": [
     {
      "name": "Broken Tiara",
-     "rarity": "Common"
+     "rarity": "Common",
+     "icon": "IconAddon_brokenTiara.png"
     },
     {
      "name": "First Libretto",
-     "rarity": "Common"
+     "rarity": "Common",
+     "icon": "IconAddon_firstLibretto.png"
     },
     {
      "name": "Luckless Mouse",
-     "rarity": "Common"
+     "rarity": "Common",
+     "icon": "IconAddon_lucklessMouse.png"
     },
     {
      "name": "Sticky Lozenge",
-     "rarity": "Common"
+     "rarity": "Common",
+     "icon": "IconAddon_stickyLozenge.png"
     },
     {
      "name": "Chunk of Malai",
-     "rarity": "Uncommon"
+     "rarity": "Uncommon",
+     "icon": "IconAddon_chunkOfMalai.png"
     },
     {
      "name": "Crumpled Sheet Music",
-     "rarity": "Uncommon"
+     "rarity": "Uncommon",
+     "icon": "IconAddon_crumpledSheetMusic.png"
     },
     {
      "name": "Defective Metronome",
-     "rarity": "Uncommon"
+     "rarity": "Uncommon",
+     "icon": "IconAddon_defectiveMetronome.png"
     },
     {
      "name": "Pig's Eye",
-     "rarity": "Uncommon"
+     "rarity": "Uncommon",
+     "icon": "IconAddon_pigsEye.png"
     },
     {
      "name": "Wriggling Parasite",
-     "rarity": "Uncommon"
+     "rarity": "Uncommon",
+     "icon": "IconAddon_wrigglingParasite.png"
     },
     {
      "name": "Dulled Knife",
-     "rarity": "Rare"
+     "rarity": "Rare",
+     "icon": "IconAddon_dulledKnife.png"
     },
     {
      "name": "Framed Newspaper",
-     "rarity": "Rare"
+     "rarity": "Rare",
+     "icon": "IconAddon_framedNewspaper.png"
     },
     {
      "name": "Janjira's Hand",
-     "rarity": "Rare"
+     "rarity": "Rare",
+     "icon": "IconAddon_janjirasHand.png"
     },
     {
      "name": "Spattered Handkerchief",
-     "rarity": "Rare"
+     "rarity": "Rare",
+     "icon": "IconAddon_spottedHandkerchief.png"
     },
     {
      "name": "Theatre Binoculars",
-     "rarity": "Rare"
+     "rarity": "Rare",
+     "icon": "IconAddon_theaterBinoculars.png"
     },
     {
      "name": "Lorenza's Remains",
-     "rarity": "Very Rare"
+     "rarity": "Very Rare",
+     "icon": "IconAddon_lorenzasRemains.png"
     },
     {
      "name": "Mysterious Elixir",
-     "rarity": "Very Rare"
+     "rarity": "Very Rare",
+     "icon": "IconAddon_iridescentElixir.png"
     },
     {
      "name": "Queen's Sceptre",
-     "rarity": "Very Rare"
+     "rarity": "Very Rare",
+     "icon": "IconAddon_queensScepter.png"
     },
     {
      "name": "Rotten Swine",
-     "rarity": "Very Rare"
+     "rarity": "Very Rare",
+     "icon": "IconAddon_rottenSwine.png"
     },
     {
      "name": "Chicken Head",
-     "rarity": "Visceral"
+     "rarity": "Visceral",
+     "icon": "IconAddon_chickenHead.png"
     },
     {
      "name": "Shredded Gown",
-     "rarity": "Visceral"
+     "rarity": "Visceral",
+     "icon": "IconAddon_shreddedGown.png"
     }
    ]
   },
@@ -3778,91 +5008,121 @@
    "id": "first",
    "name": "First",
    "real_name": "Henry Creel",
+   "portrait": "K42_TheFirst_Portrait.png",
    "perks": [
-    "Turn Back the Clock",
-    "Secret Project",
-    "Hex: Hive Mind"
+    {
+     "name": "Turn Back the Clock",
+     "icon": "IconsPerks_TurnBackTheClock.png"
+    },
+    {
+     "name": "Secret Project",
+     "icon": "IconsPerks_SecretProject.png"
+    },
+    {
+     "name": "Hex: Hive Mind",
+     "icon": "IconsPerks_HexHiveMind.png"
+    }
    ],
    "addons": [
     {
      "name": "Bead Maze",
-     "rarity": "Common"
+     "rarity": "Common",
+     "icon": "IconAddon_BeadMaze.png"
     },
     {
      "name": "Mid-Century Radio",
-     "rarity": "Common"
+     "rarity": "Common",
+     "icon": "IconAddon_Mid-CenturyRadio.png"
     },
     {
      "name": "Orderly ID",
-     "rarity": "Common"
+     "rarity": "Common",
+     "icon": "IconAddon_OrderlyID.png"
     },
     {
      "name": "Stained Glass Mural",
-     "rarity": "Common"
+     "rarity": "Common",
+     "icon": "IconAddon_StainedGlassMural.png"
     },
     {
      "name": "Bloody Roller Skate",
-     "rarity": "Uncommon"
+     "rarity": "Uncommon",
+     "icon": "IconAddon_BloodyRollerSkate.png"
     },
     {
      "name": "Clock Hands",
-     "rarity": "Uncommon"
+     "rarity": "Uncommon",
+     "icon": "IconAddon_ClockHands.png"
     },
     {
      "name": "Gutted Supercom",
-     "rarity": "Uncommon"
+     "rarity": "Uncommon",
+     "icon": "IconAddon_GuttedSupercom.png"
     },
     {
      "name": "Shattered Wrist Rocket",
-     "rarity": "Uncommon"
+     "rarity": "Uncommon",
+     "icon": "IconAddon_ShatteredWristRocket.png"
     },
     {
      "name": "Smashed Cassette Deck",
-     "rarity": "Uncommon"
+     "rarity": "Uncommon",
+     "icon": "IconAddon_SmashedCassetteDeck.png"
     },
     {
      "name": "Electrode Cap",
-     "rarity": "Rare"
+     "rarity": "Rare",
+     "icon": "IconAddon_ElectrodeCap.png"
     },
     {
      "name": "Forged Death Certificate",
-     "rarity": "Rare"
+     "rarity": "Rare",
+     "icon": "IconAddon_ForgedDeathCertificate.png"
     },
     {
      "name": "Neck Tendril",
-     "rarity": "Rare"
+     "rarity": "Rare",
+     "icon": "IconAddon_NeckTendril.png"
     },
     {
      "name": "Pizza Goggles",
-     "rarity": "Rare"
+     "rarity": "Rare",
+     "icon": "IconAddon_PizzaGoggles.png"
     },
     {
      "name": "Victor's Razor Blade",
-     "rarity": "Rare"
+     "rarity": "Rare",
+     "icon": "IconAddon_VictorsRazorBlade.png"
     },
     {
      "name": "Black Widow Spider",
-     "rarity": "Very Rare"
+     "rarity": "Very Rare",
+     "icon": "IconAddon_BlackWidowSpider.png"
     },
     {
      "name": "Broken Skateboard",
-     "rarity": "Very Rare"
+     "rarity": "Very Rare",
+     "icon": "IconAddon_BrokenSkateboard.png"
     },
     {
      "name": "Electroshock Collar",
-     "rarity": "Very Rare"
+     "rarity": "Very Rare",
+     "icon": "IconAddon_ElectroshockCollar.png"
     },
     {
      "name": "Rabbit Remains",
-     "rarity": "Very Rare"
+     "rarity": "Very Rare",
+     "icon": "IconAddon_RabbitRemains.png"
     },
     {
      "name": "Chess Piece",
-     "rarity": "Visceral"
+     "rarity": "Visceral",
+     "icon": "IconAddon_ChessPiece.png"
     },
     {
      "name": "Iridescent Soteria Chip",
-     "rarity": "Visceral"
+     "rarity": "Visceral",
+     "icon": "IconAddon_IridescentSoteriaChip.png"
     }
    ]
   },
@@ -3870,91 +5130,121 @@
    "id": "slasher",
    "name": "Slasher",
    "real_name": "Jason Voorhees",
+   "portrait": "K43_TheSlasher_Portrait.png",
    "perks": [
-    "Hex: Scared to Death",
-    "Silent Shadow",
-    "Rampage"
+    {
+     "name": "Hex: Scared to Death",
+     "icon": "T_UI_iconsPerks_ScaredToDeath.png"
+    },
+    {
+     "name": "Silent Shadow",
+     "icon": "T_UI_iconsPerks_SilentShadow.png"
+    },
+    {
+     "name": "Rampage",
+     "icon": "T_UI_iconsPerks_Rampage.png"
+    }
    ],
    "addons": [
     {
      "name": "Bent Wheel",
-     "rarity": "Common"
+     "rarity": "Common",
+     "icon": "T_UI_iconAddon_BentWheel.png"
     },
     {
      "name": "Garden Claw",
-     "rarity": "Common"
+     "rarity": "Common",
+     "icon": "T_UI_iconAddon_GardenClaw.png"
     },
     {
      "name": "Knitting Needle",
-     "rarity": "Common"
+     "rarity": "Common",
+     "icon": "T_UI_iconAddon_KnittingNeedle.png"
     },
     {
      "name": "Orderly's Shoe",
-     "rarity": "Common"
+     "rarity": "Common",
+     "icon": "T_UI_iconAddon_OrderlysShoe.png"
     },
     {
      "name": "Bloody Smile",
-     "rarity": "Uncommon"
+     "rarity": "Uncommon",
+     "icon": "T_UI_iconAddon_BloodySmile.png"
     },
     {
      "name": "Coroner's Coffee",
-     "rarity": "Uncommon"
+     "rarity": "Uncommon",
+     "icon": "T_UI_iconAddon_CoronersCoffee.png"
     },
     {
      "name": "Party Noisemaker",
-     "rarity": "Uncommon"
+     "rarity": "Uncommon",
+     "icon": "T_UI_iconAddon_PartyNoisemaker.png"
     },
     {
      "name": "Sleeping Bag",
-     "rarity": "Uncommon"
+     "rarity": "Uncommon",
+     "icon": "T_UI_iconAddon_SleepingBag.png"
     },
     {
      "name": "Toxic Waste",
-     "rarity": "Uncommon"
+     "rarity": "Uncommon",
+     "icon": "T_UI_iconAddon_ToxicWaste.png"
     },
     {
      "name": "Eye Goop",
-     "rarity": "Rare"
+     "rarity": "Rare",
+     "icon": "T_UI_iconAddon_EyeGoop.png"
     },
     {
      "name": "Imprinted Aluminum",
-     "rarity": "Rare"
+     "rarity": "Rare",
+     "icon": "T_UI_iconAddon_ImprintedAluminum.png"
     },
     {
      "name": "Mirror Shards",
-     "rarity": "Rare"
+     "rarity": "Rare",
+     "icon": "T_UI_iconAddon_MirrorShards.png"
     },
     {
      "name": "Sauna Rock",
-     "rarity": "Rare"
+     "rarity": "Rare",
+     "icon": "T_UI_iconAddon_SaunaRock.png"
     },
     {
      "name": "Two Nails",
-     "rarity": "Rare"
+     "rarity": "Rare",
+     "icon": "T_UI_iconAddon_TwoNails.png"
     },
     {
      "name": "Bloody Magazine",
-     "rarity": "Very Rare"
+     "rarity": "Very Rare",
+     "icon": "T_UI_iconAddon_BloodyMagazine.png"
     },
     {
      "name": "Burnt Fuse",
-     "rarity": "Very Rare"
+     "rarity": "Very Rare",
+     "icon": "T_UI_iconAddon_BurntFuse.png"
     },
     {
      "name": "Deputy's Badge",
-     "rarity": "Very Rare"
+     "rarity": "Very Rare",
+     "icon": "T_UI_iconAddon_DeputysBadge.png"
     },
     {
      "name": "Missing Corkscrew",
-     "rarity": "Very Rare"
+     "rarity": "Very Rare",
+     "icon": "T_UI_iconAddon_MissingCorkscrew.png"
     },
     {
      "name": "Dirty Money",
-     "rarity": "Visceral"
+     "rarity": "Visceral",
+     "icon": "T_UI_iconAddon_DirtyMoney.png"
     },
     {
      "name": "Iridescent Boat Motor",
-     "rarity": "Visceral"
+     "rarity": "Visceral",
+     "icon": "T_UI_iconAddon_IridescentBoatMotor.png"
     }
    ]
   },
@@ -3962,91 +5252,121 @@
    "id": "judgment",
    "name": "Judgment",
    "real_name": "",
+   "portrait": "K44_TheJudgment_Portrait.png",
    "perks": [
-    "Hex: Under Your Thumb",
-    "Celestial Witness",
-    "Lay Waste"
+    {
+     "name": "Hex: Under Your Thumb",
+     "icon": "T_UI_iconsPerks_HexUnderYourThumb.png"
+    },
+    {
+     "name": "Celestial Witness",
+     "icon": "T_UI_iconsPerks_CelestialWitness.png"
+    },
+    {
+     "name": "Lay Waste",
+     "icon": "T_UI_iconsPerks_LayWaste.png"
+    }
    ],
    "addons": [
     {
      "name": "Heretic's Mark",
-     "rarity": "Common"
+     "rarity": "Common",
+     "icon": "T_UI_iconAddon_HereticsMark.png"
     },
     {
      "name": "Koenrad's Gauntlet",
-     "rarity": "Common"
+     "rarity": "Common",
+     "icon": "T_UI_iconAddon_KoenradsGauntlet.png"
     },
     {
      "name": "Prayer Kneeler",
-     "rarity": "Common"
+     "rarity": "Common",
+     "icon": "T_UI_iconAddon_PrayerKneeler.png"
     },
     {
      "name": "Searcher's Skull",
-     "rarity": "Common"
+     "rarity": "Common",
+     "icon": "T_UI_iconAddon_SearchersSkull.png"
     },
     {
      "name": "Aurora's Telereceptor",
-     "rarity": "Uncommon"
+     "rarity": "Uncommon",
+     "icon": "T_UI_iconAddon_AurorasTelereceptor.png"
     },
     {
      "name": "Confessor's War Horn",
-     "rarity": "Uncommon"
+     "rarity": "Uncommon",
+     "icon": "T_UI_iconAddon_ConfessorsWarHorn.png"
     },
     {
      "name": "Magnetised Manacles",
-     "rarity": "Uncommon"
+     "rarity": "Uncommon",
+     "icon": "T_UI_iconAddon_MagnetisedManacles.png"
     },
     {
      "name": "Mark of the Adherent",
-     "rarity": "Uncommon"
+     "rarity": "Uncommon",
+     "icon": "T_UI_iconAddon_MarkOfTheAdherent.png"
     },
     {
      "name": "Undying Flame",
-     "rarity": "Uncommon"
+     "rarity": "Uncommon",
+     "icon": "T_UI_iconAddon_UndyingFlame.png"
     },
     {
      "name": "Blindfold of the Devoted",
-     "rarity": "Rare"
+     "rarity": "Rare",
+     "icon": "T_UI_iconAddon_BlindfoldOfTheDevoted.png"
     },
     {
      "name": "Electric Torch",
-     "rarity": "Rare"
+     "rarity": "Rare",
+     "icon": "T_UI_iconAddon_ElectricTorch.png"
     },
     {
      "name": "Holy Winged Icon",
-     "rarity": "Rare"
+     "rarity": "Rare",
+     "icon": "T_UI_iconAddon_HolyWingedIcon.png"
     },
     {
      "name": "Order of Inquisition",
-     "rarity": "Rare"
+     "rarity": "Rare",
+     "icon": "T_UI_iconAddon_OrderOfInquisition.png"
     },
     {
      "name": "Superheated Glass",
-     "rarity": "Rare"
+     "rarity": "Rare",
+     "icon": "T_UI_iconAddon_SuperheatedGlass.png"
     },
     {
      "name": "Chains of the Heretic",
-     "rarity": "Very Rare"
+     "rarity": "Very Rare",
+     "icon": "T_UI_iconAddon_ChainsOfTheHeretic.png"
     },
     {
      "name": "Crown of the Destroyer",
-     "rarity": "Very Rare"
+     "rarity": "Very Rare",
+     "icon": "T_UI_iconAddon_CrownOfTheDestroyer.png"
     },
     {
      "name": "Eyes of Gerhardt",
-     "rarity": "Very Rare"
+     "rarity": "Very Rare",
+     "icon": "T_UI_iconAddon_EyesOfGerhardt.png"
     },
     {
      "name": "Improvised Detonators",
-     "rarity": "Very Rare"
+     "rarity": "Very Rare",
+     "icon": "T_UI_iconAddon_ImprovisedDetonators.png"
     },
     {
      "name": "Mirror of the Creators",
-     "rarity": "Visceral"
+     "rarity": "Visceral",
+     "icon": "T_UI_iconAddon_MirrorOfTheCreators.png"
     },
     {
      "name": "Obsidian Feather",
-     "rarity": "Visceral"
+     "rarity": "Visceral",
+     "icon": "T_UI_iconAddon_ObsidianFeather.png"
     }
    ]
   },
@@ -4054,114 +5374,149 @@
    "id": "terrifier",
    "name": "Terrifier",
    "real_name": "Art The Clown",
+   "portrait": "K45_TheTerrifier_Portrait.png",
    "perks": [
-    "Laughingstock",
-    "Kill Spree",
-    "Funny Business"
+    {
+     "name": "Laughingstock",
+     "icon": "T_UI_iconsPerks_Laughingstock.png"
+    },
+    {
+     "name": "Kill Spree",
+     "icon": "T_UI_iconsPerks_KillSpree.png"
+    },
+    {
+     "name": "Funny Business",
+     "icon": "T_UI_iconsPerks_FunnyBusiness.png"
+    }
    ],
    "addons": [
     {
      "name": "Allie's Scalp",
-     "rarity": "Common"
+     "rarity": "Common",
+     "icon": "T_UI_iconAddon_AlliesScalp.png"
     },
     {
      "name": "Blackened Heart",
-     "rarity": "Common"
+     "rarity": "Common",
+     "icon": "T_UI_iconAddon_BlackenedHeart.png"
     },
     {
      "name": "Bottle of Bleach",
-     "rarity": "Common"
+     "rarity": "Common",
+     "icon": "T_UI_iconAddon_BottleOfBleach.png"
     },
     {
      "name": "Mike's Phone",
-     "rarity": "Common"
+     "rarity": "Common",
+     "icon": "T_UI_iconAddon_MikesPhone.png"
     },
     {
      "name": "Bloodstained Bullet",
-     "rarity": "Uncommon"
+     "rarity": "Uncommon",
+     "icon": "T_UI_iconAddon_BloodstainedBullet.png"
     },
     {
      "name": "Brooke's Pustule",
-     "rarity": "Uncommon"
+     "rarity": "Uncommon",
+     "icon": "T_UI_iconAddon_BrooksPustule.png"
     },
     {
      "name": "Burnt Wings",
-     "rarity": "Uncommon"
+     "rarity": "Uncommon",
+     "icon": "T_UI_iconAddon_BurntWings.png"
     },
     {
      "name": "Shiny Tricycle",
-     "rarity": "Uncommon"
+     "rarity": "Uncommon",
+     "icon": "T_UI_iconAddon_ShinyTricycle.png"
     },
     {
      "name": "Sienna's Flesh",
-     "rarity": "Uncommon"
+     "rarity": "Uncommon",
+     "icon": "T_UI_iconAddon_SiennasFlesh.png"
     },
     {
      "name": "Candy Head Bowl",
-     "rarity": "Rare"
+     "rarity": "Rare",
+     "icon": "T_UI_iconAddon_CandyHeadBowl.png"
     },
     {
      "name": "Dead Opossum",
-     "rarity": "Rare"
+     "rarity": "Rare",
+     "icon": "T_UI_iconAddon_DeadOpossum.png"
     },
     {
      "name": "Emily",
-     "rarity": "Rare"
+     "rarity": "Rare",
+     "icon": "T_UI_iconAddon_Emily.png"
     },
     {
      "name": "Thornton Salt",
-     "rarity": "Rare"
+     "rarity": "Rare",
+     "icon": "T_UI_iconAddon_ThorntonSalt.png"
     },
     {
      "name": "Victoria's Eye",
-     "rarity": "Rare"
+     "rarity": "Rare",
+     "icon": "T_UI_iconAddon_VictoriasEye.png"
     },
     {
      "name": "Art Crispies",
-     "rarity": "Very Rare"
+     "rarity": "Very Rare",
+     "icon": "T_UI_iconAddon_ArtCrispies.png"
     },
     {
      "name": "Explosive Gift",
-     "rarity": "Very Rare"
+     "rarity": "Very Rare",
+     "icon": "T_UI_iconAddon_ExplosiveGift.png"
     },
     {
      "name": "Jonathan's Skull",
-     "rarity": "Very Rare"
+     "rarity": "Very Rare",
+     "icon": "T_UI_iconAddon_JonathansSkull.png"
     },
     {
      "name": "Wacky Jacks",
-     "rarity": "Very Rare"
+     "rarity": "Very Rare",
+     "icon": "T_UI_iconAddon_WackyJacks.png"
     },
     {
      "name": "Duct Tape",
-     "rarity": "Visceral"
+     "rarity": "Visceral",
+     "icon": "T_UI_iconAddon_DuctTape.png"
     },
     {
      "name": "The Ninth Circle",
-     "rarity": "Visceral"
+     "rarity": "Visceral",
+     "icon": "T_UI_iconAddon_TheNinthCircle.png"
     }
    ]
   }
  ],
  "general_perks": [
   {
-   "name": "Bitter Murmur"
+   "name": "Bitter Murmur",
+   "icon": "IconPerks_bitterMurmur.png"
   },
   {
    "name": "Cull the Weak",
+   "icon": "IconPerks_dyingLight.png",
    "replaces": {
     "killer": "shape",
     "perk": "Dying Light"
    }
   },
   {
-   "name": "Deerstalker"
+   "name": "Deerstalker",
+   "icon": "IconPerks_deerstalker.png"
   },
   {
-   "name": "Distressing"
+   "name": "Distressing",
+   "icon": "IconPerks_distressing.png"
   },
   {
    "name": "Gaining Steam",
+   "icon": "IconPerks_GainingSteam.png",
    "replaces": {
     "killer": "good_guy",
     "perk": "Batteries Included"
@@ -4169,6 +5524,7 @@
   },
   {
    "name": "Hex: Eye for an Eye",
+   "icon": "IconPerks_HExEyeForAnEye.png",
    "replaces": {
     "killer": "good_guy",
     "perk": "Hex: Two Can Play"
@@ -4176,25 +5532,31 @@
   },
   {
    "name": "Hex: Fortune's Fool",
+   "icon": "IconPerks_hexPlaything.png",
    "replaces": {
     "killer": "cenobite",
     "perk": "Hex: Plaything"
    }
   },
   {
-   "name": "Hex: No One Escapes Death"
+   "name": "Hex: No One Escapes Death",
+   "icon": "IconPerks_hexNoOneEscapesDeath.png"
   },
   {
-   "name": "Hex: Thrill of the Hunt"
+   "name": "Hex: Thrill of the Hunt",
+   "icon": "IconPerks_hexThrillOfTheHunt.png"
   },
   {
-   "name": "Insidious"
+   "name": "Insidious",
+   "icon": "IconPerks_insidious.png"
   },
   {
-   "name": "Iron Grasp"
+   "name": "Iron Grasp",
+   "icon": "IconPerks_ironGrasp.png"
   },
   {
    "name": "Keep Them Waiting",
+   "icon": "IconPerks_saveTheBestForLast_noLicense.png",
    "replaces": {
     "killer": "shape",
     "perk": "Save the Best for Last"
@@ -4202,6 +5564,7 @@
   },
   {
    "name": "No Holds Barred",
+   "icon": "IconPerks_NoHoldsBarred.png",
    "replaces": {
     "killer": "cenobite",
     "perk": "Deadlock"
@@ -4209,16 +5572,19 @@
   },
   {
    "name": "One-Track Mind",
+   "icon": "IconPerks_OneTrackMind.png",
    "replaces": {
     "killer": "good_guy",
     "perk": "Friends 'til the End"
    }
   },
   {
-   "name": "Scourge Hook: Monstrous Shrine"
+   "name": "Scourge Hook: Monstrous Shrine",
+   "icon": "IconPerks_scourgeHookMonstrousShrine.png"
   },
   {
    "name": "Scourge Hook: Weeping Wounds",
+   "icon": "IconPerks_scourgeHookWeepingWounds.png",
    "replaces": {
     "killer": "cenobite",
     "perk": "Scourge Hook: Gift of Pain"
@@ -4226,25 +5592,31 @@
   },
   {
    "name": "See How They Run",
+   "icon": "IconPerks_playWithYourFood.png",
    "replaces": {
     "killer": "shape",
     "perk": "Play with Your Food"
    }
   },
   {
-   "name": "Shattered Hope"
+   "name": "Shattered Hope",
+   "icon": "IconPerks_shatteredHope.png"
   },
   {
-   "name": "Sloppy Butcher"
+   "name": "Sloppy Butcher",
+   "icon": "IconPerks_sloppyButcher.png"
   },
   {
-   "name": "Spies from the Shadows"
+   "name": "Spies from the Shadows",
+   "icon": "IconPerks_spiesFromTheShadows.png"
   },
   {
-   "name": "Unrelenting"
+   "name": "Unrelenting",
+   "icon": "IconPerks_unrelenting.png"
   },
   {
-   "name": "Whispers"
+   "name": "Whispers",
+   "icon": "IconPerks_whispers.png"
   }
  ]
 }

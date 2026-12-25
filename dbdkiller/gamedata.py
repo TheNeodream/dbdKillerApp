@@ -12,11 +12,13 @@ from pathlib import Path
 class Addon:
     name: str
     rarity: str
+    icon: str  # file name in the icons folder
 
 
 @dataclass(frozen=True)
 class Perk:
     name: str
+    icon: str
     killer_id: str | None = None  # None = general perk, available to everyone
 
 
@@ -28,7 +30,7 @@ class GeneralPerk:
     Owners of that killer (`replaces_killer`) still see the original instead.
     """
 
-    name: str
+    perk: Perk
     replaces_killer: str | None = None
 
 
@@ -37,7 +39,7 @@ class Killer:
     id: str
     name: str
     real_name: str
-    perks: tuple[str, ...]
+    perks: tuple[Perk, ...]
     addons: tuple[Addon, ...]
 
 
@@ -51,8 +53,8 @@ class GameData:
 
     def available_perks(self, owned: Collection[str]) -> list[Perk]:
         """Every killer perk a player with these killers can equip, without duplicates."""
-        perks = [Perk(name, k.id) for k in self.killers if k.id in owned for name in k.perks]
-        perks += [Perk(p.name) for p in self.general_perks if p.replaces_killer not in owned]
+        perks = [perk for k in self.killers if k.id in owned for perk in k.perks]
+        perks += [p.perk for p in self.general_perks if p.replaces_killer not in owned]
         return perks
 
 
@@ -64,13 +66,13 @@ def load_gamedata(path: Path) -> GameData:
                 id=k["id"],
                 name=k["name"],
                 real_name=k["real_name"],
-                perks=tuple(k["perks"]),
-                addons=tuple(Addon(a["name"], a["rarity"]) for a in k["addons"]),
+                perks=tuple(Perk(p["name"], p["icon"], k["id"]) for p in k["perks"]),
+                addons=tuple(Addon(a["name"], a["rarity"], a["icon"]) for a in k["addons"]),
             )
             for k in raw["killers"]
         ),
         general_perks=tuple(
-            GeneralPerk(p["name"], p.get("replaces", {}).get("killer"))
+            GeneralPerk(Perk(p["name"], p["icon"]), p.get("replaces", {}).get("killer"))
             for p in raw["general_perks"]
         ),
     )

@@ -4,8 +4,9 @@ Run this after a game patch that adds killers, perks or add-ons:
 
     python tools/update_game_data.py
 
-Only facts are taken (names, rarity, which killer owns what). The file is
-written only if the result passes the sanity checks in `validate`.
+Only facts are taken (names, rarity, which killer owns what, which image file
+belongs to what). The images themselves are downloaded by download_images.py.
+The file is written only if the result passes the sanity checks in `validate`.
 """
 
 from __future__ import annotations
@@ -26,6 +27,13 @@ RARITIES = {1: "Common", 2: "Uncommon", 3: "Rare", 4: "Very Rare", 5: "Visceral"
 # A table row looks like:  ["Name"] = {killer = 4, rarity = 2, ...},
 # The name can be in either kind of quotes, with backslash escapes.
 ROW = re.compile(r"""^\s*\[(?P<q>["'])(?P<name>(?:\\.|(?!(?P=q)).)*)(?P=q)\]\s*=\s*\{(?P<body>.*)""")
+
+# A row of the icon table: a file name, or the name of a row with the same icon.
+ICON_ROW = re.compile(
+    r"""^\s*\[(?P<q>["'])(?P<name>(?:\\.|(?!(?P=q)).)*)(?P=q)\]\s*=\s*"""
+    r"""(?:"(?P<same_as>[^"]+)"|\{.*?iconFile = "(?P<file>[^"]+)")"""
+)
+IMAGE_NAME = re.compile(r"[\w'-][\w .'-]*\.png")  # nothing that could leave the folder
 
 
 def fetch(module: str) -> list[str]:
@@ -68,13 +76,34 @@ def unescape(text: str) -> str:
     return re.sub(r"\\(.)", r"\1", text)
 
 
+def plain(text: str) -> str:
+    """Without accents: 'Onryō' -> 'Onryo'."""
+    return unicodedata.normalize("NFKD", text).encode("ascii", "ignore").decode()
+
+
 def make_id(name: str) -> str:
     """'Ghost Face' -> 'ghost_face'. Also the portrait file name."""
-    plain = unicodedata.normalize("NFKD", name).encode("ascii", "ignore").decode()
-    return re.sub(r"[^a-z0-9]+", "_", plain.lower()).strip("_")
+    return re.sub(r"[^a-z0-9]+", "_", plain(name).lower()).strip("_")
 
 
-def build(killer_lines: list[str], loadout_lines: list[str]) -> dict:
+def portrait_file(number: int, name: str) -> str:
+    return f"K{number:02}_The{re.sub(r'[^A-Za-z0-9]', '', plain(name))}_Portrait.png"
+
+
+def read_icons(lines: list[str]) -> dict[str, str]:
+    """Image file of every perk and add-on, by its name on the wiki."""
+    rows = {unescape(m["name"]): m for m in map(ICON_ROW.match, lines) if m}
+    icons = {}
+    for name, row in rows.items():
+        if row["same_as"]:
+            row = rows.get(row["same_as"])
+        if row and row["file"]:
+            file = row["file"].replace(" ", "_")
+            icons[name] = file[0].upper() + file[1:]  # the wiki treats both the same
+    return icons
+
+
+def build(killer_lines: list[str], loadout_lines: list[str], icons: dict[str, str]) -> dict:
     killers: dict[int, dict] = {}
     for line in table_lines(killer_lines, "killers = {"):
         number, name = int_field(line, "id"), text_field(line, "name")
@@ -84,6 +113,7 @@ def build(killer_lines: list[str], loadout_lines: list[str]) -> dict:
             "id": make_id(name),
             "name": name,
             "real_name": text_field(line, "shortName") or text_field(line, "realName") or "",
+            "portrait": portrait_file(number, name),
             "perks": [],
             "addons": [],
         }
@@ -105,7 +135,8 @@ def build(killer_lines: list[str], loadout_lines: list[str]) -> dict:
             name = unescape(row["name"])
             for suffix in power_suffixes:
                 name = name.removesuffix(suffix)
-            killer["addons"].append({"name": name, "rarity": rarity})
+            icon = icons.get(unescape(row["name"]))
+            killer["addons"].append({"name": name, "rarity": rarity, "icon": icon})
 
     general_perks = []
     for line in table_lines(loadout_lines, "p.perks = {"):
@@ -117,19 +148,20 @@ def build(killer_lines: list[str], loadout_lines: list[str]) -> dict:
             continue
         owner = killers.get(int_field(body, "character"))
         if owner:
-            owner["perks"].append((int_field(body, "level") or 0, name))
+            level = int_field(body, "level") or 0
+            owner["perks"].append((level, name, icons.get(name)))
             continue
         # Perks of killers whose licence expired: players who own the killer keep
         # the original perk, everybody else has it as a general perk under a new name.
         former = killers.get(int_field(body, "formerCharacter"))
-        perk = {"name": name}
+        perk = {"name": name, "icon": icons.get(name)}
         if former:
             perk["replaces"] = {"killer": former["id"], "perk": text_field(body, "formerName")}
         general_perks.append(perk)
 
     order = list(RARITIES.values())
     for killer in killers.values():
-        killer["perks"] = [name for _, name in sorted(killer["perks"])]
+        killer["perks"] = [{"name": n, "icon": icon} for _, n, icon in sorted(killer["perks"])]
         killer["addons"].sort(key=lambda a: (order.index(a["rarity"]), a["name"].lower()))
     general_perks.sort(key=lambda p: p["name"].lower())
 
@@ -141,6 +173,12 @@ def build(killer_lines: list[str], loadout_lines: list[str]) -> dict:
     }
 
 
+def image_files(data: dict) -> list[tuple[str, str | None]]:
+    """Name and icon file of every perk and add-on."""
+    items = [item for k in data["killers"] for item in (*k["perks"], *k["addons"])]
+    return [(item["name"], item["icon"]) for item in (*items, *data["general_perks"])]
+
+
 def validate(data: dict) -> list[str]:
     problems = []
     ids = [k["id"] for k in data["killers"]]
@@ -148,7 +186,7 @@ def validate(data: dict) -> list[str]:
         problems.append(f"only {len(ids)} killers found")
     if len(set(ids)) != len(ids):
         problems.append("two killers share the same id")
-    perks_by_killer = {k["id"]: k["perks"] for k in data["killers"]}
+    perks_by_killer = {k["id"]: [p["name"] for p in k["perks"]] for k in data["killers"]}
     for killer in data["killers"]:
         if len(killer["perks"]) != 3:
             problems.append(f"{killer['name']} has {len(killer['perks'])} perks instead of 3")
@@ -158,11 +196,15 @@ def validate(data: dict) -> list[str]:
         old = perk.get("replaces")
         if old and old["perk"] not in perks_by_killer[old["killer"]]:
             problems.append(f"{perk['name']} replaces an unknown perk {old['perk']!r}")
+    for name, file in image_files(data):
+        if not file or not IMAGE_NAME.fullmatch(file):
+            problems.append(f"{name} has no usable image file ({file!r})")
     return problems
 
 
 def main() -> int:
-    data = build(fetch("Datatable"), fetch("Datatable/Loadout"))
+    icons = read_icons(fetch("Datatable/Icons"))
+    data = build(fetch("Datatable"), fetch("Datatable/Loadout"), icons)
     problems = validate(data)
     if problems:
         print("Nothing was written, the downloaded data looks wrong:")

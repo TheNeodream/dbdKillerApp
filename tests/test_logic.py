@@ -31,6 +31,11 @@ def test_gamedata_is_complete(data):
     assert [k.name for k in data.killers[:4]] == ["Trapper", "Wraith", "Hillbilly", "Nurse"]
 
 
+def test_same_named_addons_have_their_own_icons(data):
+    icons = [a.icon for k in data.killers for a in k.addons if a.name == "Pocket Watch"]
+    assert len(icons) == len(set(icons)) == 2
+
+
 def test_renamed_general_perk_is_used_only_without_the_killer(data):
     everyone = {k.id for k in data.killers}
     with_cenobite = {p.name for p in data.available_perks(everyone)}

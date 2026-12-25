@@ -23,10 +23,10 @@ from PySide6.QtWidgets import (
     QWidget,
 )
 
-from ..gamedata import Killer
+from ..gamedata import Addon, Killer, Perk
 from ..stats import Summary
 from . import theme
-from .portraits import Portraits
+from .images import Icons, Portraits
 
 
 def label(text: str = "", name: str = "", heading: int = 0) -> QLabel:
@@ -230,29 +230,34 @@ def _percent(value: float | None) -> str:
     return "–" if value is None else f"{value:.0%}"
 
 
-class ItemTile(QFrame):
-    """A perk or add-on: colored edge, name and a small note below."""
+class IconView(QWidget):
+    def __init__(self, icons: Icons, item: Perk | Addon, size: int):
+        super().__init__()
+        self._icons, self._item = icons, item
+        self.setFixedSize(size, size)
+        icons.changed.connect(self.update)
 
-    def __init__(self, name: str, note: str = "", color: str = theme.MUTED, large: bool = False):
+    def paintEvent(self, event):
+        self._icons.paint(QPainter(self), QRectF(self.rect()), self._item)
+
+
+class ItemTile(QFrame):
+    """A perk or add-on: icon, name and, when large, a small note below."""
+
+    def __init__(self, icons: Icons, item: Perk | Addon, note: str = "", large: bool = False):
         super().__init__()
         self.setObjectName("panel")
         self.setSizePolicy(QSizePolicy.Policy.Expanding, QSizePolicy.Policy.Preferred)
         row = QHBoxLayout(self)
-        row.setContentsMargins(0, 0, 12, 0)
-        row.setSpacing(12)
-
-        edge = QFrame()
-        edge.setFixedWidth(5)
-        edge.setStyleSheet(
-            f"background: {color}; border-top-left-radius: 5px; border-bottom-left-radius: 5px;"
-        )
-        row.addWidget(edge)
+        margin = 10 if large else 6
+        row.setContentsMargins(margin, margin, 12, margin)
+        row.setSpacing(14 if large else 10)
+        size = 80 if large else 56 if isinstance(item, Perk) else 44
+        row.addWidget(IconView(icons, item, size))
 
         texts = QVBoxLayout()
-        margin = 14 if large else 8
-        texts.setContentsMargins(0, margin, 0, margin)
         texts.setSpacing(2)
-        title = label(name, heading=22) if large else label(name)
+        title = label(item.name, heading=22) if large else label(item.name)
         title.setWordWrap(True)
         texts.addWidget(title)
         if note:

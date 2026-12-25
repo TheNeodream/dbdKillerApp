@@ -20,7 +20,7 @@ from ..stats import summarize
 from ..storage import UserData
 from ..winchallenge import LOST, WIN, WinChallenge
 from . import theme
-from .portraits import Portraits
+from .images import Icons, Portraits
 from .widgets import (
     CheckBox,
     ItemTile,
@@ -73,9 +73,9 @@ class KillerPage(Page):
 
     owned_changed = Signal(str, bool)
 
-    def __init__(self, portraits: Portraits):
+    def __init__(self, portraits: Portraits, icons: Icons):
         super().__init__()
-        self._portraits = portraits
+        self._portraits, self._icons = portraits, icons
         self._killer: Killer | None = None
         body = QWidget()
         self._content = QHBoxLayout(body)
@@ -135,14 +135,13 @@ class KillerPage(Page):
 
         right.addSpacing(14)
         right.addWidget(label("Perks", heading=24))
-        right.addLayout(even_grid([ItemTile(name) for name in killer.perks], 3))
+        right.addLayout(even_grid([ItemTile(self._icons, p) for p in killer.perks], 3))
 
         right.addSpacing(14)
         right.addWidget(label("Add-ons", heading=24))
         for rarity, addons in groupby(killer.addons, key=lambda a: a.rarity):
             right.addWidget(label(rarity, "muted"))
-            color = theme.RARITY_COLORS[rarity]
-            right.addLayout(even_grid([ItemTile(a.name, color=color) for a in addons], 3))
+            right.addLayout(even_grid([ItemTile(self._icons, a) for a in addons], 3))
         right.addStretch()
         return right
 
@@ -156,9 +155,9 @@ class BuildPage(Page):
 
     roll_again = Signal()
 
-    def __init__(self, data: GameData, portraits: Portraits):
+    def __init__(self, data: GameData, portraits: Portraits, icons: Icons):
         super().__init__()
-        self._data, self._portraits = data, portraits
+        self._data, self._portraits, self._icons = data, portraits, icons
         body = QWidget()
         outer = QHBoxLayout(body)
         outer.setContentsMargins(0, 0, 12, MARGIN)
@@ -185,14 +184,12 @@ class BuildPage(Page):
         perks = []
         for perk in build.perks:
             owner = self._data.killer(perk.killer_id)
-            perks.append(ItemTile(perk.name, owner.name if owner else "General perk", large=True))
+            note = owner.name if owner else "General perk"
+            perks.append(ItemTile(self._icons, perk, note, large=True))
         right.addLayout(even_grid(perks, 2))
         right.addSpacing(14)
         right.addWidget(label("Add-ons", heading=24))
-        addons = [
-            ItemTile(a.name, a.rarity, theme.RARITY_COLORS[a.rarity], large=True)
-            for a in build.addons
-        ]
+        addons = [ItemTile(self._icons, a, a.rarity, large=True) for a in build.addons]
         right.addLayout(even_grid(addons, 2))
         right.addStretch()
         self._content.addLayout(right, 1)
@@ -202,7 +199,7 @@ class ChallengePage(Page):
     """The win challenge: mark each killer, go round by round, then see the results."""
 
     changed = Signal()  # the challenge was modified and should be saved
-    restart = Signal()
+    reset = Signal()
 
     def __init__(self, data: GameData, portraits: Portraits):
         super().__init__()
@@ -221,7 +218,8 @@ class ChallengePage(Page):
         header.addLayout(titles, 1)
         self._advance = button("START NEXT ROUND", self._on_advance, "green")
         header.addWidget(self._advance)
-        header.addWidget(button("New challenge", self.restart.emit, "quiet"))
+        self._reset = button("Reset challenge", self.reset.emit, "quiet")
+        header.addWidget(self._reset)
         self.box.addLayout(header)
 
         body = QWidget()
@@ -336,3 +334,4 @@ class ChallengePage(Page):
             )
         self._advance.setText("SHOW RESULTS" if c.all_won else "START NEXT ROUND")
         self._advance.setVisible(c.round_complete and not c.finished)
+        self._reset.setVisible(c.wins > 0 or bool(c.marks))

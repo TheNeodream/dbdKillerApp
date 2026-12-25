@@ -2,7 +2,7 @@
 
 from __future__ import annotations
 
-from PySide6.QtCore import QEasingCurve, QPropertyAnimation, QRect, Qt, Signal
+from PySide6.QtCore import QEasingCurve, QEvent, QPropertyAnimation, QRect, Qt, Signal
 from PySide6.QtWidgets import (
     QButtonGroup,
     QFrame,
@@ -42,6 +42,7 @@ class StatsDrawer(QWidget):
 
     submitted = Signal(int, object)  # kills, killer id or None
     delete_requested = Signal(str)
+    delete_all_requested = Signal()
 
     def __init__(self, data: GameData, parent: QWidget):
         super().__init__(parent)
@@ -49,6 +50,7 @@ class StatsDrawer(QWidget):
         self._open = False
         self._panel = QFrame(self)
         self._panel.setObjectName("drawer")
+        self._panel.installEventFilter(self)
         box = QVBoxLayout(self._panel)
         box.setContentsMargins(20, 16, 20, 18)
         box.setSpacing(10)
@@ -94,6 +96,8 @@ class StatsDrawer(QWidget):
         self._recent = QVBoxLayout()
         self._recent.setSpacing(0)
         box.addLayout(self._recent)
+        self._delete_all = button("Delete all statistics", self.delete_all_requested.emit)
+        box.addWidget(self._delete_all)
 
         self._roll = QPropertyAnimation(self, b"geometry", self)
         self._roll.setDuration(180)
@@ -109,11 +113,9 @@ class StatsDrawer(QWidget):
         clear_layout(self._recent)
         recent = sorted(user.matches, key=lambda m: m.time, reverse=True)[:RECENT_GAMES]
         self._recent_title.setVisible(bool(recent))
+        self._delete_all.setVisible(bool(recent))
         for match in recent:
             self._recent.addLayout(self._recent_row(match))
-        if self._open:
-            self._roll.stop()
-            self.setGeometry(self._area(open_=True))
 
     def clear_form(self) -> None:
         self._kills.setExclusive(False)
@@ -131,6 +133,16 @@ class StatsDrawer(QWidget):
         self.show()
         self.raise_()
         self._roll.start()
+
+    def eventFilter(self, watched, event):
+        # Qt shows newly added rows, and counts their height, only a moment after they
+        # are added. It then requests a new layout, which is the time to resize.
+        if event.type() == QEvent.Type.LayoutRequest and self._open:
+            if self._roll.state() == QPropertyAnimation.State.Running:
+                self._roll.setEndValue(self._area(open_=True))
+            else:
+                self.setGeometry(self._area(open_=True))
+        return False
 
     def resizeEvent(self, event):
         # The panel hangs from the bottom edge, so it slides out from under the top bar.

@@ -25,17 +25,22 @@ from ..randomizer import random_build, random_killer
 from ..stats import Match
 from ..storage import UserData
 from ..winchallenge import WinChallenge
+from .dialogs import confirm_by_typing
 from .drawer import ArrowButton, StatsDrawer
+from .images import Icons, Portraits
 from .pages import BuildPage, ChallengePage, GridPage, KillerPage, Page
-from .portraits import Portraits
 from .theme import apply_theme
 from .widgets import button, label
 
 TOP_BAR_HEIGHT = 60
 
+# What the user has to type before the data is deleted.
+DELETE_STATS_PHRASE = "DELETE ALL STATISTICS"
+RESET_CHALLENGE_PHRASE = "RESET WIN CHALLENGE"
+
 
 class MainWindow(QMainWindow):
-    def __init__(self, data: GameData, user: UserData, portraits: Portraits):
+    def __init__(self, data: GameData, user: UserData, portraits: Portraits, icons: Icons):
         super().__init__()
         self.data, self.user = data, user
         self._chosen: Killer | None = None  # None = the build has a random killer too
@@ -45,15 +50,15 @@ class MainWindow(QMainWindow):
 
         self.menu = GridPage(data, portraits)
         self.menu.picked.connect(self.open_killer)
-        self.killer_page = KillerPage(portraits)
+        self.killer_page = KillerPage(portraits, icons)
         self.killer_page.owned_changed.connect(self._set_owned)
         self.pick_page = GridPage(data, portraits, only_owned=True)
         self.pick_page.picked.connect(lambda killer_id: self.roll_build(data.killer(killer_id)))
-        self.build_page = BuildPage(data, portraits)
+        self.build_page = BuildPage(data, portraits, icons)
         self.build_page.roll_again.connect(lambda: self.roll_build(self._chosen))
         self.challenge_page = ChallengePage(data, portraits)
         self.challenge_page.changed.connect(lambda: self._save(user.save_challenge))
-        self.challenge_page.restart.connect(self.restart_challenge)
+        self.challenge_page.reset.connect(self.reset_challenge)
 
         root = QWidget()
         box = QVBoxLayout(root)
@@ -72,6 +77,7 @@ class MainWindow(QMainWindow):
         self.drawer.move(0, TOP_BAR_HEIGHT)
         self.drawer.submitted.connect(self._add_match)
         self.drawer.delete_requested.connect(self._delete_match)
+        self.drawer.delete_all_requested.connect(self._delete_all_matches)
         self.arrow.toggled.connect(self._toggle_drawer)
 
         # "Last 24 hours" moves on even when nothing is clicked.
@@ -135,27 +141,24 @@ class MainWindow(QMainWindow):
         self.challenge_page.show_challenge(self.user.challenge)
         self._show(self.challenge_page, "Win challenge")
 
-    def restart_challenge(self) -> None:
+    def reset_challenge(self) -> None:
         old = self.user.challenge
         if not self._has_killers():
             return
-        if old.won or old.marks:
-            what = (
-                "The results of the finished challenge will be deleted."
-                if old.finished
-                else f"Your progress ({old.wins} of {old.total} killers won) will be deleted."
-            )
-            box = QMessageBox(self)
-            box.setWindowTitle("New challenge")
-            box.setText(f"Start a new challenge?\n{what}")
-            start = box.addButton("Start new", QMessageBox.ButtonRole.DestructiveRole)
-            keep = box.addButton("Keep this one", QMessageBox.ButtonRole.RejectRole)
-            box.setDefaultButton(keep)
-            box.exec()
-            if box.clickedButton() is not start:
-                return
-        self._start_challenge()
-        self.challenge_page.show_challenge(self.user.challenge)
+        if old.finished:
+            lost = "The results of the finished challenge will be deleted."
+        else:
+            lost = f"Your progress ({old.wins} of {old.total} killers won) will be deleted."
+        if confirm_by_typing(
+            self,
+            title="Reset win challenge",
+            question="Do you really want to reset the win challenge?",
+            details=f"{lost} This cannot be undone.",
+            phrase=RESET_CHALLENGE_PHRASE,
+            action="Reset",
+        ):
+            self._start_challenge()
+            self.challenge_page.show_challenge(self.user.challenge)
 
     def _start_challenge(self) -> None:
         self.user.challenge = WinChallenge.start(self._owned_in_order())
@@ -171,6 +174,20 @@ class MainWindow(QMainWindow):
     def _delete_match(self, match_id: str) -> None:
         self._save(lambda: self.user.delete_match(match_id))
         self._refresh_games()
+
+    def _delete_all_matches(self) -> None:
+        count = len(self.user.matches)
+        games = "The 1 saved game" if count == 1 else f"All {count} saved games"
+        if confirm_by_typing(
+            self,
+            title="Delete all statistics",
+            question="Do you really want to delete all statistics?",
+            details=f"{games} will be deleted. This cannot be undone.",
+            phrase=DELETE_STATS_PHRASE,
+            action="Delete",
+        ):
+            self._save(self.user.delete_all_matches)
+            self._refresh_games()
 
     def _set_owned(self, killer_id: str, owned: bool) -> None:
         self._save(lambda: self.user.set_owned(killer_id, owned))
@@ -264,12 +281,12 @@ def run() -> int:
             return 0
         data = load_gamedata(paths.gamedata_file())
         user = UserData(paths.USERDATA)
-        portraits = Portraits(paths.PORTRAITS)
+        portraits, icons = Portraits(paths.PORTRAITS), Icons(paths.ICONS)
     except (OSError, ValueError, KeyError) as error:
         QMessageBox.critical(None, APP_NAME, f"The app could not start.\n\n{error}")
         return 1
 
-    window = MainWindow(data, user, portraits)
+    window = MainWindow(data, user, portraits, icons)
     window.show()
     if user.warnings:
         QMessageBox.warning(window, APP_NAME, "\n\n".join(user.warnings))

@@ -1,0 +1,4250 @@
+{
+ "source": "https://deadbydaylight.wiki.gg",
+ "updated": "2026-12-25",
+ "killers": [
+  {
+   "id": "trapper",
+   "name": "Trapper",
+   "real_name": "Evan MacMillan",
+   "perks": [
+    "Unnerving Presence",
+    "Brutal Strength",
+    "Agitation"
+   ],
+   "addons": [
+    {
+     "name": "Bear Oil",
+     "rarity": "Common"
+    },
+    {
+     "name": "Makeshift Wrap",
+     "rarity": "Common"
+    },
+    {
+     "name": "Padded Jaws",
+     "rarity": "Common"
+    },
+    {
+     "name": "Trapper Gloves",
+     "rarity": "Common"
+    },
+    {
+     "name": "4-Coil Spring Kit",
+     "rarity": "Uncommon"
+    },
+    {
+     "name": "Coffee Grounds",
+     "rarity": "Uncommon"
+    },
+    {
+     "name": "Lengthened Jaws",
+     "rarity": "Uncommon"
+    },
+    {
+     "name": "Serrated Jaws",
+     "rarity": "Uncommon"
+    },
+    {
+     "name": "Wax Brick",
+     "rarity": "Uncommon"
+    },
+    {
+     "name": "Fastening Tools",
+     "rarity": "Rare"
+    },
+    {
+     "name": "Rusted Jaws",
+     "rarity": "Rare"
+    },
+    {
+     "name": "Secondary Coil",
+     "rarity": "Rare"
+    },
+    {
+     "name": "Tar Bottle",
+     "rarity": "Rare"
+    },
+    {
+     "name": "Trapper Bag",
+     "rarity": "Rare"
+    },
+    {
+     "name": "Honing Stone",
+     "rarity": "Very Rare"
+    },
+    {
+     "name": "Oily Coil",
+     "rarity": "Very Rare"
+    },
+    {
+     "name": "Tension Spring",
+     "rarity": "Very Rare"
+    },
+    {
+     "name": "Trapper Sack",
+     "rarity": "Very Rare"
+    },
+    {
+     "name": "Bloody Coil",
+     "rarity": "Visceral"
+    },
+    {
+     "name": "Iridescent Stone",
+     "rarity": "Visceral"
+    }
+   ]
+  },
+  {
+   "id": "wraith",
+   "name": "Wraith",
+   "real_name": "Philip Ojomo",
+   "perks": [
+    "Predator",
+    "Bloodhound",
+    "Shadowborn"
+   ],
+   "addons": [
+    {
+     "name": "\"The Beast\" - Soot",
+     "rarity": "Common"
+    },
+    {
+     "name": "\"The Ghost\" - Soot",
+     "rarity": "Common"
+    },
+    {
+     "name": "\"The Hound\" - Soot",
+     "rarity": "Common"
+    },
+    {
+     "name": "\"The Serpent\" - Soot",
+     "rarity": "Common"
+    },
+    {
+     "name": "\"Blind Warrior\" - Mud",
+     "rarity": "Uncommon"
+    },
+    {
+     "name": "\"Blink\" - Mud",
+     "rarity": "Uncommon"
+    },
+    {
+     "name": "\"Swift Hunt\" - Mud",
+     "rarity": "Uncommon"
+    },
+    {
+     "name": "\"Windstorm\" - Mud",
+     "rarity": "Uncommon"
+    },
+    {
+     "name": "Bone Clapper",
+     "rarity": "Uncommon"
+    },
+    {
+     "name": "\"Blind Warrior\" - White",
+     "rarity": "Rare"
+    },
+    {
+     "name": "\"Blink\" - White",
+     "rarity": "Rare"
+    },
+    {
+     "name": "\"Shadow Dance\" - White",
+     "rarity": "Rare"
+    },
+    {
+     "name": "\"Swift Hunt\" - White",
+     "rarity": "Rare"
+    },
+    {
+     "name": "\"Windstorm\" - White",
+     "rarity": "Rare"
+    },
+    {
+     "name": "\"All Seeing\" - Blood",
+     "rarity": "Very Rare"
+    },
+    {
+     "name": "\"Shadow Dance\" - Blood",
+     "rarity": "Very Rare"
+    },
+    {
+     "name": "\"Swift Hunt\" - Blood",
+     "rarity": "Very Rare"
+    },
+    {
+     "name": "\"Windstorm\" - Blood",
+     "rarity": "Very Rare"
+    },
+    {
+     "name": "\"All Seeing\" - Spirit",
+     "rarity": "Visceral"
+    },
+    {
+     "name": "Coxcombed Clapper",
+     "rarity": "Visceral"
+    }
+   ]
+  },
+  {
+   "id": "hillbilly",
+   "name": "Hillbilly",
+   "real_name": "Max Thompson Jr.",
+   "perks": [
+    "Enduring",
+    "Lightborn",
+    "Tinkerer"
+   ],
+   "addons": [
+    {
+     "name": "Counterweight",
+     "rarity": "Common"
+    },
+    {
+     "name": "Cracked Primer Bulb",
+     "rarity": "Common"
+    },
+    {
+     "name": "Discarded Air Filter",
+     "rarity": "Common"
+    },
+    {
+     "name": "Steel Toe Boots",
+     "rarity": "Common"
+    },
+    {
+     "name": "Clogged Intake",
+     "rarity": "Uncommon"
+    },
+    {
+     "name": "Greased Throttle",
+     "rarity": "Uncommon"
+    },
+    {
+     "name": "High-Speed Idler Screw",
+     "rarity": "Uncommon"
+    },
+    {
+     "name": "Off-Brand Motor Oil",
+     "rarity": "Uncommon"
+    },
+    {
+     "name": "Thermal Casing",
+     "rarity": "Uncommon"
+    },
+    {
+     "name": "Begrimed Chains",
+     "rarity": "Rare"
+    },
+    {
+     "name": "Dad's Boots",
+     "rarity": "Rare"
+    },
+    {
+     "name": "Low Kickback Chains",
+     "rarity": "Rare"
+    },
+    {
+     "name": "Ragged Engine",
+     "rarity": "Rare"
+    },
+    {
+     "name": "The Thompsons' Mix",
+     "rarity": "Rare"
+    },
+    {
+     "name": "Apex Muffler",
+     "rarity": "Very Rare"
+    },
+    {
+     "name": "Filthy Slippers",
+     "rarity": "Very Rare"
+    },
+    {
+     "name": "LoPro Chains",
+     "rarity": "Very Rare"
+    },
+    {
+     "name": "Spiked Boots",
+     "rarity": "Very Rare"
+    },
+    {
+     "name": "Iridescent Engravings",
+     "rarity": "Visceral"
+    },
+    {
+     "name": "Tuned Carburettor",
+     "rarity": "Visceral"
+    }
+   ]
+  },
+  {
+   "id": "nurse",
+   "name": "Nurse",
+   "real_name": "Sally Smithson",
+   "perks": [
+    "Stridor",
+    "Thanatophobia",
+    "A Nurse's Calling"
+   ],
+   "addons": [
+    {
+     "name": "Metal Spoon",
+     "rarity": "Common"
+    },
+    {
+     "name": "Plaid Flannel",
+     "rarity": "Common"
+    },
+    {
+     "name": "White Nit Comb",
+     "rarity": "Common"
+    },
+    {
+     "name": "Wooden Horse",
+     "rarity": "Common"
+    },
+    {
+     "name": "Bad Man Keepsake",
+     "rarity": "Uncommon"
+    },
+    {
+     "name": "Catatonic Boy's Treasure",
+     "rarity": "Uncommon"
+    },
+    {
+     "name": "Dark Cincture",
+     "rarity": "Uncommon"
+    },
+    {
+     "name": "Dull Bracelet",
+     "rarity": "Uncommon"
+    },
+    {
+     "name": "Pocket Watch",
+     "rarity": "Uncommon"
+    },
+    {
+     "name": "Anxious Gasp",
+     "rarity": "Rare"
+    },
+    {
+     "name": "Ataxic Respiration",
+     "rarity": "Rare"
+    },
+    {
+     "name": "Fragile Wheeze",
+     "rarity": "Rare"
+    },
+    {
+     "name": "Heavy Panting",
+     "rarity": "Rare"
+    },
+    {
+     "name": "Spasmodic Breath",
+     "rarity": "Rare"
+    },
+    {
+     "name": "\"Bad Man's\" Last Breath",
+     "rarity": "Very Rare"
+    },
+    {
+     "name": "Campbell's Last Breath",
+     "rarity": "Very Rare"
+    },
+    {
+     "name": "Jenner's Last Breath",
+     "rarity": "Very Rare"
+    },
+    {
+     "name": "Kavanagh's Last Breath",
+     "rarity": "Very Rare"
+    },
+    {
+     "name": "Matchbox",
+     "rarity": "Visceral"
+    },
+    {
+     "name": "Torn Bookmark",
+     "rarity": "Visceral"
+    }
+   ]
+  },
+  {
+   "id": "shape",
+   "name": "Shape",
+   "real_name": "Michael Myers",
+   "perks": [
+    "Save the Best for Last",
+    "Play with Your Food",
+    "Dying Light"
+   ],
+   "addons": [
+    {
+     "name": "Blond Hair",
+     "rarity": "Common"
+    },
+    {
+     "name": "Boyfriend's Memo",
+     "rarity": "Common"
+    },
+    {
+     "name": "Memorial Flower",
+     "rarity": "Common"
+    },
+    {
+     "name": "Tacky Earrings",
+     "rarity": "Common"
+    },
+    {
+     "name": "Dead Rabbit",
+     "rarity": "Uncommon"
+    },
+    {
+     "name": "Fragrant Tuft of Hair",
+     "rarity": "Uncommon"
+    },
+    {
+     "name": "Glass Fragment",
+     "rarity": "Uncommon"
+    },
+    {
+     "name": "Hair Brush",
+     "rarity": "Uncommon"
+    },
+    {
+     "name": "Jewellery",
+     "rarity": "Uncommon"
+    },
+    {
+     "name": "Hair Bow",
+     "rarity": "Rare"
+    },
+    {
+     "name": "J. Myers Memorial",
+     "rarity": "Rare"
+    },
+    {
+     "name": "Jewellery Box",
+     "rarity": "Rare"
+    },
+    {
+     "name": "Judith's Journal",
+     "rarity": "Rare"
+    },
+    {
+     "name": "Mirror Shard",
+     "rarity": "Rare"
+    },
+    {
+     "name": "Lock of Hair",
+     "rarity": "Very Rare"
+    },
+    {
+     "name": "Reflective Fragment",
+     "rarity": "Very Rare"
+    },
+    {
+     "name": "Tombstone Piece",
+     "rarity": "Very Rare"
+    },
+    {
+     "name": "Vanity Mirror",
+     "rarity": "Very Rare"
+    },
+    {
+     "name": "Judith's Tombstone",
+     "rarity": "Visceral"
+    },
+    {
+     "name": "Scratched Mirror",
+     "rarity": "Visceral"
+    }
+   ]
+  },
+  {
+   "id": "hag",
+   "name": "Hag",
+   "real_name": "Lisa Sherwood",
+   "perks": [
+    "Hex: The Third Seal",
+    "Hex: Ruin",
+    "Hex: Devour Hope"
+   ],
+   "addons": [
+    {
+     "name": "Bog Water",
+     "rarity": "Common"
+    },
+    {
+     "name": "Dead Fly Mud",
+     "rarity": "Common"
+    },
+    {
+     "name": "Powdered Eggshell",
+     "rarity": "Common"
+    },
+    {
+     "name": "Rope Necklet",
+     "rarity": "Common"
+    },
+    {
+     "name": "Bloodied Water",
+     "rarity": "Uncommon"
+    },
+    {
+     "name": "Cypress Necklet",
+     "rarity": "Uncommon"
+    },
+    {
+     "name": "Dragonfly Wings",
+     "rarity": "Uncommon"
+    },
+    {
+     "name": "Half Eggshell",
+     "rarity": "Uncommon"
+    },
+    {
+     "name": "Pussy Willow Catkins",
+     "rarity": "Uncommon"
+    },
+    {
+     "name": "Bloodied Mud",
+     "rarity": "Rare"
+    },
+    {
+     "name": "Cracked Turtle Egg",
+     "rarity": "Rare"
+    },
+    {
+     "name": "Dried Cicada",
+     "rarity": "Rare"
+    },
+    {
+     "name": "Swamp Orchid Necklet",
+     "rarity": "Rare"
+    },
+    {
+     "name": "Willow Wreath",
+     "rarity": "Rare"
+    },
+    {
+     "name": "Disfigured Ear",
+     "rarity": "Very Rare"
+    },
+    {
+     "name": "Grandma's Heart",
+     "rarity": "Very Rare"
+    },
+    {
+     "name": "Rusty Shackles",
+     "rarity": "Very Rare"
+    },
+    {
+     "name": "Scarred Hand",
+     "rarity": "Very Rare"
+    },
+    {
+     "name": "Mint Rag",
+     "rarity": "Visceral"
+    },
+    {
+     "name": "Waterlogged Shoe",
+     "rarity": "Visceral"
+    }
+   ]
+  },
+  {
+   "id": "doctor",
+   "name": "Doctor",
+   "real_name": "Herman Carter",
+   "perks": [
+    "Overwhelming Presence",
+    "Monitor & Abuse",
+    "Overcharge"
+   ],
+   "addons": [
+    {
+     "name": "\"Calm\" - Class I",
+     "rarity": "Common"
+    },
+    {
+     "name": "\"Order\" - Class I",
+     "rarity": "Common"
+    },
+    {
+     "name": "Maple Knight",
+     "rarity": "Common"
+    },
+    {
+     "name": "Mouldy Electrode",
+     "rarity": "Common"
+    },
+    {
+     "name": "\"Calm\" - Class II",
+     "rarity": "Uncommon"
+    },
+    {
+     "name": "\"Discipline\" - Class II",
+     "rarity": "Uncommon"
+    },
+    {
+     "name": "\"Order\" - Class II",
+     "rarity": "Uncommon"
+    },
+    {
+     "name": "\"Restraint\" - Class II",
+     "rarity": "Uncommon"
+    },
+    {
+     "name": "Polished Electrode",
+     "rarity": "Uncommon"
+    },
+    {
+     "name": "\"Discipline\" - Class III",
+     "rarity": "Rare"
+    },
+    {
+     "name": "\"Restraint\" - Class III",
+     "rarity": "Rare"
+    },
+    {
+     "name": "High Stimulus Electrode",
+     "rarity": "Rare"
+    },
+    {
+     "name": "Interview Tape",
+     "rarity": "Rare"
+    },
+    {
+     "name": "Scrapped Tape",
+     "rarity": "Rare"
+    },
+    {
+     "name": "\"Calm\" - Carter's Notes",
+     "rarity": "Very Rare"
+    },
+    {
+     "name": "\"Discipline\" - Carter's Notes",
+     "rarity": "Very Rare"
+    },
+    {
+     "name": "\"Order\" - Carter's Notes",
+     "rarity": "Very Rare"
+    },
+    {
+     "name": "\"Restraint\" - Carter's Notes",
+     "rarity": "Very Rare"
+    },
+    {
+     "name": "Iridescent King",
+     "rarity": "Visceral"
+    },
+    {
+     "name": "Iridescent Queen",
+     "rarity": "Visceral"
+    }
+   ]
+  },
+  {
+   "id": "huntress",
+   "name": "Huntress",
+   "real_name": "Anna",
+   "perks": [
+    "Beast of Prey",
+    "Territorial Imperative",
+    "Hex: Huntress Lullaby"
+   ],
+   "addons": [
+    {
+     "name": "Amanita Toxin",
+     "rarity": "Common"
+    },
+    {
+     "name": "Bandaged Haft",
+     "rarity": "Common"
+    },
+    {
+     "name": "Coarse Stone",
+     "rarity": "Common"
+    },
+    {
+     "name": "Yellowed Cloth",
+     "rarity": "Common"
+    },
+    {
+     "name": "Leather Loop",
+     "rarity": "Uncommon"
+    },
+    {
+     "name": "Manna Grass Braid",
+     "rarity": "Uncommon"
+    },
+    {
+     "name": "Oak Haft",
+     "rarity": "Uncommon"
+    },
+    {
+     "name": "Shiny Pin",
+     "rarity": "Uncommon"
+    },
+    {
+     "name": "Weighted Head",
+     "rarity": "Uncommon"
+    },
+    {
+     "name": "Deerskin Gloves",
+     "rarity": "Rare"
+    },
+    {
+     "name": "Flower Babushka",
+     "rarity": "Rare"
+    },
+    {
+     "name": "Rose Root",
+     "rarity": "Rare"
+    },
+    {
+     "name": "Rusty Head",
+     "rarity": "Rare"
+    },
+    {
+     "name": "Venomous Concoction",
+     "rarity": "Rare"
+    },
+    {
+     "name": "Begrimed Head",
+     "rarity": "Very Rare"
+    },
+    {
+     "name": "Glowing Concoction",
+     "rarity": "Very Rare"
+    },
+    {
+     "name": "Infantry Belt",
+     "rarity": "Very Rare"
+    },
+    {
+     "name": "Wooden Fox",
+     "rarity": "Very Rare"
+    },
+    {
+     "name": "Iridescent Head",
+     "rarity": "Visceral"
+    },
+    {
+     "name": "Soldier's Puttee",
+     "rarity": "Visceral"
+    }
+   ]
+  },
+  {
+   "id": "cannibal",
+   "name": "Cannibal",
+   "real_name": "Bubba Sawyer",
+   "perks": [
+    "Knock Out",
+    "Barbecue & Chilli",
+    "Franklin's Demise"
+   ],
+   "addons": [
+    {
+     "name": "Chainsaw File",
+     "rarity": "Common"
+    },
+    {
+     "name": "Spark Plug",
+     "rarity": "Common"
+    },
+    {
+     "name": "Speed Limiter",
+     "rarity": "Common"
+    },
+    {
+     "name": "Vegetable Oil",
+     "rarity": "Common"
+    },
+    {
+     "name": "Chilli",
+     "rarity": "Uncommon"
+    },
+    {
+     "name": "Homemade Muffler",
+     "rarity": "Uncommon"
+    },
+    {
+     "name": "Knife Scratches",
+     "rarity": "Uncommon"
+    },
+    {
+     "name": "Long Guide Bar",
+     "rarity": "Uncommon"
+    },
+    {
+     "name": "Primer Bulb",
+     "rarity": "Uncommon"
+    },
+    {
+     "name": "Begrimed Chains",
+     "rarity": "Rare"
+    },
+    {
+     "name": "Grisly Chains",
+     "rarity": "Rare"
+    },
+    {
+     "name": "Shop Lubricant",
+     "rarity": "Rare"
+    },
+    {
+     "name": "The Beast's Marks",
+     "rarity": "Rare"
+    },
+    {
+     "name": "The Grease",
+     "rarity": "Rare"
+    },
+    {
+     "name": "Award-winning Chilli",
+     "rarity": "Very Rare"
+    },
+    {
+     "name": "Depth Gauge Rake",
+     "rarity": "Very Rare"
+    },
+    {
+     "name": "Light Chassis",
+     "rarity": "Very Rare"
+    },
+    {
+     "name": "Rusted Chains",
+     "rarity": "Very Rare"
+    },
+    {
+     "name": "Carburettor Tuning Guide",
+     "rarity": "Visceral"
+    },
+    {
+     "name": "Iridescent Flesh",
+     "rarity": "Visceral"
+    }
+   ]
+  },
+  {
+   "id": "nightmare",
+   "name": "Nightmare",
+   "real_name": "Freddy Krueger",
+   "perks": [
+    "Fire Up",
+    "Remember Me",
+    "Blood Warden"
+   ],
+   "addons": [
+    {
+     "name": "Garden Rake",
+     "rarity": "Common"
+    },
+    {
+     "name": "Kid's Drawing",
+     "rarity": "Common"
+    },
+    {
+     "name": "Sheep Block",
+     "rarity": "Common"
+    },
+    {
+     "name": "Wool Shirt",
+     "rarity": "Common"
+    },
+    {
+     "name": "Cat Block",
+     "rarity": "Uncommon"
+    },
+    {
+     "name": "Green Dress",
+     "rarity": "Uncommon"
+    },
+    {
+     "name": "Nancy's Sketch",
+     "rarity": "Uncommon"
+    },
+    {
+     "name": "Outdoor Rope",
+     "rarity": "Uncommon"
+    },
+    {
+     "name": "Prototype Claws",
+     "rarity": "Uncommon"
+    },
+    {
+     "name": "Blue Dress",
+     "rarity": "Rare"
+    },
+    {
+     "name": "Jump Rope",
+     "rarity": "Rare"
+    },
+    {
+     "name": "Nancy's Masterpiece",
+     "rarity": "Rare"
+    },
+    {
+     "name": "Paint Thinner",
+     "rarity": "Rare"
+    },
+    {
+     "name": "Unicorn Block",
+     "rarity": "Rare"
+    },
+    {
+     "name": "\"Z\" Block",
+     "rarity": "Very Rare"
+    },
+    {
+     "name": "Class Photo",
+     "rarity": "Very Rare"
+    },
+    {
+     "name": "Pill Bottle",
+     "rarity": "Very Rare"
+    },
+    {
+     "name": "Swing Chains",
+     "rarity": "Very Rare"
+    },
+    {
+     "name": "Black Box",
+     "rarity": "Visceral"
+    },
+    {
+     "name": "Red Paint Brush",
+     "rarity": "Visceral"
+    }
+   ]
+  },
+  {
+   "id": "pig",
+   "name": "Pig",
+   "real_name": "Amanda Young",
+   "perks": [
+    "Scourge Hook: Hangman's Trick",
+    "Surveillance",
+    "Make Your Choice"
+   ],
+   "addons": [
+    {
+     "name": "Combat Straps",
+     "rarity": "Common"
+    },
+    {
+     "name": "Interlocking Razor",
+     "rarity": "Common"
+    },
+    {
+     "name": "John's Medical File",
+     "rarity": "Common"
+    },
+    {
+     "name": "Shattered Syringe",
+     "rarity": "Common"
+    },
+    {
+     "name": "Face Mask",
+     "rarity": "Uncommon"
+    },
+    {
+     "name": "Last Will",
+     "rarity": "Uncommon"
+    },
+    {
+     "name": "Razor Wires",
+     "rarity": "Uncommon"
+    },
+    {
+     "name": "Utility Blades",
+     "rarity": "Uncommon"
+    },
+    {
+     "name": "Workshop Grease",
+     "rarity": "Uncommon"
+    },
+    {
+     "name": "Bag of Gears",
+     "rarity": "Rare"
+    },
+    {
+     "name": "Jigsaw's Annotated Plan",
+     "rarity": "Rare"
+    },
+    {
+     "name": "Rules Set No.2",
+     "rarity": "Rare"
+    },
+    {
+     "name": "Rusty Attachments",
+     "rarity": "Rare"
+    },
+    {
+     "name": "Slow-Release Toxin",
+     "rarity": "Rare"
+    },
+    {
+     "name": "Amanda's Secret",
+     "rarity": "Very Rare"
+    },
+    {
+     "name": "Crate of Gears",
+     "rarity": "Very Rare"
+    },
+    {
+     "name": "Jigsaw's Sketch",
+     "rarity": "Very Rare"
+    },
+    {
+     "name": "Tampered Timer",
+     "rarity": "Very Rare"
+    },
+    {
+     "name": "Amanda's Letter",
+     "rarity": "Visceral"
+    },
+    {
+     "name": "Video Tape",
+     "rarity": "Visceral"
+    }
+   ]
+  },
+  {
+   "id": "clown",
+   "name": "Clown",
+   "real_name": "Kenneth Chase",
+   "perks": [
+    "Bamboozle",
+    "Coulrophobia",
+    "Pop Goes the Weasel"
+   ],
+   "addons": [
+    {
+     "name": "Fingerless Parade Gloves",
+     "rarity": "Common"
+    },
+    {
+     "name": "Party Bottle",
+     "rarity": "Common"
+    },
+    {
+     "name": "Robin Feather",
+     "rarity": "Common"
+    },
+    {
+     "name": "VHS Porn",
+     "rarity": "Common"
+    },
+    {
+     "name": "Kerosene Can",
+     "rarity": "Uncommon"
+    },
+    {
+     "name": "Solvent Jug",
+     "rarity": "Uncommon"
+    },
+    {
+     "name": "Starling Feather",
+     "rarity": "Uncommon"
+    },
+    {
+     "name": "Sticky Soda Bottle",
+     "rarity": "Uncommon"
+    },
+    {
+     "name": "Thick Cork Stopper",
+     "rarity": "Uncommon"
+    },
+    {
+     "name": "Bottle of Chloroform",
+     "rarity": "Rare"
+    },
+    {
+     "name": "Flask of Bleach",
+     "rarity": "Rare"
+    },
+    {
+     "name": "Smelly Inner Soles",
+     "rarity": "Rare"
+    },
+    {
+     "name": "Spirit of Hartshorn",
+     "rarity": "Rare"
+    },
+    {
+     "name": "Sulphuric Acid Vial",
+     "rarity": "Rare"
+    },
+    {
+     "name": "Cheap Gin Bottle",
+     "rarity": "Very Rare"
+    },
+    {
+     "name": "Cigar Box",
+     "rarity": "Very Rare"
+    },
+    {
+     "name": "Ether 15 Vol%",
+     "rarity": "Very Rare"
+    },
+    {
+     "name": "Garish Make-Up Kit",
+     "rarity": "Very Rare"
+    },
+    {
+     "name": "Redhead's Pinkie Finger",
+     "rarity": "Visceral"
+    },
+    {
+     "name": "Tattoo's Middle Finger",
+     "rarity": "Visceral"
+    }
+   ]
+  },
+  {
+   "id": "spirit",
+   "name": "Spirit",
+   "real_name": "Rin Yamaoka",
+   "perks": [
+    "Spirit Fury",
+    "Hex: Haunted Ground",
+    "Rancor"
+   ],
+   "addons": [
+    {
+     "name": "Gifted Bamboo Comb",
+     "rarity": "Common"
+    },
+    {
+     "name": "Origami Crane",
+     "rarity": "Common"
+    },
+    {
+     "name": "Shiawase Amulet",
+     "rarity": "Common"
+    },
+    {
+     "name": "Zōri",
+     "rarity": "Common"
+    },
+    {
+     "name": "Juniper Bonsai",
+     "rarity": "Uncommon"
+    },
+    {
+     "name": "Kaiun Talisman",
+     "rarity": "Uncommon"
+    },
+    {
+     "name": "Muddy Sports Day Cap",
+     "rarity": "Uncommon"
+    },
+    {
+     "name": "Rin's Broken Watch",
+     "rarity": "Uncommon"
+    },
+    {
+     "name": "White Hair Ribbon",
+     "rarity": "Uncommon"
+    },
+    {
+     "name": "Katana Tsuba",
+     "rarity": "Rare"
+    },
+    {
+     "name": "Mother's Glasses",
+     "rarity": "Rare"
+    },
+    {
+     "name": "Rusty Flute",
+     "rarity": "Rare"
+    },
+    {
+     "name": "Senko Hanabi",
+     "rarity": "Rare"
+    },
+    {
+     "name": "Uchiwa",
+     "rarity": "Rare"
+    },
+    {
+     "name": "Dried Cherry Blossom",
+     "rarity": "Very Rare"
+    },
+    {
+     "name": "Furin",
+     "rarity": "Very Rare"
+    },
+    {
+     "name": "Wakizashi Saya",
+     "rarity": "Very Rare"
+    },
+    {
+     "name": "Yakuyoke Amulet",
+     "rarity": "Very Rare"
+    },
+    {
+     "name": "Kintsugi Teacup",
+     "rarity": "Visceral"
+    },
+    {
+     "name": "Mother-Daughter Ring",
+     "rarity": "Visceral"
+    }
+   ]
+  },
+  {
+   "id": "legion",
+   "name": "Legion",
+   "real_name": "Frank, Julie, Susie, Joey",
+   "perks": [
+    "Discordance",
+    "Mad Grit",
+    "Iron Maiden"
+   ],
+   "addons": [
+    {
+     "name": "Friendship Bracelet",
+     "rarity": "Common"
+    },
+    {
+     "name": "Mischief List",
+     "rarity": "Common"
+    },
+    {
+     "name": "Scratched Ruler",
+     "rarity": "Common"
+    },
+    {
+     "name": "Smiley Face Pin",
+     "rarity": "Common"
+    },
+    {
+     "name": "Defaced Smiley Pin",
+     "rarity": "Uncommon"
+    },
+    {
+     "name": "Etched Ruler",
+     "rarity": "Uncommon"
+    },
+    {
+     "name": "Julie's Mix Tape",
+     "rarity": "Uncommon"
+    },
+    {
+     "name": "Mural Sketch",
+     "rarity": "Uncommon"
+    },
+    {
+     "name": "Never-Sleep Pills",
+     "rarity": "Uncommon"
+    },
+    {
+     "name": "Joey's Mix Tape",
+     "rarity": "Rare"
+    },
+    {
+     "name": "Stolen Sketch Book",
+     "rarity": "Rare"
+    },
+    {
+     "name": "Stylish Sunglasses",
+     "rarity": "Rare"
+    },
+    {
+     "name": "Susie's Mix Tape",
+     "rarity": "Rare"
+    },
+    {
+     "name": "The Legion Pin",
+     "rarity": "Rare"
+    },
+    {
+     "name": "BFFs",
+     "rarity": "Very Rare"
+    },
+    {
+     "name": "Filthy Blade",
+     "rarity": "Very Rare"
+    },
+    {
+     "name": "Frank's Mix Tape",
+     "rarity": "Very Rare"
+    },
+    {
+     "name": "Stab Wounds Study",
+     "rarity": "Very Rare"
+    },
+    {
+     "name": "Fuming Mix Tape",
+     "rarity": "Visceral"
+    },
+    {
+     "name": "Iridescent Button",
+     "rarity": "Visceral"
+    }
+   ]
+  },
+  {
+   "id": "plague",
+   "name": "Plague",
+   "real_name": "Adiris",
+   "perks": [
+    "Corrupt Intervention",
+    "Infectious Fright",
+    "Dark Devotion"
+   ],
+   "addons": [
+    {
+     "name": "Healing Salve",
+     "rarity": "Common"
+    },
+    {
+     "name": "Limestone Seal",
+     "rarity": "Common"
+    },
+    {
+     "name": "Olibanum Incense",
+     "rarity": "Common"
+    },
+    {
+     "name": "Prayer Tablet Fragment",
+     "rarity": "Common"
+    },
+    {
+     "name": "Blessed Apple",
+     "rarity": "Uncommon"
+    },
+    {
+     "name": "Emetic Potion",
+     "rarity": "Uncommon"
+    },
+    {
+     "name": "Haematite Seal",
+     "rarity": "Uncommon"
+    },
+    {
+     "name": "Potent Tincture",
+     "rarity": "Uncommon"
+    },
+    {
+     "name": "Prophylactic Amulet",
+     "rarity": "Uncommon"
+    },
+    {
+     "name": "Ashen Apple",
+     "rarity": "Rare"
+    },
+    {
+     "name": "Exorcism Amulet",
+     "rarity": "Rare"
+    },
+    {
+     "name": "Incensed Ointment",
+     "rarity": "Rare"
+    },
+    {
+     "name": "Infected Emetic",
+     "rarity": "Rare"
+    },
+    {
+     "name": "Rubbing Oil",
+     "rarity": "Rare"
+    },
+    {
+     "name": "Devotee's Amulet",
+     "rarity": "Very Rare"
+    },
+    {
+     "name": "Severed Toe",
+     "rarity": "Very Rare"
+    },
+    {
+     "name": "Vile Emetic",
+     "rarity": "Very Rare"
+    },
+    {
+     "name": "Worship Tablet",
+     "rarity": "Very Rare"
+    },
+    {
+     "name": "Black Incense",
+     "rarity": "Visceral"
+    },
+    {
+     "name": "Iridescent Seal",
+     "rarity": "Visceral"
+    }
+   ]
+  },
+  {
+   "id": "ghost_face",
+   "name": "Ghost Face",
+   "real_name": "Danny Johnson",
+   "perks": [
+    "I'm All Ears",
+    "Thrilling Tremors",
+    "Furtive Chase"
+   ],
+   "addons": [
+    {
+     "name": "\"Philly\"",
+     "rarity": "Common"
+    },
+    {
+     "name": "Cheap Cologne",
+     "rarity": "Common"
+    },
+    {
+     "name": "Headline Cut-Outs",
+     "rarity": "Common"
+    },
+    {
+     "name": "Walleye's Matchbook",
+     "rarity": "Common"
+    },
+    {
+     "name": "Cinch Straps",
+     "rarity": "Uncommon"
+    },
+    {
+     "name": "Marked Map",
+     "rarity": "Uncommon"
+    },
+    {
+     "name": "Olsen's Address Book",
+     "rarity": "Uncommon"
+    },
+    {
+     "name": "Olsen's Journal",
+     "rarity": "Uncommon"
+    },
+    {
+     "name": "Telephoto Lens",
+     "rarity": "Uncommon"
+    },
+    {
+     "name": "Chewed Pen",
+     "rarity": "Rare"
+    },
+    {
+     "name": "Knife Belt Clip",
+     "rarity": "Rare"
+    },
+    {
+     "name": "Lasting Perfume",
+     "rarity": "Rare"
+    },
+    {
+     "name": "Leather Knife Sheath",
+     "rarity": "Rare"
+    },
+    {
+     "name": "Olsen's Wallet",
+     "rarity": "Rare"
+    },
+    {
+     "name": "Driver's License",
+     "rarity": "Very Rare"
+    },
+    {
+     "name": "Drop-Leg Knife Sheath",
+     "rarity": "Very Rare"
+    },
+    {
+     "name": "Night Vision Monocular",
+     "rarity": "Very Rare"
+    },
+    {
+     "name": "Victim's Detailed Routine",
+     "rarity": "Very Rare"
+    },
+    {
+     "name": "\"Ghost Face Caught on Tape\"",
+     "rarity": "Visceral"
+    },
+    {
+     "name": "Outdoor Security Camera",
+     "rarity": "Visceral"
+    }
+   ]
+  },
+  {
+   "id": "demogorgon",
+   "name": "Demogorgon",
+   "real_name": "",
+   "perks": [
+    "Surge",
+    "Mindbreaker",
+    "Cruel Limits"
+   ],
+   "addons": [
+    {
+     "name": "Black Heart",
+     "rarity": "Common"
+    },
+    {
+     "name": "Rat Liver",
+     "rarity": "Common"
+    },
+    {
+     "name": "Rat Tail",
+     "rarity": "Common"
+    },
+    {
+     "name": "Rotten Pumpkin",
+     "rarity": "Common"
+    },
+    {
+     "name": "Barb's Glasses",
+     "rarity": "Uncommon"
+    },
+    {
+     "name": "Mews' Guts",
+     "rarity": "Uncommon"
+    },
+    {
+     "name": "Rotten Green Tripe",
+     "rarity": "Uncommon"
+    },
+    {
+     "name": "Sticky Lining",
+     "rarity": "Uncommon"
+    },
+    {
+     "name": "Viscous Webbing",
+     "rarity": "Uncommon"
+    },
+    {
+     "name": "Brass Case Lighter",
+     "rarity": "Rare"
+    },
+    {
+     "name": "Deer Lung",
+     "rarity": "Rare"
+    },
+    {
+     "name": "Eleven's Soda",
+     "rarity": "Rare"
+    },
+    {
+     "name": "Thorny Vines",
+     "rarity": "Rare"
+    },
+    {
+     "name": "Violet Waxcap",
+     "rarity": "Rare"
+    },
+    {
+     "name": "Lifeguard Whistle",
+     "rarity": "Very Rare"
+    },
+    {
+     "name": "Unknown Egg",
+     "rarity": "Very Rare"
+    },
+    {
+     "name": "Upside Down Resin",
+     "rarity": "Very Rare"
+    },
+    {
+     "name": "Vermilion Webcap",
+     "rarity": "Very Rare"
+    },
+    {
+     "name": "Leprose Lichen",
+     "rarity": "Visceral"
+    },
+    {
+     "name": "Red Moss",
+     "rarity": "Visceral"
+    }
+   ]
+  },
+  {
+   "id": "oni",
+   "name": "Oni",
+   "real_name": "Kazan Yamaoka",
+   "perks": [
+    "Zanshin Tactics",
+    "Blood Echo",
+    "Nemesis"
+   ],
+   "addons": [
+    {
+     "name": "Blackened Toenail",
+     "rarity": "Common"
+    },
+    {
+     "name": "Cracked Sakazuki",
+     "rarity": "Common"
+    },
+    {
+     "name": "Paper Lantern",
+     "rarity": "Common"
+    },
+    {
+     "name": "Rotting Rope",
+     "rarity": "Common"
+    },
+    {
+     "name": "Bloody Sash",
+     "rarity": "Uncommon"
+    },
+    {
+     "name": "Child's Wooden Sword",
+     "rarity": "Uncommon"
+    },
+    {
+     "name": "Chipped Saihai",
+     "rarity": "Uncommon"
+    },
+    {
+     "name": "Ink Lion",
+     "rarity": "Uncommon"
+    },
+    {
+     "name": "Polished Maedate",
+     "rarity": "Uncommon"
+    },
+    {
+     "name": "Kanai-Anzen Talisman",
+     "rarity": "Rare"
+    },
+    {
+     "name": "Scalped Topknot",
+     "rarity": "Rare"
+    },
+    {
+     "name": "Shattered Wakizashi",
+     "rarity": "Rare"
+    },
+    {
+     "name": "Wooden Oni Mask",
+     "rarity": "Rare"
+    },
+    {
+     "name": "Yamaoka Sashimono",
+     "rarity": "Rare"
+    },
+    {
+     "name": "Akito's Crutch",
+     "rarity": "Very Rare"
+    },
+    {
+     "name": "Lion Fang",
+     "rarity": "Very Rare"
+    },
+    {
+     "name": "Splintered Hull",
+     "rarity": "Very Rare"
+    },
+    {
+     "name": "Tear-Soaked Tenugui",
+     "rarity": "Very Rare"
+    },
+    {
+     "name": "Iridescent Family Crest",
+     "rarity": "Visceral"
+    },
+    {
+     "name": "Renjiro's Bloody Glove",
+     "rarity": "Visceral"
+    }
+   ]
+  },
+  {
+   "id": "deathslinger",
+   "name": "Deathslinger",
+   "real_name": "Caleb Quinn",
+   "perks": [
+    "Gearhead",
+    "Dead Man's Switch",
+    "Hex: Retribution"
+   ],
+   "addons": [
+    {
+     "name": "Modified Ammo Belt",
+     "rarity": "Common"
+    },
+    {
+     "name": "Rickety Chain",
+     "rarity": "Common"
+    },
+    {
+     "name": "Snake Oil",
+     "rarity": "Common"
+    },
+    {
+     "name": "Spit Polish Rag",
+     "rarity": "Common"
+    },
+    {
+     "name": "Chewing Tobacco",
+     "rarity": "Uncommon"
+    },
+    {
+     "name": "Jaw Smasher",
+     "rarity": "Uncommon"
+    },
+    {
+     "name": "Marshal's Badge",
+     "rarity": "Uncommon"
+    },
+    {
+     "name": "Poison Oak Leaves",
+     "rarity": "Uncommon"
+    },
+    {
+     "name": "Rusted Spike",
+     "rarity": "Uncommon"
+    },
+    {
+     "name": "Bayshore's Gold Tooth",
+     "rarity": "Rare"
+    },
+    {
+     "name": "Honey Locust Thorn",
+     "rarity": "Rare"
+    },
+    {
+     "name": "Tin Oil Can",
+     "rarity": "Rare"
+    },
+    {
+     "name": "Wanted Poster",
+     "rarity": "Rare"
+    },
+    {
+     "name": "Warden's Keys",
+     "rarity": "Rare"
+    },
+    {
+     "name": "Barbed Wire",
+     "rarity": "Very Rare"
+    },
+    {
+     "name": "Bayshore's Cigar",
+     "rarity": "Very Rare"
+    },
+    {
+     "name": "Gold Creek Whiskey",
+     "rarity": "Very Rare"
+    },
+    {
+     "name": "Prison Chain",
+     "rarity": "Very Rare"
+    },
+    {
+     "name": "Hellshire Iron",
+     "rarity": "Visceral"
+    },
+    {
+     "name": "Iridescent Coin",
+     "rarity": "Visceral"
+    }
+   ]
+  },
+  {
+   "id": "executioner",
+   "name": "Executioner",
+   "real_name": "Pyramid Head",
+   "perks": [
+    "Forced Penance",
+    "Trail of Torment",
+    "Deathbound"
+   ],
+   "addons": [
+    {
+     "name": "Black Strap",
+     "rarity": "Common"
+    },
+    {
+     "name": "Copper Ring",
+     "rarity": "Common"
+    },
+    {
+     "name": "Dead Butterfly",
+     "rarity": "Common"
+    },
+    {
+     "name": "Lead Ring",
+     "rarity": "Common"
+    },
+    {
+     "name": "Cinderella Music Box",
+     "rarity": "Uncommon"
+    },
+    {
+     "name": "Forgotten Videotape",
+     "rarity": "Uncommon"
+    },
+    {
+     "name": "Leopard-Print Fabric",
+     "rarity": "Uncommon"
+    },
+    {
+     "name": "Spearhead",
+     "rarity": "Uncommon"
+    },
+    {
+     "name": "Wax Doll",
+     "rarity": "Uncommon"
+    },
+    {
+     "name": "Burning Man Painting",
+     "rarity": "Rare"
+    },
+    {
+     "name": "Mannequin Foot",
+     "rarity": "Rare"
+    },
+    {
+     "name": "Misty Day, Remains of Judgement",
+     "rarity": "Rare"
+    },
+    {
+     "name": "Tablet of the Oppressor",
+     "rarity": "Rare"
+    },
+    {
+     "name": "Valtiel Sect Photograph",
+     "rarity": "Rare"
+    },
+    {
+     "name": "Crimson Ceremony Book",
+     "rarity": "Very Rare"
+    },
+    {
+     "name": "Lost Memories Book",
+     "rarity": "Very Rare"
+    },
+    {
+     "name": "Rust-Coloured Egg",
+     "rarity": "Very Rare"
+    },
+    {
+     "name": "Scarlet Egg",
+     "rarity": "Very Rare"
+    },
+    {
+     "name": "Iridescent Seal of Metatron",
+     "rarity": "Visceral"
+    },
+    {
+     "name": "Obsidian Goblet",
+     "rarity": "Visceral"
+    }
+   ]
+  },
+  {
+   "id": "blight",
+   "name": "Blight",
+   "real_name": "Talbot Grimes",
+   "perks": [
+    "Dragon's Grip",
+    "Hex: Blood Favour",
+    "Hex: Undying"
+   ],
+   "addons": [
+    {
+     "name": "Chipped Monocle",
+     "rarity": "Common"
+    },
+    {
+     "name": "Compound Seven",
+     "rarity": "Common"
+    },
+    {
+     "name": "Foxglove",
+     "rarity": "Common"
+    },
+    {
+     "name": "Placebo Tablet",
+     "rarity": "Common"
+    },
+    {
+     "name": "Blighted Rat",
+     "rarity": "Uncommon"
+    },
+    {
+     "name": "Canker Thorn",
+     "rarity": "Uncommon"
+    },
+    {
+     "name": "Plague Bile",
+     "rarity": "Uncommon"
+    },
+    {
+     "name": "Pustula Dust",
+     "rarity": "Uncommon"
+    },
+    {
+     "name": "Shredded Notes",
+     "rarity": "Uncommon"
+    },
+    {
+     "name": "Adrenaline Vial",
+     "rarity": "Rare"
+    },
+    {
+     "name": "Blighted Crow",
+     "rarity": "Rare"
+    },
+    {
+     "name": "Compound Twenty-One",
+     "rarity": "Rare"
+    },
+    {
+     "name": "Rose Tonic",
+     "rarity": "Rare"
+    },
+    {
+     "name": "Umbra Salts",
+     "rarity": "Rare"
+    },
+    {
+     "name": "Alchemist's Ring",
+     "rarity": "Very Rare"
+    },
+    {
+     "name": "Soul Chemical",
+     "rarity": "Very Rare"
+    },
+    {
+     "name": "Summoning Stone",
+     "rarity": "Very Rare"
+    },
+    {
+     "name": "Vigo's Journal",
+     "rarity": "Very Rare"
+    },
+    {
+     "name": "Compound Thirty-Three",
+     "rarity": "Visceral"
+    },
+    {
+     "name": "Iridescent Blight Tag",
+     "rarity": "Visceral"
+    }
+   ]
+  },
+  {
+   "id": "twins",
+   "name": "Twins",
+   "real_name": "Charlotte & Victor Deshayes",
+   "perks": [
+    "Hoarder",
+    "Oppression",
+    "Coup de Grâce"
+   ],
+   "addons": [
+    {
+     "name": "Cat Figurine",
+     "rarity": "Common"
+    },
+    {
+     "name": "Soured Milk",
+     "rarity": "Common"
+    },
+    {
+     "name": "Tiny Fingernail",
+     "rarity": "Common"
+    },
+    {
+     "name": "Toy Sword",
+     "rarity": "Common"
+    },
+    {
+     "name": "Baby Teeth",
+     "rarity": "Uncommon"
+    },
+    {
+     "name": "Bloody Black Hood",
+     "rarity": "Uncommon"
+    },
+    {
+     "name": "Cat's Eye",
+     "rarity": "Uncommon"
+    },
+    {
+     "name": "Ceremonial Candelabrum",
+     "rarity": "Uncommon"
+    },
+    {
+     "name": "Madeleine's Glove",
+     "rarity": "Uncommon"
+    },
+    {
+     "name": "Madeleine's Scarf",
+     "rarity": "Rare"
+    },
+    {
+     "name": "Rusted Needle",
+     "rarity": "Rare"
+    },
+    {
+     "name": "Sewer Sludge",
+     "rarity": "Rare"
+    },
+    {
+     "name": "Stale Biscuit",
+     "rarity": "Rare"
+    },
+    {
+     "name": "Weighty Rattle",
+     "rarity": "Rare"
+    },
+    {
+     "name": "Drop of Perfume",
+     "rarity": "Very Rare"
+    },
+    {
+     "name": "Forest Stew",
+     "rarity": "Very Rare"
+    },
+    {
+     "name": "Spinning Top",
+     "rarity": "Very Rare"
+    },
+    {
+     "name": "Victor's Soldier",
+     "rarity": "Very Rare"
+    },
+    {
+     "name": "Iridescent Pendant",
+     "rarity": "Visceral"
+    },
+    {
+     "name": "Silencing Cloth",
+     "rarity": "Visceral"
+    }
+   ]
+  },
+  {
+   "id": "trickster",
+   "name": "Trickster",
+   "real_name": "Hak Ji-woon",
+   "perks": [
+    "Starstruck",
+    "Hex: Crowd Control",
+    "No Way Out"
+   ],
+   "addons": [
+    {
+     "name": "Inferno Wires",
+     "rarity": "Common"
+    },
+    {
+     "name": "Killing Part Chords",
+     "rarity": "Common"
+    },
+    {
+     "name": "Memento Blades",
+     "rarity": "Common"
+    },
+    {
+     "name": "Trick Pouch",
+     "rarity": "Common"
+    },
+    {
+     "name": "Bloody Boa",
+     "rarity": "Uncommon"
+    },
+    {
+     "name": "Caged Heart Shoes",
+     "rarity": "Uncommon"
+    },
+    {
+     "name": "Ji-Woon's Autograph",
+     "rarity": "Uncommon"
+    },
+    {
+     "name": "Lucky Blade",
+     "rarity": "Uncommon"
+    },
+    {
+     "name": "Tequila Moonrock",
+     "rarity": "Uncommon"
+    },
+    {
+     "name": "Fizz-Spin Soda",
+     "rarity": "Rare"
+    },
+    {
+     "name": "Melodious Murder",
+     "rarity": "Rare"
+    },
+    {
+     "name": "On Target Single",
+     "rarity": "Rare"
+    },
+    {
+     "name": "Ripper Brace",
+     "rarity": "Rare"
+    },
+    {
+     "name": "Waiting For You Watch",
+     "rarity": "Rare"
+    },
+    {
+     "name": "Cut Thru U Single",
+     "rarity": "Very Rare"
+    },
+    {
+     "name": "Diamond Cufflinks",
+     "rarity": "Very Rare"
+    },
+    {
+     "name": "Edge of Revival Album",
+     "rarity": "Very Rare"
+    },
+    {
+     "name": "Trick Blades",
+     "rarity": "Very Rare"
+    },
+    {
+     "name": "Death Throes Compilation",
+     "rarity": "Visceral"
+    },
+    {
+     "name": "Iridescent Photocard",
+     "rarity": "Visceral"
+    }
+   ]
+  },
+  {
+   "id": "nemesis",
+   "name": "Nemesis",
+   "real_name": "Nemesis T-Type",
+   "perks": [
+    "Lethal Pursuer",
+    "Hysteria",
+    "Eruption"
+   ],
+   "addons": [
+    {
+     "name": "Brian's Intestine",
+     "rarity": "Common"
+    },
+    {
+     "name": "Damaged Syringe",
+     "rarity": "Common"
+    },
+    {
+     "name": "S.T.A.R.S. Field Combat Manual",
+     "rarity": "Common"
+    },
+    {
+     "name": "Visitor Wristband",
+     "rarity": "Common"
+    },
+    {
+     "name": "Admin Wristband",
+     "rarity": "Uncommon"
+    },
+    {
+     "name": "Adrenaline Injector",
+     "rarity": "Uncommon"
+    },
+    {
+     "name": "Marvin's Blood",
+     "rarity": "Uncommon"
+    },
+    {
+     "name": "Mikhail's Eye",
+     "rarity": "Uncommon"
+    },
+    {
+     "name": "Zombie Heart",
+     "rarity": "Uncommon"
+    },
+    {
+     "name": "Licker Tongue",
+     "rarity": "Rare"
+    },
+    {
+     "name": "Plant 43 Vines",
+     "rarity": "Rare"
+    },
+    {
+     "name": "Serotonin Injector",
+     "rarity": "Rare"
+    },
+    {
+     "name": "T-Virus Sample",
+     "rarity": "Rare"
+    },
+    {
+     "name": "Tyrant Gore",
+     "rarity": "Rare"
+    },
+    {
+     "name": "Broken Recovery Coin",
+     "rarity": "Very Rare"
+    },
+    {
+     "name": "Depleted Ink Ribbon",
+     "rarity": "Very Rare"
+    },
+    {
+     "name": "Jill's Sandwich",
+     "rarity": "Very Rare"
+    },
+    {
+     "name": "NE-a Parasite",
+     "rarity": "Very Rare"
+    },
+    {
+     "name": "Iridescent Umbrella Badge",
+     "rarity": "Visceral"
+    },
+    {
+     "name": "Shattered S.T.A.R.S. Badge",
+     "rarity": "Visceral"
+    }
+   ]
+  },
+  {
+   "id": "cenobite",
+   "name": "Cenobite",
+   "real_name": "Elliot Spencer",
+   "perks": [
+    "Deadlock",
+    "Hex: Plaything",
+    "Scourge Hook: Gift of Pain"
+   ],
+   "addons": [
+    {
+     "name": "Bent Nail",
+     "rarity": "Common"
+    },
+    {
+     "name": "Burning Candle",
+     "rarity": "Common"
+    },
+    {
+     "name": "Leather Strip",
+     "rarity": "Common"
+    },
+    {
+     "name": "Lively Crickets",
+     "rarity": "Common"
+    },
+    {
+     "name": "Flickering Television",
+     "rarity": "Uncommon"
+    },
+    {
+     "name": "Liquified Gore",
+     "rarity": "Uncommon"
+    },
+    {
+     "name": "Skewered Rat",
+     "rarity": "Uncommon"
+    },
+    {
+     "name": "Spoiled Meal",
+     "rarity": "Uncommon"
+    },
+    {
+     "name": "Wriggling Maggots",
+     "rarity": "Uncommon"
+    },
+    {
+     "name": "Frank's Heart",
+     "rarity": "Rare"
+    },
+    {
+     "name": "Larry's Blood",
+     "rarity": "Rare"
+    },
+    {
+     "name": "Larry's Remains",
+     "rarity": "Rare"
+    },
+    {
+     "name": "Slice of Frank",
+     "rarity": "Rare"
+    },
+    {
+     "name": "Torture Pillar",
+     "rarity": "Rare"
+    },
+    {
+     "name": "Chatterer's Tooth",
+     "rarity": "Very Rare"
+    },
+    {
+     "name": "Greasy Black Lens",
+     "rarity": "Very Rare"
+    },
+    {
+     "name": "Impaling Wire",
+     "rarity": "Very Rare"
+    },
+    {
+     "name": "Original Pain",
+     "rarity": "Very Rare"
+    },
+    {
+     "name": "Engineer's Fang",
+     "rarity": "Visceral"
+    },
+    {
+     "name": "Iridescent Lament Configuration",
+     "rarity": "Visceral"
+    }
+   ]
+  },
+  {
+   "id": "artist",
+   "name": "Artist",
+   "real_name": "Carmina Mora",
+   "perks": [
+    "Grim Embrace",
+    "Scourge Hook: Pain Resonance",
+    "Hex: Pentimento"
+   ],
+   "addons": [
+    {
+     "name": "Choclo Corn",
+     "rarity": "Common"
+    },
+    {
+     "name": "Oil Paints",
+     "rarity": "Common"
+    },
+    {
+     "name": "Thick Tar",
+     "rarity": "Common"
+    },
+    {
+     "name": "Vibrant Obituary",
+     "rarity": "Common"
+    },
+    {
+     "name": "Automatic Drawing",
+     "rarity": "Uncommon"
+    },
+    {
+     "name": "Festering Carrion",
+     "rarity": "Uncommon"
+    },
+    {
+     "name": "Still Life Crow",
+     "rarity": "Uncommon"
+    },
+    {
+     "name": "Untitled Agony",
+     "rarity": "Uncommon"
+    },
+    {
+     "name": "Velvet Fabric",
+     "rarity": "Uncommon"
+    },
+    {
+     "name": "Charcoal Stick",
+     "rarity": "Rare"
+    },
+    {
+     "name": "Darkest Ink",
+     "rarity": "Rare"
+    },
+    {
+     "name": "O Grief, O Lover",
+     "rarity": "Rare"
+    },
+    {
+     "name": "Silver Bell",
+     "rarity": "Rare"
+    },
+    {
+     "name": "Thorny Nest",
+     "rarity": "Rare"
+    },
+    {
+     "name": "Ink Egg",
+     "rarity": "Very Rare"
+    },
+    {
+     "name": "Matias' Baby Shoes",
+     "rarity": "Very Rare"
+    },
+    {
+     "name": "Severed Hands",
+     "rarity": "Very Rare"
+    },
+    {
+     "name": "Severed Tongue",
+     "rarity": "Very Rare"
+    },
+    {
+     "name": "Garden of Rot",
+     "rarity": "Visceral"
+    },
+    {
+     "name": "Iridescent Feather",
+     "rarity": "Visceral"
+    }
+   ]
+  },
+  {
+   "id": "onryo",
+   "name": "Onryō",
+   "real_name": "Sadako Yamamura",
+   "perks": [
+    "Scourge Hook: Floods of Rage",
+    "Call of Brine",
+    "Merciless Storm"
+   ],
+   "addons": [
+    {
+     "name": "Cabin Sign",
+     "rarity": "Common"
+    },
+    {
+     "name": "Mother's Mirror",
+     "rarity": "Common"
+    },
+    {
+     "name": "Old Newspaper",
+     "rarity": "Common"
+    },
+    {
+     "name": "Videotape Copy",
+     "rarity": "Common"
+    },
+    {
+     "name": "Clump of Hair",
+     "rarity": "Uncommon"
+    },
+    {
+     "name": "Reiko's Watch",
+     "rarity": "Uncommon"
+    },
+    {
+     "name": "Sea-Soaked Cloth",
+     "rarity": "Uncommon"
+    },
+    {
+     "name": "Well Stone",
+     "rarity": "Uncommon"
+    },
+    {
+     "name": "Yoichi's Fishing Net",
+     "rarity": "Uncommon"
+    },
+    {
+     "name": "Bloody Fingernails",
+     "rarity": "Rare"
+    },
+    {
+     "name": "Mother's Comb",
+     "rarity": "Rare"
+    },
+    {
+     "name": "Rickety Pinwheel",
+     "rarity": "Rare"
+    },
+    {
+     "name": "Ring Drawing",
+     "rarity": "Rare"
+    },
+    {
+     "name": "Well Water",
+     "rarity": "Rare"
+    },
+    {
+     "name": "Distorted Photo",
+     "rarity": "Very Rare"
+    },
+    {
+     "name": "Tape Editing Deck",
+     "rarity": "Very Rare"
+    },
+    {
+     "name": "Telephone",
+     "rarity": "Very Rare"
+    },
+    {
+     "name": "VCR",
+     "rarity": "Very Rare"
+    },
+    {
+     "name": "Iridescent Videotape",
+     "rarity": "Visceral"
+    },
+    {
+     "name": "Remote Control",
+     "rarity": "Visceral"
+    }
+   ]
+  },
+  {
+   "id": "dredge",
+   "name": "Dredge",
+   "real_name": "",
+   "perks": [
+    "Dissolution",
+    "Darkness Revealed",
+    "Septic Touch"
+   ],
+   "addons": [
+    {
+     "name": "Caffeine Tablets",
+     "rarity": "Common"
+    },
+    {
+     "name": "Follower's Cowl",
+     "rarity": "Common"
+    },
+    {
+     "name": "Mortar and Pestle",
+     "rarity": "Common"
+    },
+    {
+     "name": "Wooden Plank",
+     "rarity": "Common"
+    },
+    {
+     "name": "Air Freshener",
+     "rarity": "Uncommon"
+    },
+    {
+     "name": "Burnt Letters",
+     "rarity": "Uncommon"
+    },
+    {
+     "name": "Fallen Shingle",
+     "rarity": "Uncommon"
+    },
+    {
+     "name": "Haddie's Calendar",
+     "rarity": "Uncommon"
+    },
+    {
+     "name": "Malthinker's Skull",
+     "rarity": "Uncommon"
+    },
+    {
+     "name": "Broken Doll",
+     "rarity": "Rare"
+    },
+    {
+     "name": "Destroyed Pillow",
+     "rarity": "Rare"
+    },
+    {
+     "name": "Ottomarian Writing",
+     "rarity": "Rare"
+    },
+    {
+     "name": "War Helmet",
+     "rarity": "Rare"
+    },
+    {
+     "name": "Worry Stone",
+     "rarity": "Rare"
+    },
+    {
+     "name": "Boat Key",
+     "rarity": "Very Rare"
+    },
+    {
+     "name": "Field Recorder",
+     "rarity": "Very Rare"
+    },
+    {
+     "name": "Lavalier Microphone",
+     "rarity": "Very Rare"
+    },
+    {
+     "name": "Tilling Blade",
+     "rarity": "Very Rare"
+    },
+    {
+     "name": "Iridescent Wooden Plank",
+     "rarity": "Visceral"
+    },
+    {
+     "name": "Sacrificial Knife",
+     "rarity": "Visceral"
+    }
+   ]
+  },
+  {
+   "id": "mastermind",
+   "name": "Mastermind",
+   "real_name": "Albert Wesker",
+   "perks": [
+    "Superior Anatomy",
+    "Awakened Awareness",
+    "Terminus"
+   ],
+   "addons": [
+    {
+     "name": "Jewel Beetle",
+     "rarity": "Common"
+    },
+    {
+     "name": "R.P.D. Shoulder Walkie",
+     "rarity": "Common"
+    },
+    {
+     "name": "Unicorn Medallion",
+     "rarity": "Common"
+    },
+    {
+     "name": "Uroboros Tendril",
+     "rarity": "Common"
+    },
+    {
+     "name": "Bullhorn",
+     "rarity": "Uncommon"
+    },
+    {
+     "name": "Chalice (Gold)",
+     "rarity": "Uncommon"
+    },
+    {
+     "name": "Leather Gloves",
+     "rarity": "Uncommon"
+    },
+    {
+     "name": "Lion Medallion",
+     "rarity": "Uncommon"
+    },
+    {
+     "name": "Loose Crank",
+     "rarity": "Uncommon"
+    },
+    {
+     "name": "Egg (Gold)",
+     "rarity": "Rare"
+    },
+    {
+     "name": "Maiden Medallion",
+     "rarity": "Rare"
+    },
+    {
+     "name": "Portable Safe",
+     "rarity": "Rare"
+    },
+    {
+     "name": "Red Herb",
+     "rarity": "Rare"
+    },
+    {
+     "name": "Video Conference Device",
+     "rarity": "Rare"
+    },
+    {
+     "name": "Dark Sunglasses",
+     "rarity": "Very Rare"
+    },
+    {
+     "name": "Green Herb",
+     "rarity": "Very Rare"
+    },
+    {
+     "name": "Helicopter Stick",
+     "rarity": "Very Rare"
+    },
+    {
+     "name": "Uroboros Virus",
+     "rarity": "Very Rare"
+    },
+    {
+     "name": "Iridescent Uroboros Vial",
+     "rarity": "Visceral"
+    },
+    {
+     "name": "Lab Photo",
+     "rarity": "Visceral"
+    }
+   ]
+  },
+  {
+   "id": "knight",
+   "name": "Knight",
+   "real_name": "Tarhos Kovács",
+   "perks": [
+    "Nowhere to Hide",
+    "Hex: Face the Darkness",
+    "Hubris"
+   ],
+   "addons": [
+    {
+     "name": "Gritty Lump",
+     "rarity": "Common"
+    },
+    {
+     "name": "Map of the Realm",
+     "rarity": "Common"
+    },
+    {
+     "name": "Pillaged Mead",
+     "rarity": "Common"
+    },
+    {
+     "name": "Tattered Tabard",
+     "rarity": "Common"
+    },
+    {
+     "name": "Battle Axe Head",
+     "rarity": "Uncommon"
+    },
+    {
+     "name": "Call to Arms",
+     "rarity": "Uncommon"
+    },
+    {
+     "name": "Cold Steel Manacles",
+     "rarity": "Uncommon"
+    },
+    {
+     "name": "Dried Horsemeat",
+     "rarity": "Uncommon"
+    },
+    {
+     "name": "Treated Blade",
+     "rarity": "Uncommon"
+    },
+    {
+     "name": "Broken Hilt",
+     "rarity": "Rare"
+    },
+    {
+     "name": "Grim Iron Mask",
+     "rarity": "Rare"
+    },
+    {
+     "name": "Ironworker's Tongs",
+     "rarity": "Rare"
+    },
+    {
+     "name": "Sharpened Mount",
+     "rarity": "Rare"
+    },
+    {
+     "name": "Town Watch's Torch",
+     "rarity": "Rare"
+    },
+    {
+     "name": "Blacksmith's Hammer",
+     "rarity": "Very Rare"
+    },
+    {
+     "name": "Flint and Steel",
+     "rarity": "Very Rare"
+    },
+    {
+     "name": "Healing Poultice",
+     "rarity": "Very Rare"
+    },
+    {
+     "name": "Jailer's Chimes",
+     "rarity": "Very Rare"
+    },
+    {
+     "name": "Iridescent Company Banner",
+     "rarity": "Visceral"
+    },
+    {
+     "name": "Knight's Contract",
+     "rarity": "Visceral"
+    }
+   ]
+  },
+  {
+   "id": "skull_merchant",
+   "name": "Skull Merchant",
+   "real_name": "Adriana Imai",
+   "perks": [
+    "THWACK!",
+    "Leverage",
+    "Game Afoot"
+   ],
+   "addons": [
+    {
+     "name": "Adi Valente Issue 1",
+     "rarity": "Common"
+    },
+    {
+     "name": "High-Current Upgrade",
+     "rarity": "Common"
+    },
+    {
+     "name": "High-Power Floodlight",
+     "rarity": "Common"
+    },
+    {
+     "name": "Ultrasonic Speaker",
+     "rarity": "Common"
+    },
+    {
+     "name": "Adaptive Lighting",
+     "rarity": "Uncommon"
+    },
+    {
+     "name": "Low-Power Mode",
+     "rarity": "Uncommon"
+    },
+    {
+     "name": "Shotgun Speakers",
+     "rarity": "Uncommon"
+    },
+    {
+     "name": "Stereo Remote Mic",
+     "rarity": "Uncommon"
+    },
+    {
+     "name": "Supercharge",
+     "rarity": "Uncommon"
+    },
+    {
+     "name": "Brown Noise Generator",
+     "rarity": "Rare"
+    },
+    {
+     "name": "Infrared Upgrade",
+     "rarity": "Rare"
+    },
+    {
+     "name": "Loose Screw",
+     "rarity": "Rare"
+    },
+    {
+     "name": "Powdered Glass",
+     "rarity": "Rare"
+    },
+    {
+     "name": "Vital Targeting Processor",
+     "rarity": "Rare"
+    },
+    {
+     "name": "Advanced Movement Prediction",
+     "rarity": "Very Rare"
+    },
+    {
+     "name": "Geographical Readout",
+     "rarity": "Very Rare"
+    },
+    {
+     "name": "Prototype Rotor",
+     "rarity": "Very Rare"
+    },
+    {
+     "name": "Randomised Strobes",
+     "rarity": "Very Rare"
+    },
+    {
+     "name": "Expired Batteries",
+     "rarity": "Visceral"
+    },
+    {
+     "name": "Iridescent Unpublished Manuscript",
+     "rarity": "Visceral"
+    }
+   ]
+  },
+  {
+   "id": "singularity",
+   "name": "Singularity",
+   "real_name": "HUX-A7-13",
+   "perks": [
+    "Genetic Limits",
+    "Forced Hesitation",
+    "Machine Learning"
+   ],
+   "addons": [
+    {
+     "name": "Broken Security Key",
+     "rarity": "Common"
+    },
+    {
+     "name": "Diagnostic Tool (Repair)",
+     "rarity": "Common"
+    },
+    {
+     "name": "Heavy Water",
+     "rarity": "Common"
+    },
+    {
+     "name": "Nutritional Slurry",
+     "rarity": "Common"
+    },
+    {
+     "name": "Android Arm",
+     "rarity": "Uncommon"
+    },
+    {
+     "name": "Cremated Remains",
+     "rarity": "Uncommon"
+    },
+    {
+     "name": "Cryo Gel",
+     "rarity": "Uncommon"
+    },
+    {
+     "name": "Kid's Ball Glove",
+     "rarity": "Uncommon"
+    },
+    {
+     "name": "Ultrasonic Sensor",
+     "rarity": "Uncommon"
+    },
+    {
+     "name": "Hologram Generator",
+     "rarity": "Rare"
+    },
+    {
+     "name": "Hyperawareness Spray",
+     "rarity": "Rare"
+    },
+    {
+     "name": "Live Wires",
+     "rarity": "Rare"
+    },
+    {
+     "name": "Nanomachine Gel",
+     "rarity": "Rare"
+    },
+    {
+     "name": "Spent Oxygen Tank",
+     "rarity": "Rare"
+    },
+    {
+     "name": "Crew Manifest",
+     "rarity": "Very Rare"
+    },
+    {
+     "name": "Diagnostic Tool (Construction)",
+     "rarity": "Very Rare"
+    },
+    {
+     "name": "Foreign Plant Fibres",
+     "rarity": "Very Rare"
+    },
+    {
+     "name": "Soma Family Photo",
+     "rarity": "Very Rare"
+    },
+    {
+     "name": "Denied Requisition Form",
+     "rarity": "Visceral"
+    },
+    {
+     "name": "Iridescent Crystal Shard",
+     "rarity": "Visceral"
+    }
+   ]
+  },
+  {
+   "id": "xenomorph",
+   "name": "Xenomorph",
+   "real_name": "",
+   "perks": [
+    "Rapid Brutality",
+    "Alien Instinct",
+    "Ultimate Weapon"
+   ],
+   "addons": [
+    {
+     "name": "Cereal Rations",
+     "rarity": "Common"
+    },
+    {
+     "name": "Drinking Bird",
+     "rarity": "Common"
+    },
+    {
+     "name": "Ovomorph",
+     "rarity": "Common"
+    },
+    {
+     "name": "Ripley's Watch",
+     "rarity": "Common"
+    },
+    {
+     "name": "Ash's Innards",
+     "rarity": "Uncommon"
+    },
+    {
+     "name": "Brett's Cap",
+     "rarity": "Uncommon"
+    },
+    {
+     "name": "Crew Headset",
+     "rarity": "Uncommon"
+    },
+    {
+     "name": "Lambert's Star Map",
+     "rarity": "Uncommon"
+    },
+    {
+     "name": "Light Wand",
+     "rarity": "Uncommon"
+    },
+    {
+     "name": "Emergency Helmet",
+     "rarity": "Rare"
+    },
+    {
+     "name": "Kane's Helmet",
+     "rarity": "Rare"
+    },
+    {
+     "name": "Moulted Skin",
+     "rarity": "Rare"
+    },
+    {
+     "name": "Multipurpose Hatchet",
+     "rarity": "Rare"
+    },
+    {
+     "name": "Parker's Headband",
+     "rarity": "Rare"
+    },
+    {
+     "name": "Cat Carrier",
+     "rarity": "Very Rare"
+    },
+    {
+     "name": "Harpoon Gun",
+     "rarity": "Very Rare"
+    },
+    {
+     "name": "Self-Destruct Bolt",
+     "rarity": "Very Rare"
+    },
+    {
+     "name": "Semiotic Keyboard",
+     "rarity": "Very Rare"
+    },
+    {
+     "name": "Acidic Blood",
+     "rarity": "Visceral"
+    },
+    {
+     "name": "Improvised Cattle Prod",
+     "rarity": "Visceral"
+    }
+   ]
+  },
+  {
+   "id": "good_guy",
+   "name": "Good Guy",
+   "real_name": "Charles Lee Ray",
+   "perks": [
+    "Hex: Two Can Play",
+    "Friends 'til the End",
+    "Batteries Included"
+   ],
+   "addons": [
+    {
+     "name": "Doll Eyes",
+     "rarity": "Common"
+    },
+    {
+     "name": "Good Guy Box",
+     "rarity": "Common"
+    },
+    {
+     "name": "Strobing Light",
+     "rarity": "Common"
+    },
+    {
+     "name": "Tiny Scalpel",
+     "rarity": "Common"
+    },
+    {
+     "name": "Automatic Screwdriver",
+     "rarity": "Uncommon"
+    },
+    {
+     "name": "Electric Carving Knife",
+     "rarity": "Uncommon"
+    },
+    {
+     "name": "Hair Spray & Candle",
+     "rarity": "Uncommon"
+    },
+    {
+     "name": "Jump Rope",
+     "rarity": "Uncommon"
+    },
+    {
+     "name": "Power Drill",
+     "rarity": "Uncommon"
+    },
+    {
+     "name": "Portable TV",
+     "rarity": "Rare"
+    },
+    {
+     "name": "Rat Poison",
+     "rarity": "Rare"
+    },
+    {
+     "name": "Running Shoes",
+     "rarity": "Rare"
+    },
+    {
+     "name": "Silk Pillow",
+     "rarity": "Rare"
+    },
+    {
+     "name": "Yardstick",
+     "rarity": "Rare"
+    },
+    {
+     "name": "Mirror Shards",
+     "rarity": "Very Rare"
+    },
+    {
+     "name": "Pile of Nails",
+     "rarity": "Very Rare"
+    },
+    {
+     "name": "Plastic Bag",
+     "rarity": "Very Rare"
+    },
+    {
+     "name": "Straight Razor",
+     "rarity": "Very Rare"
+    },
+    {
+     "name": "Hard Hat",
+     "rarity": "Visceral"
+    },
+    {
+     "name": "Iridescent Amulet",
+     "rarity": "Visceral"
+    }
+   ]
+  },
+  {
+   "id": "unknown",
+   "name": "Unknown",
+   "real_name": "",
+   "perks": [
+    "Unbound",
+    "Unforeseen",
+    "Undone"
+   ],
+   "addons": [
+    {
+     "name": "Blurry Photo",
+     "rarity": "Common"
+    },
+    {
+     "name": "Punctured Eyeball",
+     "rarity": "Common"
+    },
+    {
+     "name": "Rabbit's Foot",
+     "rarity": "Common"
+    },
+    {
+     "name": "Sketch Attempt",
+     "rarity": "Common"
+    },
+    {
+     "name": "Device of Undisclosed Origin",
+     "rarity": "Uncommon"
+    },
+    {
+     "name": "Last Known Recording",
+     "rarity": "Uncommon"
+    },
+    {
+     "name": "Notebook of Theories",
+     "rarity": "Uncommon"
+    },
+    {
+     "name": "Slashed Backpack",
+     "rarity": "Uncommon"
+    },
+    {
+     "name": "Victim's Map",
+     "rarity": "Uncommon"
+    },
+    {
+     "name": "B-Movie Poster",
+     "rarity": "Rare"
+    },
+    {
+     "name": "Footprint Cast",
+     "rarity": "Rare"
+    },
+    {
+     "name": "Front-Page Article",
+     "rarity": "Rare"
+    },
+    {
+     "name": "Hypnotist's Watch",
+     "rarity": "Rare"
+    },
+    {
+     "name": "Vanishing Box",
+     "rarity": "Rare"
+    },
+    {
+     "name": "Discarded Milk Carton",
+     "rarity": "Very Rare"
+    },
+    {
+     "name": "Homemade Mask",
+     "rarity": "Very Rare"
+    },
+    {
+     "name": "Obscure Game Cartridge",
+     "rarity": "Very Rare"
+    },
+    {
+     "name": "Serum Vial",
+     "rarity": "Very Rare"
+    },
+    {
+     "name": "Captured by the Dark",
+     "rarity": "Visceral"
+    },
+    {
+     "name": "Iridescent OSS Report",
+     "rarity": "Visceral"
+    }
+   ]
+  },
+  {
+   "id": "lich",
+   "name": "Lich",
+   "real_name": "Vecna",
+   "perks": [
+    "Weave Attunement",
+    "Languid Touch",
+    "Dark Arrogance"
+   ],
+   "addons": [
+    {
+     "name": "Crystal Ball",
+     "rarity": "Common"
+    },
+    {
+     "name": "Raven's Feather",
+     "rarity": "Common"
+    },
+    {
+     "name": "Tattered Headband",
+     "rarity": "Common"
+    },
+    {
+     "name": "Trickster's Glove",
+     "rarity": "Common"
+    },
+    {
+     "name": "Glass Eye",
+     "rarity": "Uncommon"
+    },
+    {
+     "name": "Lantern of Revealing",
+     "rarity": "Uncommon"
+    },
+    {
+     "name": "Potion of Speed",
+     "rarity": "Uncommon"
+    },
+    {
+     "name": "Ring of Spell Storing",
+     "rarity": "Uncommon"
+    },
+    {
+     "name": "Ring of Telekinesis",
+     "rarity": "Uncommon"
+    },
+    {
+     "name": "Boots of Speed",
+     "rarity": "Rare"
+    },
+    {
+     "name": "Cloak of Elvenkind",
+     "rarity": "Rare"
+    },
+    {
+     "name": "Ornate Horn",
+     "rarity": "Rare"
+    },
+    {
+     "name": "Pearl of Power",
+     "rarity": "Rare"
+    },
+    {
+     "name": "Staff of Withering",
+     "rarity": "Rare"
+    },
+    {
+     "name": "Bag of Holding",
+     "rarity": "Very Rare"
+    },
+    {
+     "name": "Cloak of Invisibility",
+     "rarity": "Very Rare"
+    },
+    {
+     "name": "Dragontooth Dagger",
+     "rarity": "Very Rare"
+    },
+    {
+     "name": "Robe of Eyes",
+     "rarity": "Very Rare"
+    },
+    {
+     "name": "Iridescent Book of Vile Darkness",
+     "rarity": "Visceral"
+    },
+    {
+     "name": "Vorpal Sword",
+     "rarity": "Visceral"
+    }
+   ]
+  },
+  {
+   "id": "dark_lord",
+   "name": "Dark Lord",
+   "real_name": "Dracula",
+   "perks": [
+    "Hex: Wretched Fate",
+    "Human Greed",
+    "Dominance"
+   ],
+   "addons": [
+    {
+     "name": "Cerberus Talon",
+     "rarity": "Common"
+    },
+    {
+     "name": "Clock Tower Gear",
+     "rarity": "Common"
+    },
+    {
+     "name": "Ruby Circlet",
+     "rarity": "Common"
+    },
+    {
+     "name": "Traveller's Hat",
+     "rarity": "Common"
+    },
+    {
+     "name": "Blood-Filled Goblet",
+     "rarity": "Uncommon"
+    },
+    {
+     "name": "Magical Ticket",
+     "rarity": "Uncommon"
+    },
+    {
+     "name": "Moonstone Necklace",
+     "rarity": "Uncommon"
+    },
+    {
+     "name": "White Wolf Medallion",
+     "rarity": "Uncommon"
+    },
+    {
+     "name": "Winged Boots",
+     "rarity": "Uncommon"
+    },
+    {
+     "name": "Force of Echo",
+     "rarity": "Rare"
+    },
+    {
+     "name": "Killer Doll",
+     "rarity": "Rare"
+    },
+    {
+     "name": "Pocket Watch",
+     "rarity": "Rare"
+    },
+    {
+     "name": "Sunglasses",
+     "rarity": "Rare"
+    },
+    {
+     "name": "Sylph Feather",
+     "rarity": "Rare"
+    },
+    {
+     "name": "Cube of Zoe",
+     "rarity": "Very Rare"
+    },
+    {
+     "name": "Lapis Lazuli",
+     "rarity": "Very Rare"
+    },
+    {
+     "name": "Medusa's Hair",
+     "rarity": "Very Rare"
+    },
+    {
+     "name": "Warg's Fang",
+     "rarity": "Very Rare"
+    },
+    {
+     "name": "Alucard's Shield",
+     "rarity": "Visceral"
+    },
+    {
+     "name": "Iridescent Ring of Vlad",
+     "rarity": "Visceral"
+    }
+   ]
+  },
+  {
+   "id": "houndmaster",
+   "name": "Houndmaster",
+   "real_name": "Portia Maye",
+   "perks": [
+    "All-Shaking Thunder",
+    "Scourge Hook: Jagged Compass",
+    "No Quarter"
+   ],
+   "addons": [
+    {
+     "name": "Creature's Bone",
+     "rarity": "Common"
+    },
+    {
+     "name": "Sticky Pitch",
+     "rarity": "Common"
+    },
+    {
+     "name": "Trainer's Book",
+     "rarity": "Common"
+    },
+    {
+     "name": "Young Coconut",
+     "rarity": "Common"
+    },
+    {
+     "name": "Barley Meal",
+     "rarity": "Uncommon"
+    },
+    {
+     "name": "Belaying Pins",
+     "rarity": "Uncommon"
+    },
+    {
+     "name": "Knotted Rope",
+     "rarity": "Uncommon"
+    },
+    {
+     "name": "Smoked Snapper",
+     "rarity": "Uncommon"
+    },
+    {
+     "name": "Spyglass",
+     "rarity": "Uncommon"
+    },
+    {
+     "name": "Fatty Meat",
+     "rarity": "Rare"
+    },
+    {
+     "name": "Spiked Collar",
+     "rarity": "Rare"
+    },
+    {
+     "name": "Training Bell",
+     "rarity": "Rare"
+    },
+    {
+     "name": "Unfinished Map",
+     "rarity": "Rare"
+    },
+    {
+     "name": "Waterskin",
+     "rarity": "Rare"
+    },
+    {
+     "name": "Gunpowder Tin",
+     "rarity": "Very Rare"
+    },
+    {
+     "name": "Leather Harness",
+     "rarity": "Very Rare"
+    },
+    {
+     "name": "Marlinspike",
+     "rarity": "Very Rare"
+    },
+    {
+     "name": "Ship Figurehead",
+     "rarity": "Very Rare"
+    },
+    {
+     "name": "Iridescent Wheel Handle",
+     "rarity": "Visceral"
+    },
+    {
+     "name": "Torn Novel",
+     "rarity": "Visceral"
+    }
+   ]
+  },
+  {
+   "id": "ghoul",
+   "name": "Ghoul",
+   "real_name": "Ken Kaneki",
+   "perks": [
+    "Hex: Nothing but Misery",
+    "Forever Entwined",
+    "None Are Free"
+   ],
+   "addons": [
+    {
+     "name": "Anteiku Apron",
+     "rarity": "Common"
+    },
+    {
+     "name": "Kaneki's Wallet",
+     "rarity": "Common"
+    },
+    {
+     "name": "Taiyaki",
+     "rarity": "Common"
+    },
+    {
+     "name": "The Black Goat's Egg",
+     "rarity": "Common"
+    },
+    {
+     "name": "Blood-Stained Handkerchief",
+     "rarity": "Uncommon"
+    },
+    {
+     "name": "Broken Chain",
+     "rarity": "Uncommon"
+    },
+    {
+     "name": "Hide's Headphones",
+     "rarity": "Uncommon"
+    },
+    {
+     "name": "Hinami's Umbrella",
+     "rarity": "Uncommon"
+    },
+    {
+     "name": "Kaneki's Satchel",
+     "rarity": "Uncommon"
+    },
+    {
+     "name": "Amon's Necktie",
+     "rarity": "Rare"
+    },
+    {
+     "name": "Aogiri Tree Robe",
+     "rarity": "Rare"
+    },
+    {
+     "name": "Mado's Glove",
+     "rarity": "Rare"
+    },
+    {
+     "name": "Red Spider Lily",
+     "rarity": "Rare"
+    },
+    {
+     "name": "Rize's Glasses",
+     "rarity": "Rare"
+    },
+    {
+     "name": "CCG ID Card",
+     "rarity": "Very Rare"
+    },
+    {
+     "name": "Fresh Coffee",
+     "rarity": "Very Rare"
+    },
+    {
+     "name": "Red-Headed Centipede",
+     "rarity": "Very Rare"
+    },
+    {
+     "name": "Torture Apparatus",
+     "rarity": "Very Rare"
+    },
+    {
+     "name": "Iridescent Eye Patch",
+     "rarity": "Visceral"
+    },
+    {
+     "name": "Yamori's Mask",
+     "rarity": "Visceral"
+    }
+   ]
+  },
+  {
+   "id": "animatronic",
+   "name": "Animatronic",
+   "real_name": "William Afton",
+   "perks": [
+    "Help Wanted",
+    "Phantom Fear",
+    "Haywire"
+   ],
+   "addons": [
+    {
+     "name": "Greasy Paper Plate",
+     "rarity": "Common"
+    },
+    {
+     "name": "Help Wanted Ad",
+     "rarity": "Common"
+    },
+    {
+     "name": "Restaurant Menu",
+     "rarity": "Common"
+    },
+    {
+     "name": "Rotten Pizza",
+     "rarity": "Common"
+    },
+    {
+     "name": "Office Phone",
+     "rarity": "Uncommon"
+    },
+    {
+     "name": "Party Hat",
+     "rarity": "Uncommon"
+    },
+    {
+     "name": "Ripped Curtain",
+     "rarity": "Uncommon"
+    },
+    {
+     "name": "Security Guard's Badge",
+     "rarity": "Uncommon"
+    },
+    {
+     "name": "Streamers",
+     "rarity": "Uncommon"
+    },
+    {
+     "name": "Bonnie's Guitar Strings",
+     "rarity": "Rare"
+    },
+    {
+     "name": "Chica's Bib",
+     "rarity": "Rare"
+    },
+    {
+     "name": "Foxy's Hook",
+     "rarity": "Rare"
+    },
+    {
+     "name": "Freddy's Hat",
+     "rarity": "Rare"
+    },
+    {
+     "name": "Purple Guy Drawing",
+     "rarity": "Rare"
+    },
+    {
+     "name": "Access Panel",
+     "rarity": "Very Rare"
+    },
+    {
+     "name": "Celebrate! Poster",
+     "rarity": "Very Rare"
+    },
+    {
+     "name": "Endo CPU",
+     "rarity": "Very Rare"
+    },
+    {
+     "name": "Loot Bag",
+     "rarity": "Very Rare"
+    },
+    {
+     "name": "Faz-Coin",
+     "rarity": "Visceral"
+    },
+    {
+     "name": "Iridescent Remnant",
+     "rarity": "Visceral"
+    }
+   ]
+  },
+  {
+   "id": "krasue",
+   "name": "Krasue",
+   "real_name": "Burong Sukapat",
+   "perks": [
+    "Ravenous",
+    "Wandering Eye",
+    "Hex: Overture of Doom"
+   ],
+   "addons": [
+    {
+     "name": "Broken Tiara",
+     "rarity": "Common"
+    },
+    {
+     "name": "First Libretto",
+     "rarity": "Common"
+    },
+    {
+     "name": "Luckless Mouse",
+     "rarity": "Common"
+    },
+    {
+     "name": "Sticky Lozenge",
+     "rarity": "Common"
+    },
+    {
+     "name": "Chunk of Malai",
+     "rarity": "Uncommon"
+    },
+    {
+     "name": "Crumpled Sheet Music",
+     "rarity": "Uncommon"
+    },
+    {
+     "name": "Defective Metronome",
+     "rarity": "Uncommon"
+    },
+    {
+     "name": "Pig's Eye",
+     "rarity": "Uncommon"
+    },
+    {
+     "name": "Wriggling Parasite",
+     "rarity": "Uncommon"
+    },
+    {
+     "name": "Dulled Knife",
+     "rarity": "Rare"
+    },
+    {
+     "name": "Framed Newspaper",
+     "rarity": "Rare"
+    },
+    {
+     "name": "Janjira's Hand",
+     "rarity": "Rare"
+    },
+    {
+     "name": "Spattered Handkerchief",
+     "rarity": "Rare"
+    },
+    {
+     "name": "Theatre Binoculars",
+     "rarity": "Rare"
+    },
+    {
+     "name": "Lorenza's Remains",
+     "rarity": "Very Rare"
+    },
+    {
+     "name": "Mysterious Elixir",
+     "rarity": "Very Rare"
+    },
+    {
+     "name": "Queen's Sceptre",
+     "rarity": "Very Rare"
+    },
+    {
+     "name": "Rotten Swine",
+     "rarity": "Very Rare"
+    },
+    {
+     "name": "Chicken Head",
+     "rarity": "Visceral"
+    },
+    {
+     "name": "Shredded Gown",
+     "rarity": "Visceral"
+    }
+   ]
+  },
+  {
+   "id": "first",
+   "name": "First",
+   "real_name": "Henry Creel",
+   "perks": [
+    "Turn Back the Clock",
+    "Secret Project",
+    "Hex: Hive Mind"
+   ],
+   "addons": [
+    {
+     "name": "Bead Maze",
+     "rarity": "Common"
+    },
+    {
+     "name": "Mid-Century Radio",
+     "rarity": "Common"
+    },
+    {
+     "name": "Orderly ID",
+     "rarity": "Common"
+    },
+    {
+     "name": "Stained Glass Mural",
+     "rarity": "Common"
+    },
+    {
+     "name": "Bloody Roller Skate",
+     "rarity": "Uncommon"
+    },
+    {
+     "name": "Clock Hands",
+     "rarity": "Uncommon"
+    },
+    {
+     "name": "Gutted Supercom",
+     "rarity": "Uncommon"
+    },
+    {
+     "name": "Shattered Wrist Rocket",
+     "rarity": "Uncommon"
+    },
+    {
+     "name": "Smashed Cassette Deck",
+     "rarity": "Uncommon"
+    },
+    {
+     "name": "Electrode Cap",
+     "rarity": "Rare"
+    },
+    {
+     "name": "Forged Death Certificate",
+     "rarity": "Rare"
+    },
+    {
+     "name": "Neck Tendril",
+     "rarity": "Rare"
+    },
+    {
+     "name": "Pizza Goggles",
+     "rarity": "Rare"
+    },
+    {
+     "name": "Victor's Razor Blade",
+     "rarity": "Rare"
+    },
+    {
+     "name": "Black Widow Spider",
+     "rarity": "Very Rare"
+    },
+    {
+     "name": "Broken Skateboard",
+     "rarity": "Very Rare"
+    },
+    {
+     "name": "Electroshock Collar",
+     "rarity": "Very Rare"
+    },
+    {
+     "name": "Rabbit Remains",
+     "rarity": "Very Rare"
+    },
+    {
+     "name": "Chess Piece",
+     "rarity": "Visceral"
+    },
+    {
+     "name": "Iridescent Soteria Chip",
+     "rarity": "Visceral"
+    }
+   ]
+  },
+  {
+   "id": "slasher",
+   "name": "Slasher",
+   "real_name": "Jason Voorhees",
+   "perks": [
+    "Hex: Scared to Death",
+    "Silent Shadow",
+    "Rampage"
+   ],
+   "addons": [
+    {
+     "name": "Bent Wheel",
+     "rarity": "Common"
+    },
+    {
+     "name": "Garden Claw",
+     "rarity": "Common"
+    },
+    {
+     "name": "Knitting Needle",
+     "rarity": "Common"
+    },
+    {
+     "name": "Orderly's Shoe",
+     "rarity": "Common"
+    },
+    {
+     "name": "Bloody Smile",
+     "rarity": "Uncommon"
+    },
+    {
+     "name": "Coroner's Coffee",
+     "rarity": "Uncommon"
+    },
+    {
+     "name": "Party Noisemaker",
+     "rarity": "Uncommon"
+    },
+    {
+     "name": "Sleeping Bag",
+     "rarity": "Uncommon"
+    },
+    {
+     "name": "Toxic Waste",
+     "rarity": "Uncommon"
+    },
+    {
+     "name": "Eye Goop",
+     "rarity": "Rare"
+    },
+    {
+     "name": "Imprinted Aluminum",
+     "rarity": "Rare"
+    },
+    {
+     "name": "Mirror Shards",
+     "rarity": "Rare"
+    },
+    {
+     "name": "Sauna Rock",
+     "rarity": "Rare"
+    },
+    {
+     "name": "Two Nails",
+     "rarity": "Rare"
+    },
+    {
+     "name": "Bloody Magazine",
+     "rarity": "Very Rare"
+    },
+    {
+     "name": "Burnt Fuse",
+     "rarity": "Very Rare"
+    },
+    {
+     "name": "Deputy's Badge",
+     "rarity": "Very Rare"
+    },
+    {
+     "name": "Missing Corkscrew",
+     "rarity": "Very Rare"
+    },
+    {
+     "name": "Dirty Money",
+     "rarity": "Visceral"
+    },
+    {
+     "name": "Iridescent Boat Motor",
+     "rarity": "Visceral"
+    }
+   ]
+  },
+  {
+   "id": "judgment",
+   "name": "Judgment",
+   "real_name": "",
+   "perks": [
+    "Hex: Under Your Thumb",
+    "Celestial Witness",
+    "Lay Waste"
+   ],
+   "addons": [
+    {
+     "name": "Heretic's Mark",
+     "rarity": "Common"
+    },
+    {
+     "name": "Koenrad's Gauntlet",
+     "rarity": "Common"
+    },
+    {
+     "name": "Prayer Kneeler",
+     "rarity": "Common"
+    },
+    {
+     "name": "Searcher's Skull",
+     "rarity": "Common"
+    },
+    {
+     "name": "Aurora's Telereceptor",
+     "rarity": "Uncommon"
+    },
+    {
+     "name": "Confessor's War Horn",
+     "rarity": "Uncommon"
+    },
+    {
+     "name": "Magnetised Manacles",
+     "rarity": "Uncommon"
+    },
+    {
+     "name": "Mark of the Adherent",
+     "rarity": "Uncommon"
+    },
+    {
+     "name": "Undying Flame",
+     "rarity": "Uncommon"
+    },
+    {
+     "name": "Blindfold of the Devoted",
+     "rarity": "Rare"
+    },
+    {
+     "name": "Electric Torch",
+     "rarity": "Rare"
+    },
+    {
+     "name": "Holy Winged Icon",
+     "rarity": "Rare"
+    },
+    {
+     "name": "Order of Inquisition",
+     "rarity": "Rare"
+    },
+    {
+     "name": "Superheated Glass",
+     "rarity": "Rare"
+    },
+    {
+     "name": "Chains of the Heretic",
+     "rarity": "Very Rare"
+    },
+    {
+     "name": "Crown of the Destroyer",
+     "rarity": "Very Rare"
+    },
+    {
+     "name": "Eyes of Gerhardt",
+     "rarity": "Very Rare"
+    },
+    {
+     "name": "Improvised Detonators",
+     "rarity": "Very Rare"
+    },
+    {
+     "name": "Mirror of the Creators",
+     "rarity": "Visceral"
+    },
+    {
+     "name": "Obsidian Feather",
+     "rarity": "Visceral"
+    }
+   ]
+  },
+  {
+   "id": "terrifier",
+   "name": "Terrifier",
+   "real_name": "Art The Clown",
+   "perks": [
+    "Laughingstock",
+    "Kill Spree",
+    "Funny Business"
+   ],
+   "addons": [
+    {
+     "name": "Allie's Scalp",
+     "rarity": "Common"
+    },
+    {
+     "name": "Blackened Heart",
+     "rarity": "Common"
+    },
+    {
+     "name": "Bottle of Bleach",
+     "rarity": "Common"
+    },
+    {
+     "name": "Mike's Phone",
+     "rarity": "Common"
+    },
+    {
+     "name": "Bloodstained Bullet",
+     "rarity": "Uncommon"
+    },
+    {
+     "name": "Brooke's Pustule",
+     "rarity": "Uncommon"
+    },
+    {
+     "name": "Burnt Wings",
+     "rarity": "Uncommon"
+    },
+    {
+     "name": "Shiny Tricycle",
+     "rarity": "Uncommon"
+    },
+    {
+     "name": "Sienna's Flesh",
+     "rarity": "Uncommon"
+    },
+    {
+     "name": "Candy Head Bowl",
+     "rarity": "Rare"
+    },
+    {
+     "name": "Dead Opossum",
+     "rarity": "Rare"
+    },
+    {
+     "name": "Emily",
+     "rarity": "Rare"
+    },
+    {
+     "name": "Thornton Salt",
+     "rarity": "Rare"
+    },
+    {
+     "name": "Victoria's Eye",
+     "rarity": "Rare"
+    },
+    {
+     "name": "Art Crispies",
+     "rarity": "Very Rare"
+    },
+    {
+     "name": "Explosive Gift",
+     "rarity": "Very Rare"
+    },
+    {
+     "name": "Jonathan's Skull",
+     "rarity": "Very Rare"
+    },
+    {
+     "name": "Wacky Jacks",
+     "rarity": "Very Rare"
+    },
+    {
+     "name": "Duct Tape",
+     "rarity": "Visceral"
+    },
+    {
+     "name": "The Ninth Circle",
+     "rarity": "Visceral"
+    }
+   ]
+  }
+ ],
+ "general_perks": [
+  {
+   "name": "Bitter Murmur"
+  },
+  {
+   "name": "Cull the Weak",
+   "replaces": {
+    "killer": "shape",
+    "perk": "Dying Light"
+   }
+  },
+  {
+   "name": "Deerstalker"
+  },
+  {
+   "name": "Distressing"
+  },
+  {
+   "name": "Gaining Steam",
+   "replaces": {
+    "killer": "good_guy",
+    "perk": "Batteries Included"
+   }
+  },
+  {
+   "name": "Hex: Eye for an Eye",
+   "replaces": {
+    "killer": "good_guy",
+    "perk": "Hex: Two Can Play"
+   }
+  },
+  {
+   "name": "Hex: Fortune's Fool",
+   "replaces": {
+    "killer": "cenobite",
+    "perk": "Hex: Plaything"
+   }
+  },
+  {
+   "name": "Hex: No One Escapes Death"
+  },
+  {
+   "name": "Hex: Thrill of the Hunt"
+  },
+  {
+   "name": "Insidious"
+  },
+  {
+   "name": "Iron Grasp"
+  },
+  {
+   "name": "Keep Them Waiting",
+   "replaces": {
+    "killer": "shape",
+    "perk": "Save the Best for Last"
+   }
+  },
+  {
+   "name": "No Holds Barred",
+   "replaces": {
+    "killer": "cenobite",
+    "perk": "Deadlock"
+   }
+  },
+  {
+   "name": "One-Track Mind",
+   "replaces": {
+    "killer": "good_guy",
+    "perk": "Friends 'til the End"
+   }
+  },
+  {
+   "name": "Scourge Hook: Monstrous Shrine"
+  },
+  {
+   "name": "Scourge Hook: Weeping Wounds",
+   "replaces": {
+    "killer": "cenobite",
+    "perk": "Scourge Hook: Gift of Pain"
+   }
+  },
+  {
+   "name": "See How They Run",
+   "replaces": {
+    "killer": "shape",
+    "perk": "Play with Your Food"
+   }
+  },
+  {
+   "name": "Shattered Hope"
+  },
+  {
+   "name": "Sloppy Butcher"
+  },
+  {
+   "name": "Spies from the Shadows"
+  },
+  {
+   "name": "Unrelenting"
+  },
+  {
+   "name": "Whispers"
+  }
+ ]
+}

@@ -1,0 +1,10 @@
+__pycache__/
+.pytest_cache/
+build/
+*.exe
+
+# Personal data and pictures stay on this computer
+userdata/*
+!userdata/.gitkeep
+portraits/*
+!portraits/.gitkeep

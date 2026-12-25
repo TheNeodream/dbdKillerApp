@@ -1,13 +1,14 @@
 # DbD Killer App
 
-Appka pre Windows k hre Dead by Daylight: prehľad killerov, dve challenge a štatistika killov.
+A Windows app for Dead by Daylight: a killer overview, two challenges and kill statistics.
 
-## Spustenie
+## Getting started
 
-Dvojklik na `DbdKillerApp.exe` v tomto priečinku. Exe nechaj tu a na plochu si daj odkaz: priečinky
-`userdata`, `portraits` a `icons` hľadá appka vždy vedľa seba.
+Double-click `DbdKillerApp.exe` in this folder. Keep the exe here and put a shortcut on your desktop:
+the app always looks for the `userdata`, `portraits` and `icons` folders next to itself.
 
-Exe ani obrázky nie sú súčasťou gitu. Po stiahnutí projektu si ich pripravíš takto:
+Neither the exe nor the images are part of the git repository. After downloading the project, prepare
+them like this:
 
 ```
 python -m pip install -r requirements.txt
@@ -15,50 +16,50 @@ python tools/download_images.py
 .\build.bat
 ```
 
-Bez zostavenia sa appka spustí cez `python main.py`.
+To run the app without building it, use `python main.py`.
 
-## Čo vie
+## Features
 
-- **Menu:** všetci killeri. Kliknutie ukáže ich perky, addony a tvoje štatistiky s nimi.
-- **Random Perks (zelené):** random alebo vybraný killer, k tomu 4 random perky a 2 random addony.
-- **Win Challenge (červené):** killeri v random poradí, pri každom označíš Win alebo Lost. Prehratí idú
-  do ďalšieho kola, kým nemáš výhru s každým. Na konci vidíš, kto padol v ktorom kole. Priebeh sa
-  ukladá, takže môžeš appku zavrieť a pokračovať neskôr.
-- **Stats (šípka vľavo hore):** zápis killov z poslednej hry, priemer a medián celkovo, za 7 dní a za
-  24 hodín.
-- **Mazanie:** "Delete all statistics" v Stats a "Reset challenge" vo Win Challenge sa pýtajú dvakrát. Najprv
-  Yes/No, potom treba prepísať veľkými písmenami `DELETE ALL STATISTICS` alebo `RESET WIN CHALLENGE`.
-- **I own this killer:** killer, ktorého odškrtneš, sa nedostane do žiadnej challenge. Negenerujú sa
-  ani jeho perky. Ak má perk aj všeobecnú verziu (napr. Deadlock a No Holds Barred), použije sa tá.
+- **Menu:** all killers. Click one to see its perks, add-ons and your statistics with it.
+- **Random Perks (green):** a random or chosen killer with 4 random perks and 2 random add-ons.
+- **Win Challenge (red):** killers in random order, each of which you mark as Win or Lost. The lost ones
+  go to the next round until you have a win with every killer. At the end you see which killer was won
+  in which round. Progress is saved, so you can close the app and continue later.
+- **Stats (arrow in the top left corner):** record the kills from your last game and see the average and
+  median overall, for the last 7 days and for the last 24 hours.
+- **Deleting data:** "Delete all statistics" in Stats and "Reset challenge" in Win Challenge ask twice.
+  First Yes/No, then you have to type `DELETE ALL STATISTICS` or `RESET WIN CHALLENGE` in capital letters.
+- **I own this killer:** a killer you uncheck is left out of both challenges, and so are its perks. If a
+  perk also has a general version (e.g. Deadlock and No Holds Barred), that one is used instead.
 
-## Portréty a ikony
+## Portraits and icons
 
-`python tools/download_images.py` stiahne portréty killerov do `portraits` a ikony perkov a addonov do
-`icons` (spolu asi 35 MB). Sťahuje len to, čo ešte chýba. Obrázky patria tvorcom hry, preto sú len na
-osobné použitie a git ich ignoruje.
+`python tools/download_images.py` downloads killer portraits to `portraits` and perk and add-on icons to
+`icons` (about 35 MB in total). It only downloads what is still missing. The images belong to the makers
+of the game, so they are for personal use only and git ignores them.
 
-Vlastný portrét stačí dať do `portraits` namiesto pôvodného, skript ho neprepíše. Názov súboru je meno
-killera malými písmenami, bez diakritiky a s podčiarkovníkom namiesto medzery: `trapper.png`,
-`ghost_face.png`, `onryo.png`. Funguje png, jpg, jpeg aj webp. Pri jednom killerovi nechaj len jeden
-súbor.
+To use your own portrait, put it in `portraits` in place of the original; the script will not overwrite
+it. The file name is the killer's name in lowercase, without accents and with underscores instead of
+spaces: `trapper.png`, `ghost_face.png`, `onryo.png`. Supported formats are png, jpg, jpeg and webp. Keep
+only one file per killer.
 
-## Uložené dáta
+## Saved data
 
-Všetko je v priečinku `userdata`: `matches.json` (hry), `win_challenge.json` (priebeh challenge) a
-`settings.json` (killeri, ktorých nevlastníš). Na zálohu stačí skopírovať tento priečinok.
+Everything is in the `userdata` folder: `matches.json` (games), `win_challenge.json` (challenge progress)
+and `settings.json` (killers you don't own). To make a backup, just copy this folder.
 
-## Nový killer alebo patch
+## New killer or patch
 
 ```
 python tools/update_game_data.py
 python tools/download_images.py
 ```
 
-Prvý príkaz stiahne aktuálnych killerov, perky a addony z
-[Dead by Daylight Wiki](https://deadbydaylight.wiki.gg) do `data/gamedata.json`, druhý doplní nové
-obrázky. Exe netreba znova
-zostavovať, stačí reštartovať appku. Wiki môže obsahovať aj obsah z testovacej verzie (PTB).
+The first command downloads the current killers, perks and add-ons from the
+[Dead by Daylight Wiki](https://deadbydaylight.wiki.gg) to `data/gamedata.json`, the second one adds the
+new images. There is no need to rebuild the exe, just restart the app. The wiki may also include content
+from the public test build (PTB).
 
-## Vývoj
+## Development
 
-Logika je v `dbdkiller/`, okno v `dbdkiller/ui/`. Testy: `python -m pytest`.
+The logic is in `dbdkiller/`, the window in `dbdkiller/ui/`. Tests: `python -m pytest`.

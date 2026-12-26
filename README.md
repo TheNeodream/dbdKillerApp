@@ -26,9 +26,15 @@ To run the app without building it, use `python main.py`.
   go to the next round until you have a win with every killer. At the end you see which killer was won
   in which round. Progress is saved, so you can close the app and continue later.
 - **Stats (arrow in the top left corner):** record the kills from your last game and see the average and
-  median overall, for the last 7 days and for the last 24 hours.
-- **Deleting data:** "Delete all statistics" in Stats and "Reset challenge" in Win Challenge ask twice.
-  First Yes/No, then you have to type `DELETE ALL STATISTICS` or `RESET WIN CHALLENGE` in capital letters.
+  median overall, for the last 180, 30 and 7 days, for the last 24 hours and for Recent.
+- **Recent:** the last 24 hours, but after "Reset Recent" it only counts games saved since the reset. No
+  games are deleted.
+- **Statistics window ("Open statistics window" in Stats):** everything from Stats, all saved games (50 per
+  page) and a chart of every game with the average and median over time, for all games, 7 days, 24 hours or
+  Recent. Point at the chart to read the values.
+- **Deleting data:** "Delete all statistics" and "Reset Recent" in Stats and "Reset challenge" in Win
+  Challenge ask twice. First Yes/No, then you have to type `DELETE ALL STATISTICS`, `RESET RECENT TIMER` or
+  `RESET WIN CHALLENGE` in capital letters.
 - **I own this killer:** a killer you uncheck is left out of both challenges, and so are its perks. If a
   perk also has a general version (e.g. Deadlock and No Holds Barred), that one is used instead.
 
@@ -46,7 +52,7 @@ only one file per killer.
 ## Saved data
 
 Everything is in the `userdata` folder: `matches.json` (games), `win_challenge.json` (challenge progress)
-and `settings.json` (killers you don't own). To make a backup, just copy this folder.
+and `settings.json` (killers you don't own and the last Recent reset). To make a backup, just copy this folder.
 
 ## New killer or patch
 

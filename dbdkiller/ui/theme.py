@@ -85,6 +85,9 @@ QPushButton[mark="kills"] {{
 }}
 QPushButton[mark="kills"]:checked {{ background: {TEXT}; color: {BG}; border-color: {TEXT}; }}
 
+QPushButton[mark="period"] {{ padding: 4px 12px; }}
+QPushButton[mark="period"]:checked {{ background: {TEXT}; color: {BG}; border-color: {TEXT}; }}
+
 QComboBox, QLineEdit {{
     background: {RAISED}; border: 1px solid {LINE}; border-radius: 6px;
     padding: 8px 12px; min-height: 20px;

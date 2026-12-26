@@ -5,7 +5,7 @@ from __future__ import annotations
 import json
 import os
 from collections.abc import Callable
-from datetime import datetime
+from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any
 
@@ -22,8 +22,10 @@ class UserData:
         self.matches: list[Match] = self._load(
             "matches.json", lambda raw: [Match.from_json(m) for m in raw["matches"]], []
         )
-        self.not_owned: set[str] = self._load(
-            "settings.json", lambda raw: {str(k) for k in raw["not_owned"]}, set()
+        self.not_owned: set[str]
+        self.recent_reset: datetime | None  # games before this don't count as Recent
+        self.not_owned, self.recent_reset = self._load(
+            "settings.json", _parse_settings, (set(), None)
         )
         self.challenge: WinChallenge | None = self._load(
             "win_challenge.json", WinChallenge.from_json, None
@@ -40,12 +42,22 @@ class UserData:
 
     def set_owned(self, killer_id: str, owned: bool) -> None:
         not_owned = self.not_owned - {killer_id} if owned else self.not_owned | {killer_id}
-        self._save("settings.json", {"not_owned": sorted(not_owned)})
-        self.not_owned = not_owned
+        self._save_settings(not_owned, self.recent_reset)
+
+    def reset_recent(self) -> None:
+        self._save_settings(self.not_owned, datetime.now(timezone.utc))
 
     def save_challenge(self) -> None:
         if self.challenge:
             self._save("win_challenge.json", self.challenge.to_json())
+
+    def _save_settings(self, not_owned: set[str], recent_reset: datetime | None) -> None:
+        content = {
+            "not_owned": sorted(not_owned),
+            "recent_reset": recent_reset.isoformat() if recent_reset else None,
+        }
+        self._save("settings.json", content)
+        self.not_owned, self.recent_reset = not_owned, recent_reset
 
     def _save_matches(self, matches: list[Match]) -> None:
         # Memory changes only after the file is safely written, so they never disagree.
@@ -75,3 +87,11 @@ class UserData:
                 f"The original was kept as {backup.name}."
             )
             return default
+
+
+def _parse_settings(raw: Any) -> tuple[set[str], datetime | None]:
+    reset = raw.get("recent_reset")  # missing in files from older versions
+    reset = datetime.fromisoformat(reset) if reset else None
+    if reset and reset.tzinfo is None:
+        raise ValueError("reset time needs a time zone")
+    return {str(k) for k in raw["not_owned"]}, reset

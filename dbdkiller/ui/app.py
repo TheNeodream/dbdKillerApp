@@ -29,14 +29,16 @@ from .dialogs import confirm_by_typing
 from .drawer import ArrowButton, StatsDrawer
 from .images import Icons, Portraits
 from .pages import BuildPage, ChallengePage, GridPage, KillerPage, Page
+from .stats_window import StatsWindow
 from .theme import apply_theme
 from .widgets import button, label
 
 TOP_BAR_HEIGHT = 60
 
-# What the user has to type before the data is deleted.
+# What the user has to type before the data is deleted or reset.
 DELETE_STATS_PHRASE = "DELETE ALL STATISTICS"
 RESET_CHALLENGE_PHRASE = "RESET WIN CHALLENGE"
+RESET_RECENT_PHRASE = "RESET RECENT TIMER"
 
 
 class MainWindow(QMainWindow):
@@ -75,12 +77,13 @@ class MainWindow(QMainWindow):
 
         self.drawer = StatsDrawer(data, root)
         self.drawer.move(0, TOP_BAR_HEIGHT)
-        self.drawer.submitted.connect(self._add_match)
-        self.drawer.delete_requested.connect(self._delete_match)
-        self.drawer.delete_all_requested.connect(self._delete_all_matches)
+        self.drawer.window_requested.connect(self.open_stats_window)
+        self.stats_window = StatsWindow(data, user)
+        for view in (self.drawer, self.stats_window):
+            self._connect_stats(view)
         self.arrow.toggled.connect(self._toggle_drawer)
 
-        # "Last 24 hours" moves on even when nothing is clicked.
+        # The "24 hours" column moves on even when nothing is clicked.
         clock = QTimer(self, interval=60_000)
         clock.timeout.connect(self._refresh_stats)
         clock.start()
@@ -164,40 +167,78 @@ class MainWindow(QMainWindow):
         self.user.challenge = WinChallenge.start(self._owned_in_order())
         self._save(self.user.save_challenge)
 
+    def open_stats_window(self) -> None:
+        self.arrow.setChecked(False)
+        window = self.stats_window
+        window.setWindowState(window.windowState() & ~Qt.WindowState.WindowMinimized)
+        window.show()
+        window.raise_()
+        window.activateWindow()
+
+    def closeEvent(self, event):
+        self.stats_window.close()  # the app would keep running because of it
+        super().closeEvent(event)
+
     # --- actions ---
 
-    def _add_match(self, kills: int, killer_id: str | None) -> None:
-        if self._save(lambda: self.user.add_match(Match(kills, killer_id))):
-            self.drawer.clear_form()
+    def _connect_stats(self, view: StatsDrawer | StatsWindow) -> None:
+        """Both do the same; dialogs open over the one that was used."""
+        view.form.submitted.connect(lambda kills, killer: self._add_match(view, kills, killer))
+        view.delete_requested.connect(lambda match_id: self._delete_match(view, match_id))
+        view.delete_all_requested.connect(lambda: self._delete_all_matches(view))
+        view.reset_recent_requested.connect(lambda: self._reset_recent(view))
+
+    def _add_match(
+        self, view: StatsDrawer | StatsWindow, kills: int, killer_id: str | None
+    ) -> None:
+        if self._save(lambda: self.user.add_match(Match(kills, killer_id)), view):
+            view.form.clear()
+            if view is self.stats_window:
+                view.show_newest()
         self._refresh_games()
 
-    def _delete_match(self, match_id: str) -> None:
-        self._save(lambda: self.user.delete_match(match_id))
+    def _delete_match(self, view: QWidget, match_id: str) -> None:
+        self._save(lambda: self.user.delete_match(match_id), view)
         self._refresh_games()
 
-    def _delete_all_matches(self) -> None:
+    def _reset_recent(self, view: QWidget) -> None:
+        if confirm_by_typing(
+            view.window(),
+            title="Reset Recent",
+            question="Do you really want to reset Recent?",
+            details="Recent will only count games saved from now on. "
+            "No games will be deleted, but the reset cannot be undone.",
+            phrase=RESET_RECENT_PHRASE,
+            action="Reset",
+        ):
+            self._save(self.user.reset_recent, view)
+            self._refresh_games()
+
+    def _delete_all_matches(self, view: QWidget) -> None:
         count = len(self.user.matches)
         games = "The 1 saved game" if count == 1 else f"All {count} saved games"
         if confirm_by_typing(
-            self,
+            view.window(),
             title="Delete all statistics",
             question="Do you really want to delete all statistics?",
             details=f"{games} will be deleted. This cannot be undone.",
             phrase=DELETE_STATS_PHRASE,
             action="Delete",
         ):
-            self._save(self.user.delete_all_matches)
+            self._save(self.user.delete_all_matches, view)
             self._refresh_games()
 
     def _set_owned(self, killer_id: str, owned: bool) -> None:
         self._save(lambda: self.user.set_owned(killer_id, owned))
 
-    def _save(self, action: Callable[[], None]) -> bool:
+    def _save(self, action: Callable[[], None], view: QWidget | None = None) -> bool:
         try:
             action()
         except OSError as error:
             QMessageBox.warning(
-                self, "Not saved", f"Could not write to {self.user.folder}.\n\n{error}"
+                (view or self).window(),
+                "Not saved",
+                f"Could not write to {self.user.folder}.\n\n{error}",
             )
             return False
         return True
@@ -247,10 +288,12 @@ class MainWindow(QMainWindow):
 
     def _refresh_stats(self) -> None:
         self.drawer.refresh_stats(self.user)
+        self.stats_window.refresh_stats()
         self.killer_page.refresh_stats(self.user)
 
     def _refresh_games(self) -> None:
         self.drawer.refresh(self.user)
+        self.stats_window.refresh()
         self.killer_page.refresh_stats(self.user)
 
     def _owned_in_order(self) -> list[str]:

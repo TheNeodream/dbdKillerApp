@@ -1,8 +1,9 @@
-"""Kill statistics over all games, the last 7 days and the last 24 hours."""
+"""Kill statistics over all games and over several recent periods."""
 
 from __future__ import annotations
 
 import uuid
+from bisect import insort
 from collections.abc import Iterable
 from dataclasses import dataclass, field
 from datetime import datetime, timedelta, timezone
@@ -12,9 +13,13 @@ MAX_KILLS = 4
 
 PERIODS: tuple[tuple[str, timedelta | None], ...] = (
     ("Overall", None),
-    ("Last 7 days", timedelta(days=7)),
-    ("Last 24 hours", timedelta(hours=24)),
+    ("180 days", timedelta(days=180)),
+    ("30 days", timedelta(days=30)),
+    ("7 days", timedelta(days=7)),
+    ("24 hours", timedelta(hours=24)),
+    ("Recent", timedelta(hours=24)),  # cut short by a reset, see period_start
 )
+OVERALL, WEEK, DAY, RECENT = "Overall", "7 days", "24 hours", "Recent"
 
 
 @dataclass(frozen=True)
@@ -33,7 +38,7 @@ class Match:
     def to_json(self) -> dict:
         return {
             "id": self.id,
-            "time": self.time.isoformat(timespec="seconds"),
+            "time": self.time.isoformat(),
             "kills": self.kills,
             "killer": self.killer_id,
         }
@@ -61,15 +66,34 @@ class Summary:
         return None if self.average is None else self.average / MAX_KILLS
 
 
+def period_start(
+    period: str, now: datetime, recent_reset: datetime | None = None
+) -> datetime | None:
+    """When the period begins; None means it has no beginning.
+
+    Recent covers the last 24 hours, but nothing from before the last reset."""
+    length = dict(PERIODS)[period]
+    if length is None:
+        return None
+    start = now - length
+    if period == RECENT and recent_reset:
+        return max(start, recent_reset)
+    return start
+
+
 def summarize(
-    matches: Iterable[Match], killer_id: str | None = None, now: datetime | None = None
+    matches: Iterable[Match],
+    killer_id: str | None = None,
+    now: datetime | None = None,
+    recent_reset: datetime | None = None,
 ) -> list[Summary]:
     """One summary per period; only games of `killer_id` when it is given."""
     now = now or datetime.now(timezone.utc)
     chosen = [m for m in matches if killer_id is None or m.killer_id == killer_id]
     result = []
-    for label, length in PERIODS:
-        kills = [m.kills for m in chosen if length is None or m.time >= now - length]
+    for label, _ in PERIODS:
+        start = period_start(label, now, recent_reset)
+        kills = [m.kills for m in chosen if start is None or m.time >= start]
         result.append(
             Summary(
                 period=label,
@@ -79,3 +103,26 @@ def summarize(
             )
         )
     return result
+
+
+@dataclass(frozen=True)
+class Point:
+    """One game and the statistics of the period up to and including it."""
+
+    time: datetime
+    kills: int
+    average: float
+    median: float
+
+
+def progress(matches: Iterable[Match], start: datetime | None = None) -> list[Point]:
+    """How the average and the median developed, from the oldest game to the newest."""
+    chosen = sorted((m for m in matches if start is None or m.time >= start), key=lambda m: m.time)
+    points, kills, total = [], [], 0
+    for match in chosen:
+        insort(kills, match.kills)
+        total += match.kills
+        middle = len(kills) // 2
+        half = kills[middle] if len(kills) % 2 else (kills[middle - 1] + kills[middle]) / 2
+        points.append(Point(match.time, match.kills, total / len(kills), half))
+    return points

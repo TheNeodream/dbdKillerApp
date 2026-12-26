@@ -96,7 +96,9 @@ class KillerPage(Page):
 
     def refresh_stats(self, user: UserData) -> None:
         if self._killer:
-            self._stats.show_summaries(summarize(user.matches, self._killer.id))
+            self._stats.show_summaries(
+                summarize(user.matches, self._killer.id, recent_reset=user.recent_reset)
+            )
 
     def _build_left(self, killer: Killer, user: UserData) -> QVBoxLayout:
         left = QVBoxLayout()

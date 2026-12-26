@@ -205,10 +205,10 @@ class StatsTable(QWidget):
 
     def show_summaries(self, summaries: list[Summary]) -> None:
         clear_layout(self._grid)
-        rows = [("Average kills", lambda s: _number(s.average))]
+        rows = [("Average kills", lambda s: number(s.average))]
         if self._show_kill_rate:
-            rows.append(("Kill rate", lambda s: _percent(s.kill_rate)))
-        rows.append(("Median kills", lambda s: _number(s.median)))
+            rows.append(("Kill rate", lambda s: percent(s.kill_rate)))
+        rows.append(("Median kills", lambda s: number(s.median)))
         rows.append(("Games", lambda s: str(s.games)))
 
         for column, summary in enumerate(summaries, start=1):
@@ -220,13 +220,13 @@ class StatsTable(QWidget):
                 self._grid.addWidget(label(value(summary), "statValue"), row, column)
 
 
-def _number(value: float | None) -> str:
+def number(value: float | None) -> str:
     if value is None:
         return "–"
     return f"{value:.2f}".rstrip("0").rstrip(".")
 
 
-def _percent(value: float | None) -> str:
+def percent(value: float | None) -> str:
     return "–" if value is None else f"{value:.0%}"
 
 

@@ -6,7 +6,7 @@ import pytest
 from dbdkiller import paths
 from dbdkiller.gamedata import load_gamedata
 from dbdkiller.randomizer import random_build, random_killer
-from dbdkiller.stats import Match, summarize
+from dbdkiller.stats import DAY, OVERALL, RECENT, Match, period_start, progress, summarize
 from dbdkiller.storage import UserData
 from dbdkiller.winchallenge import LOST, WIN, WinChallenge
 
@@ -63,17 +63,48 @@ def test_summary_periods():
         Match(4, "nurse", ago(hours=1)),
         Match(1, None, ago(hours=23)),
         Match(3, "nurse", ago(days=3)),
-        Match(0, "pig", ago(days=30)),
+        Match(0, "pig", ago(days=31)),
+        Match(2, "pig", ago(days=181)),
     ]
-    overall, week, day = summarize(matches, now=NOW)
-    assert (overall.games, overall.average, overall.median) == (4, 2, 2)
+    summaries = summarize(matches, now=NOW)
+    assert [s.period for s in summaries] == [
+        "Overall", "180 days", "30 days", "7 days", "24 hours", "Recent"
+    ]
+    assert [s.games for s in summaries] == [5, 4, 3, 3, 2, 2]
+    overall, _, _, week, day, _ = summaries
+    assert (overall.average, overall.median) == (2, 2)
     assert (week.games, week.median) == (3, 3)
     assert week.average == pytest.approx(8 / 3)
     assert (day.games, day.average, day.median) == (2, 2.5, 2.5)
 
-    overall, week, day = summarize(matches, "nurse", NOW)
-    assert (overall.games, overall.average, overall.kill_rate) == (2, 3.5, 0.875)
-    assert day.games == 1
+    summaries = summarize(matches, "nurse", NOW)
+    assert [s.games for s in summaries] == [2, 2, 2, 2, 1, 1]
+    assert (summaries[0].average, summaries[0].kill_rate) == (3.5, 0.875)
+
+
+def test_recent_starts_at_the_reset_but_never_covers_more_than_a_day():
+    assert period_start(RECENT, NOW) == ago(hours=24)
+    assert period_start(RECENT, NOW, ago(hours=2)) == ago(hours=2)
+    assert period_start(RECENT, NOW, ago(days=3)) == ago(hours=24)
+    assert period_start(DAY, NOW, ago(hours=2)) == ago(hours=24)
+    assert period_start(OVERALL, NOW, ago(hours=2)) is None
+
+    matches = [Match(4, None, ago(hours=3)), Match(1, None, ago(hours=1))]
+    *_, day, recent = summarize(matches, now=NOW, recent_reset=ago(hours=2))
+    assert (day.games, recent.games, recent.average) == (2, 1, 1)
+
+
+def test_progress_ends_at_the_summary():
+    kills = [4, 0, 3, 3, 1, 4]
+    matches = [Match(k, None, ago(hours=len(kills) - i)) for i, k in enumerate(kills)]
+    points = progress(reversed(matches))
+    assert [p.kills for p in points] == kills
+    assert [p.median for p in points] == [4, 2, 3, 3, 3, 3]
+    assert points[1].average == 2
+    overall = summarize(matches, now=NOW)[0]
+    assert (points[-1].average, points[-1].median) == (overall.average, overall.median)
+    assert [p.kills for p in progress(matches, ago(hours=2))] == [1, 4]
+    assert progress([]) == []
 
 
 def test_summary_without_games():
@@ -169,6 +200,26 @@ def test_userdata_survives_restart(tmp_path):
     third = UserData(tmp_path)
     assert [m.kills for m in third.matches] == [0]
     assert third.not_owned == set()
+
+
+def test_recent_reset_survives_restart(tmp_path):
+    user = UserData(tmp_path)
+    user.add_match(Match(4))
+    user.reset_recent()
+    user.add_match(Match(1))  # within the same second
+    user.set_owned("pig", False)
+
+    again = UserData(tmp_path)
+    assert again.recent_reset == user.recent_reset and again.not_owned == {"pig"}
+    assert again.matches == user.matches
+    summaries = summarize(again.matches, recent_reset=again.recent_reset)
+    assert [s.games for s in summaries] == [2, 2, 2, 2, 2, 1]
+
+
+def test_settings_from_an_older_version(tmp_path):
+    (tmp_path / "settings.json").write_text('{"not_owned": ["pig"]}', encoding="utf-8")
+    user = UserData(tmp_path)
+    assert (user.not_owned, user.recent_reset, user.warnings) == ({"pig"}, None, [])
 
 
 @pytest.mark.parametrize("content", ["{broken", "[]", '{"matches": [{"kills": 9}]}', "null"])

@@ -3,19 +3,13 @@
 from __future__ import annotations
 
 from PySide6.QtCore import QEasingCurve, QEvent, QPropertyAnimation, QRect, Qt, Signal
-from PySide6.QtWidgets import (
-    QButtonGroup,
-    QFrame,
-    QHBoxLayout,
-    QPushButton,
-    QVBoxLayout,
-    QWidget,
-)
+from PySide6.QtWidgets import QFrame, QHBoxLayout, QPushButton, QVBoxLayout, QWidget
 
 from ..gamedata import GameData
-from ..stats import MAX_KILLS, Match, summarize
+from ..stats import summarize
 from ..storage import UserData
-from .widgets import ComboBox, StatsTable, button, clear_layout, draw_arrow, label
+from .games import KillForm, match_row, reset_recent_button
+from .widgets import StatsTable, button, clear_layout, draw_arrow, label
 
 RECENT_GAMES = 5
 
@@ -38,11 +32,12 @@ class ArrowButton(QPushButton):
 
 
 class StatsDrawer(QWidget):
-    WIDTH = 460
+    WIDTH = 600
 
-    submitted = Signal(int, object)  # kills, killer id or None
     delete_requested = Signal(str)
     delete_all_requested = Signal()
+    reset_recent_requested = Signal()
+    window_requested = Signal()
 
     def __init__(self, data: GameData, parent: QWidget):
         super().__init__(parent)
@@ -55,43 +50,23 @@ class StatsDrawer(QWidget):
         box.setContentsMargins(20, 16, 20, 18)
         box.setSpacing(10)
 
-        box.addWidget(label("Kills in your last game", heading=22))
-        numbers = QHBoxLayout()
-        numbers.setSpacing(8)
-        self._kills = QButtonGroup(self)
-        for kills in range(MAX_KILLS + 1):
-            choice = QPushButton(str(kills))
-            choice.setCheckable(True)
-            choice.setProperty("mark", "kills")
-            choice.setAccessibleName(f"{kills} kills")
-            choice.setCursor(Qt.CursorShape.PointingHandCursor)
-            choice.setFocusPolicy(Qt.FocusPolicy.TabFocus)
-            self._kills.addButton(choice, kills)
-            numbers.addWidget(choice, 1)
-        self._kills.idClicked.connect(lambda: self._save.setEnabled(True))
-        box.addLayout(numbers)
-
         line = QHBoxLayout()
-        line.setSpacing(8)
-        self._killer = ComboBox()
-        self._killer.setMaxVisibleItems(14)
-        self._killer.setAccessibleName("Killer (optional)")
-        self._killer.addItem("Killer (optional)", None)
-        for killer in sorted(data.killers, key=lambda k: k.name):
-            self._killer.addItem(killer.name, killer.id)
-        line.addWidget(self._killer, 1)
-        self._save = button("Save game", self._submit, "green")
-        self._save.setEnabled(False)
-        line.addWidget(self._save)
+        line.addWidget(label("Kills in your last game", heading=22), 1)
+        line.addWidget(button("Open statistics window", self.window_requested.emit))
         box.addLayout(line)
+        self.form = KillForm(data)
+        box.addWidget(self.form)
 
         box.addSpacing(8)
-        box.addWidget(label("Your kills", heading=22))
+        line = QHBoxLayout()
+        line.addWidget(label("Your kills", heading=22), 1)
+        line.addWidget(reset_recent_button(self.reset_recent_requested.emit))
+        box.addLayout(line)
         self._table = StatsTable()
         box.addWidget(self._table)
 
         box.addSpacing(8)
-        self._recent_title = label("Recent games", heading=22)
+        self._recent_title = label("Latest games", heading=22)
         box.addWidget(self._recent_title)
         self._recent = QVBoxLayout()
         self._recent.setSpacing(0)
@@ -106,7 +81,7 @@ class StatsDrawer(QWidget):
         self.hide()
 
     def refresh_stats(self, user: UserData) -> None:
-        self._table.show_summaries(summarize(user.matches))
+        self._table.show_summaries(summarize(user.matches, recent_reset=user.recent_reset))
 
     def refresh(self, user: UserData) -> None:
         self.refresh_stats(user)
@@ -115,15 +90,7 @@ class StatsDrawer(QWidget):
         self._recent_title.setVisible(bool(recent))
         self._delete_all.setVisible(bool(recent))
         for match in recent:
-            self._recent.addLayout(self._recent_row(match))
-
-    def clear_form(self) -> None:
-        self._kills.setExclusive(False)
-        for choice in self._kills.buttons():
-            choice.setChecked(False)
-        self._kills.setExclusive(True)
-        self._killer.setCurrentIndex(0)
-        self._save.setEnabled(False)
+            self._recent.addLayout(match_row(self._data, match, self.delete_requested.emit))
 
     def set_open(self, open_: bool) -> None:
         self._open = open_
@@ -156,28 +123,3 @@ class StatsDrawer(QWidget):
 
     def _area(self, open_: bool) -> QRect:
         return QRect(self.x(), self.y(), self.WIDTH, self._panel_height() if open_ else 0)
-
-    def _submit(self) -> None:
-        self.submitted.emit(self._kills.checkedId(), self._killer.currentData())
-
-    def _recent_row(self, match: Match) -> QHBoxLayout:
-        row = QHBoxLayout()
-        row.setSpacing(10)
-        kills = label("1 kill" if match.kills == 1 else f"{match.kills} kills")
-        kills.setFixedWidth(56)
-        row.addWidget(kills)
-        killer = self._data.killer(match.killer_id)
-        row.addWidget(label(killer.name if killer else "", "muted"), 1)
-        row.addWidget(label(f"{match.time.astimezone():%d.%m.%Y %H:%M}", "muted"))
-
-        def on_delete():
-            if remove.text() == "Sure?":
-                self.delete_requested.emit(match.id)
-            else:
-                remove.setText("Sure?")
-
-        remove = button("Delete", on_delete, "quiet")
-        remove.setStyleSheet("padding: 4px 8px;")
-        remove.setFixedWidth(64)
-        row.addWidget(remove)
-        return row

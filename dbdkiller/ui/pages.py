@@ -27,6 +27,7 @@ from .widgets import (
     KillerGrid,
     PortraitView,
     StatsTable,
+    build_details,
     button,
     clear_layout,
     even_grid,
@@ -178,22 +179,7 @@ class BuildPage(Page):
         left.addStretch()
         self._content.addLayout(left)
 
-        right = QVBoxLayout()
-        right.setSpacing(8)
-        right.addWidget(label(build.killer.name, heading=44))
-        right.addSpacing(10)
-        right.addWidget(label("Perks", heading=24))
-        perks = []
-        for perk in build.perks:
-            owner = self._data.killer(perk.killer_id)
-            note = owner.name if owner else "General perk"
-            perks.append(ItemTile(self._icons, perk, note, large=True))
-        right.addLayout(even_grid(perks, 2))
-        right.addSpacing(14)
-        right.addWidget(label("Add-ons", heading=24))
-        addons = [ItemTile(self._icons, a, a.rarity, large=True) for a in build.addons]
-        right.addLayout(even_grid(addons, 2))
-        right.addStretch()
+        right = build_details(self._data, self._icons, build)
         self._content.addLayout(right, 1)
 
 

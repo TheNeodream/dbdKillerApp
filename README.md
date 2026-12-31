@@ -1,6 +1,7 @@
 # DbD Killer App
 
-A Windows app for Dead by Daylight: a killer overview, two challenges and kill statistics.
+A Windows app for Dead by Daylight: a killer overview, two challenges, kill statistics and games requested
+by Twitch viewers.
 
 ## Getting started
 
@@ -35,8 +36,44 @@ To run the app without building it, use `python main.py`.
 - **Deleting data:** "Delete all statistics" and "Reset Recent" in Stats and "Reset challenge" in Win
   Challenge ask twice. First Yes/No, then you have to type `DELETE ALL STATISTICS`, `RESET RECENT TIMER` or
   `RESET WIN CHALLENGE` in capital letters.
+- **Twitch:** shows on your stream which killer a viewer requested with Channel Points, or counts down and
+  reveals a random killer with random perks and add-ons. See [Twitch and OBS](#twitch-and-obs).
 - **I own this killer:** a killer you uncheck is left out of both challenges, and so are its perks. If a
   perk also has a general version (e.g. Deadlock and No Holds Barred), that one is used instead.
+
+## Twitch and OBS
+
+Channel Points need an Affiliate or Partner channel.
+
+**Connect Twitch (once)**
+
+1. Create two rewards on Twitch, one for a chosen killer and one for a random game. Turn on "Require Viewer
+   to Enter Text" for the first one, so that viewers can type the killer.
+2. Register an application in the [Twitch console](https://dev.twitch.tv/console/apps). Twitch asks you to
+   turn on two-factor authentication first. Use any unique name, the redirect URL `http://localhost:3000`
+   and the Client Type **Public**.
+3. In the app open **Twitch**, paste the Client ID, click "Connect Twitch" and confirm the code in the browser.
+4. Choose your two rewards under Rewards.
+
+From then on the app connects on its own when it starts. It can only read rewards and redemptions. It does
+not accept or refund them, so you still do that on Twitch.
+
+**Add the window to OBS**
+
+1. Click "Open stream window" and add it in OBS as a **Window Capture** (window "Stream alerts", capture
+   method Windows 10).
+2. Add the **Color Key** filter to this source with the key color green. Only the request stays visible.
+3. Try it with "Test killer request" and "Test RANDOM".
+
+The window can be behind other windows, but do not minimize it, or OBS stops capturing it.
+
+**Good to know**
+
+- Requests that come at the same time are shown one after another. "Latest requests" keeps the last 20 until
+  the app is closed, including the random perks and add-ons.
+- Nicknames (Myers, Bubba, Wesker) and small typos are recognized. Any other text is shown as the viewer
+  typed it, shortened to 40 characters.
+- Rewards redeemed while the app is closed or offline are not shown later.
 
 ## Portraits and icons
 
@@ -53,6 +90,9 @@ only one file per killer.
 
 Everything is in the `userdata` folder: `matches.json` (games), `win_challenge.json` (challenge progress)
 and `settings.json` (killers you don't own and the last Recent reset). To make a backup, just copy this folder.
+
+`twitch.json` has the Twitch settings and `twitch_login.json` the login. Never share `twitch_login.json`: whoever
+has it can read the redemptions on your channel. "Disconnect" deletes it.
 
 ## New killer or patch
 

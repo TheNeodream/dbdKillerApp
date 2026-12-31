@@ -23,6 +23,8 @@ RARITY_COLORS = {
     "Visceral": "#dd2a5f",
 }
 
+STREAM_KEY = "#00ff00"
+
 HEADING_FONT = "Bahnschrift SemiBold Condensed"
 BODY_FONT = "Segoe UI"
 
@@ -45,6 +47,10 @@ QScrollArea, #scrollBody {{ background: transparent; border: none; }}
     background: {PANEL}; border: 1px solid {LINE}; border-top: none;
     border-bottom-left-radius: 8px; border-bottom-right-radius: 8px;
 }}
+
+/* The key color has to match the Color Key filter in OBS. */
+#stream {{ background: {STREAM_KEY}; }}
+#streamCard {{ background: {BG}; border: 2px solid {LINE}; }}
 
 #muted {{ color: {MUTED}; }}
 #statValue {{ font-family: "{HEADING_FONT}"; font-size: 22px; }}

@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import sys
 from collections.abc import Callable
+from dataclasses import replace
 
 from PySide6.QtCore import QLockFile, Qt, QTimer
 from PySide6.QtGui import QIcon, QKeySequence, QShortcut
@@ -22,15 +23,20 @@ from PySide6.QtWidgets import (
 from .. import APP_NAME, paths
 from ..gamedata import GameData, Killer, load_gamedata
 from ..randomizer import random_build, random_killer
+from ..rewards import GameRequest, find_killer
 from ..stats import Match
 from ..storage import UserData
+from ..twitch import Redemption, Reward
 from ..winchallenge import WinChallenge
 from .dialogs import confirm_by_typing
 from .drawer import ArrowButton, StatsDrawer
 from .images import Icons, Portraits
 from .pages import BuildPage, ChallengePage, GridPage, KillerPage, Page
 from .stats_window import StatsWindow
+from .stream_window import StreamWindow
 from .theme import apply_theme
+from .twitch_link import TwitchLink
+from .twitch_page import TwitchPage
 from .widgets import button, label
 
 TOP_BAR_HEIGHT = 60
@@ -62,6 +68,16 @@ class MainWindow(QMainWindow):
         self.challenge_page.changed.connect(lambda: self._save(user.save_challenge))
         self.challenge_page.reset.connect(self.reset_challenge)
 
+        self.stream_window = StreamWindow(data, portraits, icons)
+        self.link = TwitchLink(user)
+        self.link.redeemed.connect(self._redeemed)
+        self.twitch_page = TwitchPage(user, self.link)
+        self.twitch_page.connect_requested.connect(self._connect_twitch)
+        self.twitch_page.reward_chosen.connect(self._choose_reward)
+        self.twitch_page.window_requested.connect(lambda: _bring_up(self.stream_window))
+        self.twitch_page.test_requested.connect(self._test_request)
+        self.twitch_page.replay_requested.connect(self.stream_window.play)
+
         root = QWidget()
         box = QVBoxLayout(root)
         box.setContentsMargins(0, 0, 0, 0)
@@ -69,7 +85,12 @@ class MainWindow(QMainWindow):
         box.addWidget(self._build_top_bar())
         self.pages = QStackedWidget()
         for page in (
-            self.menu, self.killer_page, self.pick_page, self.build_page, self.challenge_page
+            self.menu,
+            self.killer_page,
+            self.pick_page,
+            self.build_page,
+            self.challenge_page,
+            self.twitch_page,
         ):
             self.pages.addWidget(page)
         box.addWidget(self.pages, 1)
@@ -169,14 +190,15 @@ class MainWindow(QMainWindow):
 
     def open_stats_window(self) -> None:
         self.arrow.setChecked(False)
-        window = self.stats_window
-        window.setWindowState(window.windowState() & ~Qt.WindowState.WindowMinimized)
-        window.show()
-        window.raise_()
-        window.activateWindow()
+        _bring_up(self.stats_window)
+
+    def open_twitch(self) -> None:
+        self._show(self.twitch_page, "Twitch")
 
     def closeEvent(self, event):
-        self.stats_window.close()  # the app would keep running because of it
+        self.link.stop()
+        for window in (self.stats_window, self.stream_window):
+            window.close()  # the app would keep running because of them
         super().closeEvent(event)
 
     # --- actions ---
@@ -243,6 +265,58 @@ class MainWindow(QMainWindow):
             return False
         return True
 
+    # --- Twitch ---
+
+    def start_twitch(self) -> None:
+        """Connect on its own once the user has logged in."""
+        if self.user.twitch_login:
+            self.stream_window.show()
+            self.link.start()
+
+    def _connect_twitch(self, client_id: str) -> None:
+        def save() -> None:
+            if client_id != self.user.twitch.client_id:  # a login belongs to one Client ID
+                self.user.save_twitch_login(None)
+                self.user.save_twitch(replace(self.user.twitch, client_id=client_id))
+
+        if self._save(save):
+            self.link.start()
+
+    def _choose_reward(self, field: str, reward: Reward | None) -> None:
+        settings = self.user.twitch
+        # One reward cannot do both, so it is taken from the other choice.
+        for other in ("killer_reward", "random_reward"):
+            if reward and (old := getattr(settings, other)) and old.id == reward.id:
+                settings = replace(settings, **{other: None})
+        settings = replace(settings, **{field: reward})
+        self._save(lambda: self.user.save_twitch(settings))
+        self.twitch_page.show_rewards()
+
+    def _redeemed(self, redemption: Redemption) -> None:
+        settings = self.user.twitch
+        if settings.killer_reward and redemption.reward_id == settings.killer_reward.id:
+            killer = find_killer(self.data, redemption.text)
+            request = GameRequest(redemption.user, redemption.text, killer)
+        elif settings.random_reward and redemption.reward_id == settings.random_reward.id:
+            request = self._random_request(redemption.user)
+        else:
+            return
+        self.twitch_page.add_request(request)
+        self.stream_window.play(request)
+
+    def _random_request(self, user: str) -> GameRequest:
+        # Nobody can answer a question during the stream, so without any owned killer use all.
+        owned = self.owned or {k.id for k in self.data.killers}
+        killer = random_killer(self.data, owned)
+        return GameRequest(user, build=random_build(self.data, owned, killer))
+
+    def _test_request(self, random_game: bool) -> None:
+        if random_game:
+            request = self._random_request("TestViewer")
+        else:
+            request = GameRequest("TestViewer", killer=self.data.killer("nurse"))
+        self.stream_window.play(request)
+
     # --- helpers ---
 
     def _build_top_bar(self) -> QFrame:
@@ -258,7 +332,14 @@ class MainWindow(QMainWindow):
         line.addWidget(self.back)
         self.title = label(heading=24)
         line.addWidget(self.title, 1)
+        self.twitch_button = button("Twitch", self.open_twitch)
+        self.link.changed.connect(
+            lambda: self.twitch_button.setText(
+                "Twitch: not working" if self.link.failed else "Twitch"
+            )
+        )
         self.menu_buttons = [
+            self.twitch_button,
             button("RANDOM PERKS", self.open_perk_challenge, "green"),
             button("WIN CHALLENGE", self.open_win_challenge, "red"),
         ]
@@ -308,6 +389,13 @@ class MainWindow(QMainWindow):
         return False
 
 
+def _bring_up(window: QWidget) -> None:
+    window.setWindowState(window.windowState() & ~Qt.WindowState.WindowMinimized)
+    window.show()
+    window.raise_()
+    window.activateWindow()
+
+
 def run() -> int:
     app = QApplication(sys.argv)
     app.setApplicationName(APP_NAME)
@@ -331,6 +419,7 @@ def run() -> int:
 
     window = MainWindow(data, user, portraits, icons)
     window.show()
+    window.start_twitch()
     if user.warnings:
         QMessageBox.warning(window, APP_NAME, "\n\n".join(user.warnings))
     return app.exec()

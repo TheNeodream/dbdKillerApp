@@ -23,7 +23,8 @@ from PySide6.QtWidgets import (
     QWidget,
 )
 
-from ..gamedata import Addon, Killer, Perk
+from ..gamedata import Addon, GameData, Killer, Perk
+from ..randomizer import Build
 from ..stats import Summary
 from . import theme
 from .images import Icons, Portraits
@@ -274,3 +275,24 @@ def even_grid(tiles: Iterable[QWidget], columns: int) -> QGridLayout:
     for column in range(columns):
         grid.setColumnStretch(column, 1)
     return grid
+
+
+def build_details(data: GameData, icons: Icons, build: Build) -> QVBoxLayout:
+    """Killer name, perks and add-ons of a random build."""
+    box = QVBoxLayout()
+    box.setSpacing(8)
+    box.addWidget(label(build.killer.name, heading=44))
+    box.addSpacing(10)
+    box.addWidget(label("Perks", heading=24))
+    perks = []
+    for perk in build.perks:
+        owner = data.killer(perk.killer_id)
+        note = owner.name if owner else "General perk"
+        perks.append(ItemTile(icons, perk, note, large=True))
+    box.addLayout(even_grid(perks, 2))
+    box.addSpacing(14)
+    box.addWidget(label("Add-ons", heading=24))
+    addons = [ItemTile(icons, a, a.rarity, large=True) for a in build.addons]
+    box.addLayout(even_grid(addons, 2))
+    box.addStretch()
+    return box

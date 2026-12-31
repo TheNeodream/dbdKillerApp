@@ -10,7 +10,10 @@ from pathlib import Path
 from typing import Any
 
 from .stats import Match
+from .twitch import Login, TwitchSettings
 from .winchallenge import WinChallenge
+
+LOGIN_FILE = "twitch_login.json"  # works like a password, never share it
 
 
 class UserData:
@@ -30,6 +33,10 @@ class UserData:
         self.challenge: WinChallenge | None = self._load(
             "win_challenge.json", WinChallenge.from_json, None
         )
+        self.twitch: TwitchSettings = self._load(
+            "twitch.json", TwitchSettings.from_json, TwitchSettings()
+        )
+        self.twitch_login: Login | None = self._load(LOGIN_FILE, Login.from_json, None)
 
     def add_match(self, match: Match) -> None:
         self._save_matches([*self.matches, match])
@@ -50,6 +57,18 @@ class UserData:
     def save_challenge(self) -> None:
         if self.challenge:
             self._save("win_challenge.json", self.challenge.to_json())
+
+    def save_twitch(self, settings: TwitchSettings) -> None:
+        self._save("twitch.json", settings.to_json())
+        self.twitch = settings
+
+    def save_twitch_login(self, login: Login | None) -> None:
+        """Has its own file, because it is saved from the Twitch thread."""
+        self.twitch_login = login
+        if login:
+            self._save(LOGIN_FILE, login.to_json())
+        else:
+            (self.folder / LOGIN_FILE).unlink(missing_ok=True)
 
     def _save_settings(self, not_owned: set[str], recent_reset: datetime | None) -> None:
         content = {
